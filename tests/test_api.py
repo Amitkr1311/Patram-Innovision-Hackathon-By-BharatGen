@@ -56,6 +56,14 @@ def test_live_answer_has_a_label_and_a_box_on_the_right_row(root):
     assert box["y"] < 130 / 842 < box["y"] + box["h"] + 0.01
 
 
+def test_only_the_answers_own_figure_is_marked(root):
+    client = TestClient(create_app(root, FakeBackend(reply("Total deposits | 1,234.50 | 1,100.25"))))
+    result = client.post("/api/ask", json={"question": "Deposits in 2026?"}).json()
+    assert result["figures"] == ["1234.50"]
+    mark, = result["citations"][0]["figure_boxes"]
+    assert mark["x"] < 240 / 595 < mark["x"] + mark["w"]
+
+
 def test_invented_quote_becomes_not_found(root):
     client = TestClient(create_app(root, FakeBackend(reply("Deposits doubled"))))
     result = client.post("/api/ask", json={"question": "Deposits in 2026?"}).json()
@@ -76,6 +84,13 @@ def test_saved_answer_is_checked_again(root):
     (root / "eval/answers/2-pymupdf-hybrid.json").write_text(json.dumps({"L6": {"raw": reply("Total deposits"), "context": [chunk]}}))
     result = TestClient(create_app(root)).post("/api/ask", json={"question": " deposits in  2026 "}).json()
     assert (result["mode"], result["found"]) == ("saved", True)
+
+
+def test_a_small_page_image(root):
+    client = TestClient(create_app(root))
+    image = client.get("/api/pages/bank/1?width=120")
+    assert image.headers["content-type"] == "image/webp"
+    assert client.get("/api/pages/bank/1?width=9999").status_code == 422
 
 
 def test_only_known_pages_are_served(root):

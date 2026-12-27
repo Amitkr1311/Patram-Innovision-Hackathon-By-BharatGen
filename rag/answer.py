@@ -120,11 +120,12 @@ def table_row(quote: str, answer: str, context: list[Chunk]) -> list[tuple[Chunk
     return []
 
 
-def check(parsed: dict, context: list[Chunk], repair: bool = False) -> dict:
+def check(parsed: dict, context: list[Chunk], repair: bool = False, question: str = "") -> dict:
     """Keep only citations whose quote is really on a page the model was given.
 
     A right quote with the wrong page number is moved to the right page. An answer with no
-    citation left becomes a refusal. With repair, table_row also counts.
+    citation left becomes a refusal. With repair, table_row also counts. Numbers that the question
+    already has, such as a date, need no proof.
     """
     refusal = {"answer": NOT_FOUND, "citations": [], "numbers_checked": True}
     if "error" in parsed:
@@ -152,7 +153,7 @@ def check(parsed: dict, context: list[Chunk], repair: bool = False) -> dict:
     pages = {(entry["doc_id"], entry["page_num"]) for entry in kept}
     seen = set().union(*(numbers(c.text) for c in context if (c.doc_id, c.page_num) in pages))
     # False means a number in the answer is not printed on any cited page, so show a warning.
-    return {"answer": parsed["answer"], "citations": kept, "numbers_checked": numbers(parsed["answer"]) <= seen}
+    return {"answer": parsed["answer"], "citations": kept, "numbers_checked": numbers(parsed["answer"]) - numbers(question) <= seen}
 
 
 def answer_question(question: str, ranked: list[Chunk], generate, second_look: bool, **subject) -> dict:

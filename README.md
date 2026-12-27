@@ -1,4 +1,6 @@
-# Cited Q&A over Indian financial documents
+# PramaanPage: cited answers from Indian financial documents
+
+*Pramaan* (प्रमाण) is Hindi for proof: every answer comes with the page that proves it.
 
 Patram 1.5 reads each PDF page as an image. The system then answers questions
 across documents and cites the exact pages. Built for Track 2 of the Patram
@@ -117,8 +119,9 @@ cd web && npm install && npm run build && cd ..
 python -m uvicorn api.main:app --port 8000   # then open http://localhost:8000
 ```
 
-Click a `[Document | Page]` badge to see the page, with the quoted row marked. Rows on
-poor scans cannot always be marked, and the page then says so.
+Click a `[Document | Page]` badge to see the page. The quoted row is highlighted and the answer's
+figure is circled. Rows on poor scans cannot always be marked, and the page then says so. The
+question is part of the address, so an answer can be bookmarked.
 
 Without a GPU, the evaluation questions show Patram's saved answers and any other question
 shows the closest pages. For live answers set `PATRAM_URL` to a vLLM server, or

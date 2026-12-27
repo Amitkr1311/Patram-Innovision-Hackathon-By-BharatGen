@@ -1,4 +1,4 @@
-# Page Proof: answers from scanned Indian financial documents, with the page as proof
+# PramaanPage: answers from scanned Indian financial documents, with the page as proof
 
 Patram Innovision Hackathon, Track 2: Read, then retrieve. Code: [GitHub](https://github.com/Amitkr1311/Patram-Innovision-Hackathon-By-BharatGen) · Video: **[GAP: video link]**
 
@@ -6,7 +6,7 @@ Patram Innovision Hackathon, Track 2: Read, then retrieve. Code: [GitHub](https:
 
 Indian banks and companies often publish their results as scans. A scan can look perfect and still be useless to a search tool. In State Bank of India's results for 2025-26, SBI reports a profit of ₹4,593.22 crore on its Yes Bank stake. The hidden text behind the scan reads the ₹ sign as a 7. A tool that trusts it answers 74,593.22 crore, and our baseline did exactly that.
 
-Page Proof takes questions in English or Hindi, shows the page behind every answer, and says "Not found in the documents" when the answer is not there.
+PramaanPage (*pramaan* is Hindi for proof) takes questions in English or Hindi, shows the page behind every answer, and says "Not found in the documents" when the answer is not there.
 
 **Main finding:** reading pages with Patram and keeping tables whole raised correct, cited answers from 7 to 13 of 26. Three fixes aimed at the mistakes that were left raised this to 18. Every system still refused all 6 questions that have no answer in the documents. On the public benchmark, keeping tables whole helped search just as clearly (every needed value found for 27 of 27 questions, up from 19), but no system answered more than 4 of the 27 correctly.
 

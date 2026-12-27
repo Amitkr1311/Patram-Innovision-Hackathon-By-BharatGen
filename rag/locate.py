@@ -102,6 +102,20 @@ def find_quote(page: pymupdf.Page, quote: str) -> list[dict]:
     if not boxes:
         for line in quote.splitlines():
             boxes += like_a_row(line, page)
+    return shares(join_lines(boxes), page)
+
+
+def find_figures(page: pymupdf.Page, figures: set[str], lines: list[dict]) -> list[dict]:
+    """Boxes around these numbers, but only inside the lines that find_quote returned."""
     width, height = page.rect.width, page.rect.height
-    return [{"x": box.x0 / width, "y": box.y0 / height, "w": box.width / width, "h": box.height / height}
-            for box in join_lines(boxes)]
+
+    def inside(box: pymupdf.Rect) -> bool:
+        x, y = (box.x0 + box.x1) / 2 / width, (box.y0 + box.y1) / 2 / height
+        return any(line["x"] <= x <= line["x"] + line["w"] and line["y"] <= y <= line["y"] + line["h"] for line in lines)
+
+    return shares([box for word, box in page_words(page) if word in figures and inside(box)], page)
+
+
+def shares(boxes: list[pymupdf.Rect], page: pymupdf.Page) -> list[dict]:
+    width, height = page.rect.width, page.rect.height
+    return [{"x": box.x0 / width, "y": box.y0 / height, "w": box.width / width, "h": box.height / height} for box in boxes]

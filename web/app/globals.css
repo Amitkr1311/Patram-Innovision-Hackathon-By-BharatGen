@@ -1,12 +1,22 @@
 @import "tailwindcss";
 
+/* The red cloth cover, yellow thread and white leaves of a bahi-khata, the Indian account book. */
 @theme {
   --font-sans: var(--font-mukta), "Nirmala UI", sans-serif;
-  --color-paper: #f1f4f2;
-  --color-ink: #16211d;
-  --color-muted: #55645e;
-  --color-line: #d3dcd7;
-  --color-ledger: #0f5c4a;
-  --color-ledger-dark: #0a4537;
-  --color-marker: #ffe27a;
+  --font-display: var(--font-rozha), var(--font-mukta), serif;
+  --color-cover: #97161f;
+  --color-cover-dark: #741018;
+  --color-pencil: #c4121f;
+  --color-thread: #ffd84d;
+  --color-ink: #211a1b;
+  --color-muted: #655c5e;
+  --color-line: #dcd6d7;
+  --color-desk: #ebe7e8;
+}
+
+@layer base {
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-cover); outline-offset: 2px; }
+  .on-cover :focus-visible { outline-color: var(--color-thread); }
+  ::selection { background: var(--color-thread); color: var(--color-ink); }
 }
