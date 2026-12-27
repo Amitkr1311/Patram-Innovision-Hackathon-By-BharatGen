@@ -1,0 +1,24 @@
+{
+  "doc_id": "costco-2021-10k",
+  "page_num": 37,
+  "markdown_text": "Table of Contents\n\n# COSTCO WHOLESALE CORPORATION\n## CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME\n### (amounts in millions)\n\n| | 52 Weeks Ended August 29, 2021 | 52 Weeks Ended August 30, 2020 | 52 Weeks Ended September 1, 2019 |\n|---|---|---|---|\n| NET INCOME INCLUDING NONCONTROLLING INTERESTS | $ 5,079 | $ 4,059 | $ 3,704 |\n| Foreign-currency translation adjustment and other, net | 181 | 162 | (245) |\n| Comprehensive income | 5,260 | 4,221 | 3,459 |\n| Less: Comprehensive income attributable to noncontrolling interests | 93 | 80 | 37 |\n| COMPREHENSIVE INCOME ATTRIBUTABLE TO COSTCO | $ 5,167 | $ 4,141 | $ 3,422 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n37",
+  "image_path": "data/pages/costco-2021-10k/p0037.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "62a1ff5acfdbed283f91bf1c15e875a65349b47454c8692537b35c87c76297e0",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 222,
+    "seconds": 22.7
+  }
+}

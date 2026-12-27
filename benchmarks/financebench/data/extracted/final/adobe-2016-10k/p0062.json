@@ -1,0 +1,24 @@
+{
+  "doc_id": "adobe-2016-10k",
+  "page_num": 62,
+  "markdown_text": "Table of Contents\n\n## ADOBE SYSTEMS INCORPORATED\n## CONSOLIDATED STATEMENTS OF INCOME\n(In thousands, except per share data)\n\n| | Years Ended | | |\n|---|---|---|---|\n| | December 2, 2016 | November 27, 2015 | November 28, 2014 |\n| Revenue: | | | |\n| Subscription | $ 4,584,833 | $ 3,223,904 | $ 2,076,584 |\n| Product | 800,498 | 1,125,146 | 1,627,803 |\n| Services and support | 469,099 | 446,461 | 442,678 |\n| Total revenue | 5,854,430 | 4,795,511 | 4,147,065 |\n| Cost of revenue: | | | |\n| Subscription | 461,860 | 409,194 | 335,432 |\n| Product | 68,917 | 90,035 | 97,099 |\n| Services and support | 289,131 | 245,088 | 189,549 |\n| Total cost of revenue | 819,908 | 744,317 | 622,080 |\n| Gross profit | 5,034,522 | 4,051,194 | 3,524,985 |\n| Operating expenses: | | | |\n| Research and development | 975,987 | 862,730 | 844,353 |\n| Sales and marketing | 1,910,197 | 1,683,242 | 1,652,308 |\n| General and administrative | 577,710 | 531,919 | 543,332 |\n| Restructuring and other charges | (1,508) | 1,559 | 19,883 |\n| Amortization of purchased intangibles | 78,534 | 68,649 | 52,424 |\n| Total operating expenses | 3,540,920 | 3,148,099 | 3,112,300 |\n| Operating income | 1,493,602 | 903,095 | 412,685 |\n| Non-operating income (expense): | | | |\n| Interest and other income (expense), net | 13,548 | 33,909 | 7,267 |\n| Interest expense | (70,442) | (64,184) | (59,732) |\n| Investment gains (losses), net | (1,570) | 961 | 1,156 |\n| Total non-operating income (expense), net | (58,464) | (29,314) | (51,309) |\n| Income before income taxes | 1,435,138 | 873,781 | 361,376 |\n| Provision for income taxes | 266,356 | 244,230 | 92,981 |\n| Net income | $ 1,168,782 | $ 629,551 | $ 268,395 |\n| Basic net income per share | $ 2.35 | $ 1.26 | $ 0.54 |\n| Shares used to compute basic net income per share | 498,345 | 498,764 | 497,867 |\n| Diluted net income per share | $ 2.32 | $ 1.24 | $ 0.53 |\n| Shares used to compute diluted net income per share | 504,299 | 507,164 | 508,480 |\n\n*See accompanying Notes to Consolidated Financial Statements.*\n\n62",
+  "image_path": "data/pages/adobe-2016-10k/p0062.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "1b17f12a03b4b2f8e660567030872cf7e39b04ce32b48ee4f4eb03b43d280655",
+    "max_new_tokens": 8192,
+    "input_tokens": 6275,
+    "output_tokens": 768,
+    "seconds": 72.8
+  }
+}

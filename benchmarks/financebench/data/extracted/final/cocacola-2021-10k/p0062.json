@@ -1,0 +1,24 @@
+{
+  "doc_id": "cocacola-2021-10k",
+  "page_num": 62,
+  "markdown_text": "# THE COCA-COLA COMPANY AND SUBSIDIARIES\n## CONSOLIDATED STATEMENTS OF INCOME\n(In millions except per share data)\n\n| Year Ended December 31, | 2021 | 2020 | 2019 |\n|---|---|---|---|\n| Net Operating Revenues | $ 38,655 | $ 33,014 | $ 37,266 |\n| Cost of goods sold | 15,357 | 13,433 | 14,619 |\n| Gross Profit | 23,298 | 19,581 | 22,647 |\n| Selling, general and administrative expenses | 12,144 | 9,731 | 12,103 |\n| Other operating charges | 846 | 853 | 458 |\n| Operating Income | 10,308 | 8,997 | 10,086 |\n| Interest income | 276 | 370 | 563 |\n| Interest expense | 1,597 | 1,437 | 946 |\n| Equity income (loss) — net | 1,438 | 978 | 1,049 |\n| Other income (loss) — net | 2,000 | 841 | 34 |\n| Income Before Income Taxes | 12,425 | 9,749 | 10,786 |\n| Income taxes | 2,621 | 1,981 | 1,801 |\n| Consolidated Net Income | 9,804 | 7,768 | 8,985 |\n| Less: Net income (loss) attributable to noncontrolling interests | 33 | 21 | 65 |\n| Net Income Attributable to Shareowners of The Coca-Cola Company | $ 9,771 | $ 7,747 | $ 8,920 |\n| Basic Net Income Per Share¹ | $ 2.26 | $ 1.80 | $ 2.09 |\n| Diluted Net Income Per Share¹ | $ 2.25 | $ 1.79 | $ 2.07 |\n| Average Shares Outstanding — Basic | 4,315 | 4,295 | 4,276 |\n| Effect of dilutive securities | 25 | 28 | 38 |\n| Average Shares Outstanding — Diluted | 4,340 | 4,323 | 4,314 |\n\n¹ Calculated based on net income attributable to shareowners of The Coca-Cola Company.\n\nRefer to Notes to Consolidated Financial Statements.\n\n60",
+  "image_path": "data/pages/cocacola-2021-10k/p0062.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "2cd14c52a270d2944ee3efd1f7bcefe91ae73353c496f98468f53757afb9b931",
+    "max_new_tokens": 8192,
+    "input_tokens": 6228,
+    "output_tokens": 513,
+    "seconds": 51.72
+  }
+}

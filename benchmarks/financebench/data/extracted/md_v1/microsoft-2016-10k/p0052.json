@@ -1,0 +1,24 @@
+{
+  "doc_id": "microsoft-2016-10k",
+  "page_num": 52,
+  "markdown_text": "Table of Contents\n\nPART II\nItem 8\n\n# ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\n\n## INCOME STATEMENTS\n\n(In millions, except per share amounts)\n\n| Year Ended June 30, | 2016 | 2015 | 2014 |\n|---|---|---|---|\n| Revenue: | | | |\n| Product | $ 61,502 | $ 75,956 | $ 72,948 |\n| Service and other | 23,818 | 17,624 | 13,885 |\n| Total revenue | 85,320 | 93,580 | 86,833 |\n| Cost of revenue: | | | |\n| Product | 17,880 | 21,410 | 16,681 |\n| Service and other | 14,900 | 11,628 | 10,397 |\n| Total cost of revenue | 32,780 | 33,038 | 27,078 |\n| Gross margin | 52,540 | 60,542 | 59,755 |\n| Research and development | 11,988 | 12,046 | 11,381 |\n| Sales and marketing | 14,697 | 15,713 | 15,811 |\n| General and administrative | 4,563 | 4,611 | 4,677 |\n| Impairment, integration, and restructuring | 1,110 | 10,011 | 127 |\n| Operating income | 20,182 | 18,161 | 27,759 |\n| Other income (expense), net | (431) | 346 | 61 |\n| Income before income taxes | 19,751 | 18,507 | 27,820 |\n| Provision for income taxes | 2,953 | 6,314 | 5,746 |\n| Net income | $ 16,798 | $ 12,193 | $ 22,074 |\n| Earnings per share: | | | |\n| Basic | $ 2.12 | $ 1.49 | $ 2.66 |\n| Diluted | $ 2.10 | $ 1.48 | $ 2.63 |\n| Weighted average shares outstanding: | | | |\n| Basic | 7,925 | 8,177 | 8,299 |\n| Diluted | 8,013 | 8,254 | 8,399 |\n| Cash dividends declared per common share | $ 1.44 | $ 1.24 | $ 1.12 |\n\nSee accompanying notes.\n\n52",
+  "image_path": "data/pages/microsoft-2016-10k/p0052.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "1ccd2158a45266ba942845bc95670b6e0a9dce4c5ce9436493d657ce78ac62b4",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 541,
+    "seconds": 49.75
+  }
+}

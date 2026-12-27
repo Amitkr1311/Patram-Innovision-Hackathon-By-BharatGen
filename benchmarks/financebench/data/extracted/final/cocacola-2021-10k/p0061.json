@@ -1,0 +1,24 @@
+{
+  "doc_id": "cocacola-2021-10k",
+  "page_num": 61,
+  "markdown_text": "ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\n\nTable of Contents\n\n| | Page |\n|---|---|\n| Consolidated Statements of Income | 60 |\n| Consolidated Statements of Comprehensive Income | 61 |\n| Consolidated Balance Sheets | 62 |\n| Consolidated Statements of Cash Flows | 63 |\n| Consolidated Statements of Shareowners' Equity | 64 |\n| Notes to Consolidated Financial Statements | 65 |\n| Report of Management | 124 |\n| Report of Independent Registered Public Accounting Firm (PCAOB ID: 42) | 126 |\n| Report of Independent Registered Public Accounting Firm on Internal Control Over Financial Reporting | 128 |\n\n59",
+  "image_path": "data/pages/cocacola-2021-10k/p0061.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "255207ed1a61ca5c8ab36efc1d6653c2d31f475318a5e925f17200ace2652004",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 143,
+    "seconds": 0.03
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "americanwaterworks-2020-10k",
+  "page_num": 86,
+  "markdown_text": "Table of Contents\n\n# American Water Works Company, Inc. and Subsidiary Companies\n## Consolidated Statements of Cash Flows\n(In millions)\n\n| | For the Years Ended December 31, | | |\n|---|---|---|---|\n| | 2020 | 2019 | 2018 |\n| **CASH FLOWS FROM OPERATING ACTIVITIES** | | | |\n| Net income | $ 709 | $ 621 | $ 565 |\n| Adjustments to reconcile to net cash flows provided by operating activities: | | | |\n| Depreciation and amortization | 604 | 582 | 545 |\n| Deferred income taxes and amortization of investment tax credits | 207 | 208 | 195 |\n| Provision for losses on accounts receivable | 34 | 28 | 33 |\n| Loss (gain) on asset dispositions and purchases | — | 34 | (20) |\n| Impairment charge | — | — | 57 |\n| Pension and non-pension postretirement benefits | (14) | 17 | 23 |\n| Other non-cash, net | (20) | (41) | 20 |\n| Changes in assets and liabilities: | | | |\n| Receivables and unbilled revenues | (97) | (25) | (17) |\n| Pension and non-pension postretirement benefit contributions | (39) | (31) | (22) |\n| Accounts payable and accrued liabilities | (2) | 66 | 25 |\n| Other assets and liabilities, net | 44 | (72) | 22 |\n| Impact of Freedom Industries settlement activities | — | (4) | (40) |\n| Net cash provided by operating activities | 1,426 | 1,383 | 1,386 |\n| **CASH FLOWS FROM INVESTING ACTIVITIES** | | | |\n| Capital expenditures | (1,822) | (1,654) | (1,586) |\n| Acquisitions, net of cash acquired | (135) | (235) | (398) |\n| Proceeds from sale of assets | 2 | 48 | 35 |\n| Removal costs from property, plant and equipment retirements, net | (106) | (104) | (87) |\n| Net cash used in investing activities | (2,061) | (1,945) | (2,036) |\n| **CASH FLOWS FROM FINANCING ACTIVITIES** | | | |\n| Proceeds from long-term debt | 1,334 | 1,530 | 1,358 |\n| Repayments of long-term debt | (342) | (495) | (526) |\n| Proceeds from term loan | 500 | — | — |\n| Net short-term borrowings with maturities less than three months | (5) | (178) | 60 |\n| Issuance of common stock | — | — | 183 |\n| Proceeds from issuances of employee stock plans and direct stock purchase plan, net of taxes paid of $17, $11 and $8 in 2020, 2019 and 2018, respectively | 9 | 15 | 16 |\n| Advances and contributions in aid of construction, net of refunds of $24, $30 and $22 in 2020, 2019 and 2018, respectively | 28 | 26 | 21 |\n| Debt issuance costs and make-whole premium on early debt redemption | (15) | (15) | (22) |\n| Dividends paid | (389) | (353) | (319) |\n| Anti-dilutive share repurchases | — | (36) | (45) |\n| Net cash provided by financing activities | 1,120 | 494 | 726 |\n| Net increase (decrease) in cash, cash equivalents and restricted funds | 485 | (68) | 76 |\n| Cash, cash equivalents and restricted funds at beginning of period | 91 | 159 | 83 |\n| Cash, cash equivalents and restricted funds at end of period | $ 576 | $ 91 | $ 159 |\n| Cash paid during the year for: | | | |\n| Interest, net of capitalized amount | $ 382 | $ 383 | $ 332 |\n| Income taxes, net of refunds of $2, $4 and $0 in 2020, 2019 and 2018, respectively | $ 7 | $ 12 | $ 38 |\n| Non-cash investing activity: | | | |\n| Capital expenditures acquired on account but unpaid as of year end | $ 221 | $ 235 | $ 181 |\n\nThe accompanying notes are an integral part of these Consolidated Financial Statements.\n\n84",
+  "image_path": "data/pages/americanwaterworks-2020-10k/p0086.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "d409243354e04748bea85776f989ba591e64dd20beeecffce1967345766d0f14",
+    "max_new_tokens": 8192,
+    "input_tokens": 6281,
+    "output_tokens": 1033,
+    "seconds": 95.46
+  }
+}

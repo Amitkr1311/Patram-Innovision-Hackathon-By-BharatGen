@@ -1,0 +1,24 @@
+{
+  "doc_id": "lockheedmartin-2022-10k",
+  "page_num": 64,
+  "markdown_text": "Table of Contents\n\nLockheed Martin Corporation\nConsolidated Statements of Comprehensive Income\n(in millions)\n\n| | Years Ended December 31, | | |\n|---|---|---|---|\n| | 2022 | 2021 | 2020 |\n| Net earnings | $ 5,732 | $ 6,315 | $ 6,833 |\n| Other comprehensive income (loss), net of tax | | | |\n| Postretirement benefit plans | | | |\n| Net actuarial gain (loss) recognized due to plan remeasurements, net of tax of $518 million in 2022, $925 million in 2021 and $292 million in 2020 | 1,873 | 3,404 | (1,067) |\n| Amortization of actuarial losses and prior service credits, net of tax of $18 million in 2022, $130 million in 2021 and $119 million in 2020 | 69 | 477 | 440 |\n| Pension settlement charge, net of tax of $314 million in 2022 and $355 million in 2021 | 1,156 | 1,310 | — |\n| Other, net, net of tax of $2 million in 2022, $11 million in 2021 and $5 million in 2020 | (115) | (76) | 60 |\n| Other comprehensive income (loss), net of tax | 2,983 | 5,115 | (567) |\n| Comprehensive income | $ 8,715 | $ 11,430 | $ 6,266 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n64",
+  "image_path": "data/pages/lockheedmartin-2022-10k/p0064.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "87d3ed6c994ef9d6d6bb1651e1bae20ef34cbcd5358b42b86a6dc4e09f61f081",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 356,
+    "seconds": 0.04
+  }
+}

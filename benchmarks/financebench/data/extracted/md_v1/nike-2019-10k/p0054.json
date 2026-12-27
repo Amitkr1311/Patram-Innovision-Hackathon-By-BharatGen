@@ -1,0 +1,24 @@
+{
+  "doc_id": "nike-2019-10k",
+  "page_num": 54,
+  "markdown_text": "Table of Contents\n\n# NIKE, INC.\n## CONSOLIDATED BALANCE SHEETS\n\n| (Dollars in millions) | MAY 31, 2019 | MAY 31, 2018 |\n|---|---|---|\n| **ASSETS** | | |\n| Current assets: | | |\n| Cash and equivalents | $ 4,466 | $ 4,249 |\n| Short-term investments | 197 | 996 |\n| Accounts receivable, net | 4,272 | 3,498 |\n| Inventories | 5,622 | 5,261 |\n| Prepaid expenses and other current assets | 1,968 | 1,130 |\n| Total current assets | 16,525 | 15,134 |\n| Property, plant and equipment, net | 4,744 | 4,454 |\n| Identifiable intangible assets, net | 283 | 285 |\n| Goodwill | 154 | 154 |\n| Deferred income taxes and other assets | 2,011 | 2,509 |\n| **TOTAL ASSETS** | **$ 23,717** | **$ 22,536** |\n| **LIABILITIES AND SHAREHOLDERS' EQUITY** | | |\n| Current liabilities: | | |\n| Current portion of long-term debt | $ 6 | $ 6 |\n| Notes payable | 9 | 336 |\n| Accounts payable | 2,612 | 2,279 |\n| Accrued liabilities | 5,010 | 3,269 |\n| Income taxes payable | 229 | 150 |\n| Total current liabilities | 7,866 | 6,040 |\n| Long-term debt | 3,464 | 3,468 |\n| Deferred income taxes and other liabilities | 3,347 | 3,216 |\n| Commitments and contingencies (Note 18) | | |\n| Redeemable preferred stock | — | — |\n| Shareholders' equity: | | |\n| Common stock at stated value: | | |\n| Class A convertible — 315 and 329 shares outstanding | — | — |\n| Class B — 1,253 and 1,272 shares outstanding | 3 | 3 |\n| Capital in excess of stated value | 7,163 | 6,384 |\n| Accumulated other comprehensive income (loss) | 231 | (92) |\n| Retained earnings | 1,643 | 3,517 |\n| Total shareholders' equity | 9,040 | 9,812 |\n| **TOTAL LIABILITIES AND SHAREHOLDERS' EQUITY** | **$ 23,717** | **$ 22,536** |\n\n*The accompanying Notes to the Consolidated Financial Statements are an integral part of this statement.*\n\n52 NIKE, INC.",
+  "image_path": "data/pages/nike-2019-10k/p0054.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "689b7e8812931827df37cb2cd9ed738e86afbf330ba1f2362a058164e2642d99",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 591,
+    "seconds": 54.06
+  }
+}

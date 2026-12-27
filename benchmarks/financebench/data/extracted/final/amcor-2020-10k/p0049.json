@@ -1,0 +1,24 @@
+{
+  "doc_id": "amcor-2020-10k",
+  "page_num": 49,
+  "markdown_text": "### Amcor plc and Subsidiaries\n### Consolidated Statement of Comprehensive Income\n### (in millions)\n\n| For the years ended June 30, | 2020 | 2019 | 2018 |\n|---|---|---|---|\n| Net income | $ 616.6 | $ 437.4 | $ 586.6 |\n| Other comprehensive income (loss): | | | |\n| Net gains (losses) on cash flow hedges, net of tax (a) | (21.7) | (3.6) | (2.0) |\n| Foreign currency translation adjustments, net of tax (b) | (286.5) | 60.5 | 43.2 |\n| Net investment hedge of foreign operations, net of tax (c) | (2.3) | (11.2) | — |\n| Pension, net of tax (d) | (16.4) | (59.0) | 27.6 |\n| Other comprehensive income (loss) | (326.9) | (13.3) | 68.8 |\n| Total comprehensive income | 289.7 | 424.1 | 655.4 |\n| Comprehensive (income) loss attributable to non-controlling interest | (4.4) | (7.8) | (10.6) |\n| Comprehensive income attributable to Amcor plc | $ 285.3 | $ 416.3 | $ 644.8 |\n| (a) Tax (expense) benefit related to cash flow hedges | $ 0.2 | $ 1.8 | $ 0.6 |\n| (b) Tax (expense) benefit related to foreign currency translation adjustments | $ (1.7) | $ (2.8) | $ (15.3) |\n| (c) Tax (expense) benefit related to net investment hedge of foreign operations | $ 0.8 | $ 5.4 | $ — |\n| (d) Tax (expense) benefit related to pension adjustments | $ 11.8 | $ 13.3 | $ (6.9) |\n\n*See accompanying notes to consolidated financial statements.*\n\n49",
+  "image_path": "data/pages/amcor-2020-10k/p0049.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "ce6bcedb1334254b6691fa18b2f10be62b49245d7dd8bd737442ad6970a408e8",
+    "max_new_tokens": 8192,
+    "input_tokens": 5472,
+    "output_tokens": 466,
+    "seconds": 44.98
+  }
+}

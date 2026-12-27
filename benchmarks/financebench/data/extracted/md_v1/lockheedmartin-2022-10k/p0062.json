@@ -1,0 +1,24 @@
+{
+  "doc_id": "lockheedmartin-2022-10k",
+  "page_num": 62,
+  "markdown_text": "Table of Contents\n\n*How We Addressed the Matter in Our Audit*\n\nWe obtained an understanding, evaluated the design and tested the operating effectiveness of relevant internal controls over management's measurement and valuation of the defined benefit pension obligation calculations. For example, we tested the internal controls over management's review of the defined benefit pension obligation calculations, the significant actuarial assumptions and the data inputs provided to the actuaries.\n\nTo test the defined benefit pension obligation, our audit procedures included, among others, evaluating the methodology used, the significant actuarial assumptions described above and the underlying data used by the Corporation. We compared the actuarial assumptions used by management to historical trends and evaluated the change in the defined benefit pension obligation from prior year due to the change in service cost, interest cost, benefit payments, settlements, actuarial gains and losses, longevity assumptions and plan amendments. In addition, we involved our actuarial specialists to assist in evaluating management's methodology for determining the discount rate that considers the maturity and duration of the benefit payments and is used to measure the defined benefit pension obligation. As part of this assessment, we compared the projected cash flows to the prior year and compared the current year benefits paid to the prior year projected cash flows. Lastly, we also tested the completeness and accuracy of the underlying data, including the participant data provided to the Corporation's actuarial specialists.\n\n/s/ Ernst & Young LLP\n\nWe have served as the Corporation's auditor since 1994.\n\nTysons, Virginia\nJanuary 26, 2023\n\n62",
+  "image_path": "data/pages/lockheedmartin-2022-10k/p0062.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "bfe30720d11c6654e929dbcbee11222bfe40b199ec6b9434bd790ab0e822235b",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 312,
+    "seconds": 30.3
+  }
+}

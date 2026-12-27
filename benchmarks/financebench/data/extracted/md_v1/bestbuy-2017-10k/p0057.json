@@ -1,0 +1,24 @@
+{
+  "doc_id": "bestbuy-2017-10k",
+  "page_num": 57,
+  "markdown_text": "Table of Contents\n\n## Consolidated Statements of Comprehensive Income\n\n$ in millions\n\n| Fiscal Years Ended | January 28, 2017 | January 30, 2016 | January 31, 2015 |\n|---|---|---|---|\n| Net earnings including noncontrolling interests | $ 1,228 | $ 897 | $ 1,235 |\n| Foreign currency translation adjustments | 10 | (44) | (103) |\n| Unrealized loss on available-for-sale investments | — | — | (3) |\n| Reclassification of foreign currency translations adjustments into earnings due to sale of business | (2) | (67) | — |\n| Reclassification of gains on available-for-sale investments into earnings | — | — | (4) |\n| Comprehensive income including noncontrolling interests | 1,236 | 786 | 1,125 |\n| Comprehensive income attributable to noncontrolling interests | — | — | (2) |\n| Comprehensive income attributable to Best Buy Co., Inc. shareholders | $ 1,236 | $ 786 | $ 1,123 |\n\nSee Notes to Consolidated Financial Statements.\n\n55",
+  "image_path": "data/pages/bestbuy-2017-10k/p0057.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e2927e2499296fc56b5213e3888c3b8e06fc2c77fb3812239c9146cd7e35381e",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 242,
+    "seconds": 24.39
+  }
+}

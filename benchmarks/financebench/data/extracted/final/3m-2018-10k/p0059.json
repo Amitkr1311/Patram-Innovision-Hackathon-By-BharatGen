@@ -1,0 +1,24 @@
+{
+  "doc_id": "3m-2018-10k",
+  "page_num": 59,
+  "markdown_text": "Table of Contents\n\n3M Company and Subsidiaries\nConsolidated Statement of Changes in Equity\nYears Ended December 31\n\n| (Dollars in millions, except per share amounts) | Total | Common Stock and Additional Paid-in Capital | Retained Earnings | Treasury Stock | Accumulated Other Comprehensive Income (Loss) | Non-controlling Interest |\n|---|---|---|---|---|---|---|\n| Balance at December 31, 2015 | $ 11,468 | $ 4,800 | $ 36,296 | $ (23,308) | $ (6,359) | $ 39 |\n| Net income | 5,058 | | 5,050 | | | 8 |\n| Other comprehensive income (loss), net of tax: | | | | | | |\n| Cumulative translation adjustment | (331) | | | | (329) | (2) |\n| Defined benefit pension and post-retirement plans adjustment | (524) | | | | (524) | — |\n| Cash flow hedging instruments - unrealized gain (loss) | (33) | | | | (33) | — |\n| Total other comprehensive income (loss), net of tax | (888) | | | | | |\n| Dividends declared ($4.44 per share, Note 8) | (2,678) | | (2,678) | | | |\n| Stock-based compensation | 270 | 270 | | | | |\n| Reacquired stock | (3,699) | | | (3,699) | | |\n| Issuances pursuant to stock option and benefit plans | 812 | | (761) | 1,573 | | |\n| Balance at December 31, 2016 | $ 10,343 | $ 5,070 | $ 37,907 | $ (25,434) | $ (7,245) | $ 45 |\n| Net income | 4,869 | | 4,858 | | | 11 |\n| Other comprehensive income (loss), net of tax: | | | | | | |\n| Cumulative translation adjustment | 373 | | | | 370 | 3 |\n| Defined benefit pension and post-retirement plans adjustment | 52 | | | | 52 | — |\n| Cash flow hedging instruments - unrealized gain (loss) | (203) | | | | (203) | — |\n| Total other comprehensive income (loss), net of tax | 222 | | | | | |\n| Dividends declared ($4.70 per share, Note 8) | (2,803) | | (2,803) | | | |\n| Stock-based compensation | 291 | 291 | | | | |\n| Reacquired stock | (2,044) | | | (2,044) | | |\n| Issuances pursuant to stock option and benefit plans | 744 | | (847) | 1,591 | | |\n| Balance at December 31, 2017 | $ 11,622 | $ 5,361 | $ 39,115 | $ (25,887) | $ (7,026) | $ 59 |\n| Net income | 5,363 | | 5,349 | | | 14 |\n| Other comprehensive income (loss), net of tax: | | | | | | |\n| Cumulative translation adjustment | (467) | | | | (461) | (6) |\n| Defined benefit pension and post-retirement plans adjustment | 444 | | | | 444 | — |\n| Cash flow hedging instruments - unrealized gain (loss) | 176 | | | | 176 | — |\n| Total other comprehensive income (loss), net of tax | 153 | | | | | |\n| Dividends declared ($5.44 per share, Note 8) | (3,193) | | (3,193) | | | |\n| Transfer of ownership involving non-wholly owned subsidiaries | — | | 14 | | 1 | (15) |\n| Stock-based compensation | 291 | 291 | | | | |\n| Reacquired stock | (4,888) | | | (4,888) | | |\n| Issuances pursuant to stock option and benefit plans | 500 | (649) | 1,149 | | | |\n| Balance at December 31, 2018 | $ 9,848 | $ 5,652 | $ 40,636 | $ (29,626) | $ (6,866) | $ 52 |\n| Supplemental share information | 2018 | 2017 | 2016 | | | |\n| Treasury stock | | | | | | |\n| Beginning balance | 349,148,819 | 347,306,778 | 334,702,932 | | | |\n| Reacquired stock | 23,526,293 | 10,209,963 | 22,602,748 | | | |\n| Issuances pursuant to stock options and benefit plans | (5,217,224) | (8,367,922) | (9,998,902) | | | |\n| Ending balance | 367,457,888 | 349,148,819 | 347,306,778 | | | |\n\nThe accompanying Notes to Consolidated Financial Statements are an integral part of this statement.\n\n59",
+  "image_path": "data/pages/3m-2018-10k/p0059.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "03163669cb27769774824d17ffbfc0cf13aff136c57467ee2399f3d57f551269",
+    "max_new_tokens": 8192,
+    "input_tokens": 6320,
+    "output_tokens": 1211,
+    "seconds": 111.53
+  }
+}

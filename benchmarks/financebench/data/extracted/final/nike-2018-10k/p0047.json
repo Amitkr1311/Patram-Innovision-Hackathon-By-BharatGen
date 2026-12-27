@@ -1,0 +1,24 @@
+{
+  "doc_id": "nike-2018-10k",
+  "page_num": 47,
+  "markdown_text": "Table of Contents\n\n# NIKE, Inc. Consolidated Statements of Comprehensive Income\n\n| (In millions) | Year Ended May 31, 2018 | Year Ended May 31, 2017 | Year Ended May 31, 2016 |\n|---|---|---|---|\n| Net income | $ 1,933 | $ 4,240 | $ 3,760 |\n| Other comprehensive income (loss), net of tax: | | | |\n| Change in net foreign currency translation adjustment | (6) | 16 | (176) |\n| Change in net gains (losses) on cash flow hedges | 76 | (515) | (757) |\n| Change in net gains (losses) on other | 34 | (32) | 5 |\n| Total other comprehensive income (loss), net of tax | 104 | (531) | (928) |\n| **TOTAL COMPREHENSIVE INCOME** | **$ 2,037** | **$ 3,709** | **$ 2,832** |\n\n*The accompanying Notes to the Consolidated Financial Statements are an integral part of this statement.*\n\n45",
+  "image_path": "data/pages/nike-2018-10k/p0047.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "bc7486d4440430461e21fd11fa754a84382da967e118d8030a130615aaf16400",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 246,
+    "seconds": 0.03
+  }
+}

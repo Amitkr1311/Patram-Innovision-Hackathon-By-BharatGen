@@ -4,7 +4,7 @@ Patram 1.5 reads each PDF page as an image. The system then answers questions
 across documents and cites the exact pages. Built for Track 2 of the Patram
 Innovision Hackathon.
 
-Status: complete for systems 1 to 6. The answers of system 7 and FinanceBench are being made.
+Status: complete for all seven systems on our own questions. FinanceBench has answers for systems 1 to 6, and the run for system 7 is next.
 
 ## Layout
 
@@ -95,7 +95,9 @@ python -m ingest.download_pdfs --root benchmarks/financebench
 python -m eval.run_eval --root benchmarks/financebench
 ```
 
-On Kaggle, `notebooks/kaggle_financebench.ipynb` does all GPU steps for it It needs its own small zip:
+On Kaggle, `notebooks/kaggle_financebench.ipynb` does all GPU steps for it, and
+`notebooks/kaggle_financebench7.ipynb` answers with system 7 only, from the committed page readings
+(add `benchmarks/financebench/data/extracted` and `data/index` to the zip). It needs its own small zip:
 
 ```bash
 tar --exclude=__pycache__ -acf kaggle_financebench.zip ingest rag eval schemas requirements.txt requirements-gpu.txt benchmarks/financebench/README.md benchmarks/financebench/eval benchmarks/financebench/data/manifest.json benchmarks/financebench/data/text_layer.jsonl

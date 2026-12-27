@@ -1,0 +1,24 @@
+{
+  "doc_id": "bestbuy-2017-10k",
+  "page_num": 55,
+  "markdown_text": "Table of Contents\n\n## Consolidated Balance Sheets\n\n$ in millions, except per share and share amounts\n\n| | January 28, 2017 | January 30, 2016 |\n|---|---|---|\n| **Assets** | | |\n| **Current Assets** | | |\n| Cash and cash equivalents | $ 2,240 | $ 1,976 |\n| Short-term investments | 1,681 | 1,305 |\n| Receivables, net | 1,347 | 1,162 |\n| Merchandise inventories | 4,864 | 5,051 |\n| Other current assets | 384 | 392 |\n| Total current assets | 10,516 | 9,886 |\n| **Property and Equipment** | | |\n| Land and buildings | 618 | 613 |\n| Leasehold improvements | 2,227 | 2,220 |\n| Fixtures and equipment | 4,998 | 5,002 |\n| Property under capital and financing leases | 300 | 272 |\n| | 8,143 | 8,107 |\n| Less accumulated depreciation | 5,850 | 5,761 |\n| Net property and equipment | 2,293 | 2,346 |\n| **Goodwill** | 425 | 425 |\n| **Other Assets** | 622 | 831 |\n| **Non-current assets held for sale** | — | 31 |\n| **Total Assets** | $ 13,856 | $ 13,519 |\n| **Liabilities and Equity** | | |\n| **Current Liabilities** | | |\n| Accounts payable | $ 4,984 | $ 4,450 |\n| Unredeemed gift card liabilities | 427 | 409 |\n| Deferred revenue | 418 | 357 |\n| Accrued compensation and related expenses | 358 | 384 |\n| Accrued liabilities | 865 | 802 |\n| Accrued income taxes | 26 | 128 |\n| Current portion of long-term debt | 44 | 395 |\n| Total current liabilities | 7,122 | 6,925 |\n| **Long-Term Liabilities** | 704 | 877 |\n| **Long-Term Debt** | 1,321 | 1,339 |\n| **Contingencies and Commitments (Note 12)** | | |\n| **Equity** | | |\n| Best Buy Co., Inc. Shareholders' Equity | | |\n| Preferred stock, $1.00 par value: Authorized — 400,000 shares; Issued and outstanding — none | — | — |\n| Common stock, $0.10 par value: Authorized — 1.0 billion shares; Issued and outstanding — 311,108,000 and 323,779,000 shares, respectively | 31 | 32 |\n| Prepaid share repurchase | — | (55) |\n| Additional paid-in capital | — | — |\n| Retained earnings | 4,399 | 4,130 |\n| Accumulated other comprehensive income | 279 | 271 |\n| Total equity | 4,709 | 4,378 |\n| **Total Liabilities and Equity** | $ 13,856 | $ 13,519 |\n\nSee Notes to Consolidated Financial Statements.\n\n53",
+  "image_path": "data/pages/bestbuy-2017-10k/p0055.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "2cc8bbf8986b915cc2a159accbdf90b7fd07514306a5f7ed931fe17fe944451a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 691,
+    "seconds": 62.87
+  }
+}

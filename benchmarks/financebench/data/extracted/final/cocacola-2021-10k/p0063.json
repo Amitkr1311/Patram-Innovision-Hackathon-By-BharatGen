@@ -1,0 +1,24 @@
+{
+  "doc_id": "cocacola-2021-10k",
+  "page_num": 63,
+  "markdown_text": "THE COCA-COLA COMPANY AND SUBSIDIARIES\nCONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME\n(In millions)\n\n| Year Ended December 31, | 2021 | 2020 | 2019 |\n|---|---|---|---|\n| Consolidated Net Income | $ 9,804 | $ 7,768 | $ 8,985 |\n| Other Comprehensive Income: | | | |\n| Net foreign currency translation adjustments | (699) | (911) | 74 |\n| Net gains (losses) on derivatives | 214 | 15 | (54) |\n| Net change in unrealized gains (losses) on available-for-sale debt securities | (90) | (47) | 18 |\n| Net change in pension and other postretirement benefit liabilities | 712 | (267) | (159) |\n| Total Comprehensive Income | 9,941 | 6,558 | 8,864 |\n| Less: Comprehensive income (loss) attributable to noncontrolling interests | (101) | (132) | 110 |\n| Total Comprehensive Income Attributable to Shareowners of The Coca-Cola Company | $ 10,042 | $ 6,690 | $ 8,754 |\n\nRefer to Notes to Consolidated Financial Statements.\n\n61",
+  "image_path": "data/pages/cocacola-2021-10k/p0063.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "90bd7bc2e137b49fd425443f6aab51f5f5d2ee279ffa1d0eb17a59c1668662b8",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 274,
+    "seconds": 0.04
+  }
+}

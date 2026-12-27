@@ -1,0 +1,24 @@
+{
+  "doc_id": "bestbuy-2017-10k",
+  "page_num": 56,
+  "markdown_text": "Table of Contents\n\n## Consolidated Statements of Earnings\n\n* $ and shares in millions, except per share amounts\n\n| Fiscal Years Ended | January 28, 2017 | January 30, 2016 | January 31, 2015 |\n|---|---|---|---|\n| Revenue | $ 39,403 | $ 39,528 | $ 40,339 |\n| Cost of goods sold | 29,963 | 30,334 | 31,292 |\n| Restructuring charges — cost of goods sold | — | 3 | — |\n| Gross profit | 9,440 | 9,191 | 9,047 |\n| Selling, general and administrative expenses | 7,547 | 7,618 | 7,592 |\n| Restructuring charges | 39 | 198 | 5 |\n| Operating income | 1,854 | 1,375 | 1,450 |\n| Other income (expense) | | | |\n| Gain on sale of investments | 3 | 2 | 13 |\n| Investment income and other | 31 | 13 | 14 |\n| Interest expense | (72) | (80) | (90) |\n| Earnings from continuing operations before income tax expense | 1,816 | 1,310 | 1,387 |\n| Income tax expense | 609 | 503 | 141 |\n| Net earnings from continuing operations | 1,207 | 807 | 1,246 |\n| Gain (loss) from discontinued operations (Note 2), net of tax expense of $7, $1 and $0 | 21 | 90 | (11) |\n| Net earnings including noncontrolling interests | 1,228 | 897 | 1,235 |\n| Net earnings from discontinued operations attributable to noncontrolling interests | — | — | (2) |\n| Net earnings attributable to Best Buy Co., Inc. shareholders | $ 1,228 | $ 897 | $ 1,233 |\n| Basic earnings (loss) per share attributable to Best Buy Co., Inc. shareholders | | | |\n| Continuing operations | $ 3.79 | $ 2.33 | $ 3.57 |\n| Discontinued operations | 0.07 | 0.26 | (0.04) |\n| Basic earnings per share | $ 3.86 | $ 2.59 | $ 3.53 |\n| Diluted earnings (loss) per share attributable to Best Buy Co., Inc. shareholders | | | |\n| Continuing operations | $ 3.74 | $ 2.30 | $ 3.53 |\n| Discontinued operations | 0.07 | 0.26 | (0.04) |\n| Diluted earnings per share | $ 3.81 | $ 2.56 | $ 3.49 |\n| Weighted-average common shares outstanding | | | |\n| Basic | 318.5 | 346.5 | 349.5 |\n| Diluted | 322.6 | 350.7 | 353.6 |\n| See Notes to Consolidated Financial Statements. | | | |\n| 54 | | | |",
+  "image_path": "data/pages/bestbuy-2017-10k/p0056.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "42b16435db71a97f6631187d81661c36ef51ada4a99a5f2902b6cd2f8e5058ee",
+    "max_new_tokens": 8192,
+    "input_tokens": 6297,
+    "output_tokens": 710,
+    "seconds": 68.03
+  }
+}

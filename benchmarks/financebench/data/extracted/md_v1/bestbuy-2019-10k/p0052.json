@@ -1,0 +1,24 @@
+{
+  "doc_id": "bestbuy-2019-10k",
+  "page_num": 52,
+  "markdown_text": "Table of Contents\n\n# Consolidated Balance Sheets\n\n$ in millions, except per share and share amounts\n\n| | February 2, 2019 | February 3, 2018 |\n|---|---|---|\n| **Assets** | | |\n| Current assets | | |\n| Cash and cash equivalents | $ 1,980 | $ 1,101 |\n| Short-term investments | — | 2,032 |\n| Receivables, net | 1,015 | 1,049 |\n| Merchandise inventories | 5,409 | 5,209 |\n| Other current assets | 466 | 438 |\n| Total current assets | 8,870 | 9,829 |\n| Property and equipment | | |\n| Land and buildings | 637 | 623 |\n| Leasehold improvements | 2,119 | 2,327 |\n| Fixtures and equipment | 5,865 | 5,410 |\n| Property under capital and financing leases | 579 | 340 |\n| Gross property and equipment | 9,200 | 8,700 |\n| Less accumulated depreciation | 6,690 | 6,279 |\n| Net property and equipment | 2,510 | 2,421 |\n| Goodwill | 915 | 425 |\n| Other assets | 606 | 374 |\n| Total assets | $ 12,901 | $ 13,049 |\n| **Liabilities and equity** | | |\n| Current liabilities | | |\n| Accounts payable | $ 5,257 | $ 4,873 |\n| Unredeemed gift card liabilities | 290 | 385 |\n| Deferred revenue | 446 | 453 |\n| Accrued compensation and related expenses | 482 | 561 |\n| Accrued liabilities | 982 | 1,001 |\n| Current portion of long-term debt | 56 | 544 |\n| Total current liabilities | 7,513 | 7,817 |\n| Long-term liabilities | 750 | 809 |\n| Long-term debt | 1,332 | 811 |\n| Contingencies and commitments (Note 13) | | |\n| Equity | | |\n| Best Buy Co., Inc. Shareholders' Equity | | |\n| Preferred stock, $1.00 par value: Authorized — 400,000 shares; Issued and outstanding — none | — | — |\n| Common stock, $0.10 par value: Authorized — 1.0 billion shares; Issued and outstanding — 265,703,000 and 282,988,000 shares, respectively | 27 | 28 |\n| Additional paid-in capital | — | — |\n| Retained earnings | 2,985 | 3,270 |\n| Accumulated other comprehensive income | 294 | 314 |\n| Total equity | 3,306 | 3,612 |\n| Total liabilities and equity | $ 12,901 | $ 13,049 |\n\nSee Notes to Consolidated Financial Statements.\n\n50",
+  "image_path": "data/pages/bestbuy-2019-10k/p0052.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "b96f3379e1dbfbca9783d49f05bf96c3bf9687db10b0ecef9d836d5126628cfa",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 623,
+    "seconds": 56.78
+  }
+}

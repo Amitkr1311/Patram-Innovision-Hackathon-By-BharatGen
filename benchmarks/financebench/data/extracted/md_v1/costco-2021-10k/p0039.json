@@ -1,0 +1,24 @@
+{
+  "doc_id": "costco-2021-10k",
+  "page_num": 39,
+  "markdown_text": "Table of Contents\n\n# COSTCO WHOLESALE CORPORATION\n## CONSOLIDATED STATEMENTS OF EQUITY\n### (amounts in millions)\n\n| | Common Stock Shares (000's) | Common Stock Amount | Additional Paid-in Capital | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Total Costco Stockholders' Equity | Noncontrolling Interests | Total Equity |\n|---|---|---|---|---|---|---|---|---|\n| BALANCE AT SEPTEMBER 2, 2018 | 438,189 | $ 4 | $ 6,107 | $ (1,199) | $ 7,887 | $ 12,799 | $ 304 | $ 13,103 |\n| Net income | — | — | — | — | 3,659 | 3,659 | 45 | 3,704 |\n| Foreign-currency translation adjustment and other, net | — | — | — | (237) | — | (237) | (8) | (245) |\n| Stock-based compensation | — | — | 598 | — | — | 598 | — | 598 |\n| Release of vested restricted stock units (RSUs), including tax effects | 2,533 | — | (272) | — | — | (272) | — | (272) |\n| Repurchases of common stock | (1,097) | — | (16) | — | (231) | (247) | — | (247) |\n| Cash dividends declared and other | — | — | — | — | (1,057) | (1,057) | — | (1,057) |\n| BALANCE AT SEPTEMBER 1, 2019 | 439,625 | 4 | 6,417 | (1,436) | 10,258 | 15,243 | 341 | 15,584 |\n| Net income | — | — | — | — | 4,002 | 4,002 | 57 | 4,059 |\n| Foreign-currency translation adjustment and other, net | — | — | — | 139 | — | 139 | 23 | 162 |\n| Stock-based compensation | — | — | 621 | — | — | 621 | — | 621 |\n| Release of vested RSUs, including tax effects | 2,273 | — | (330) | — | — | (330) | — | (330) |\n| Repurchases of common stock | (643) | — | (10) | — | (188) | (198) | — | (198) |\n| Cash dividends declared | — | — | — | — | (1,193) | (1,193) | — | (1,193) |\n| BALANCE AT AUGUST 30, 2020 | 441,255 | 4 | 6,698 | (1,297) | 12,879 | 18,284 | 421 | 18,705 |\n| Net income | — | — | — | — | 5,007 | 5,007 | 72 | 5,079 |\n| Foreign-currency translation adjustment and other, net | — | — | — | 160 | — | 160 | 21 | 181 |\n| Stock-based compensation | — | — | 668 | — | — | 668 | — | 668 |\n| Release of vested RSUs, including tax effects | 1,928 | — | (312) | — | — | (312) | — | (312) |\n| Repurchases of common stock | (1,358) | — | (23) | — | (472) | (495) | — | (495) |\n| Cash dividends declared | — | — | — | — | (5,748) | (5,748) | — | (5,748) |\n| BALANCE AT AUGUST 29, 2021 | 441,825 | $ 4 | $ 7,031 | $ (1,137) | $ 11,666 | $ 17,564 | $ 514 | $ 18,078 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n39",
+  "image_path": "data/pages/costco-2021-10k/p0039.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "df1daf6484bf2d5107544589edf24222f0fa19fb34e1dea4f42d5906836fc935",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 905,
+    "seconds": 81.44
+  }
+}

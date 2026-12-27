@@ -1,0 +1,24 @@
+{
+  "doc_id": "amazon-2019-10k",
+  "page_num": 38,
+  "markdown_text": "Table of Contents\n\nAMAZON.COM, INC.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(in millions, except per share data)\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2017 | 2018 | 2019 |\n| Net product sales | $ 118,573 | $ 141,915 | $ 160,408 |\n| Net service sales | 59,293 | 90,972 | 120,114 |\n| Total net sales | 177,866 | 232,887 | 280,522 |\n| Operating expenses: | | | |\n| Cost of sales | 111,934 | 139,156 | 165,536 |\n| Fulfillment | 25,249 | 34,027 | 40,232 |\n| Technology and content | 22,620 | 28,837 | 35,931 |\n| Marketing | 10,069 | 13,814 | 18,878 |\n| General and administrative | 3,674 | 4,336 | 5,203 |\n| Other operating expense (income), net | 214 | 296 | 201 |\n| Total operating expenses | 173,760 | 220,466 | 265,981 |\n| Operating income | 4,106 | 12,421 | 14,541 |\n| Interest income | 202 | 440 | 832 |\n| Interest expense | (848) | (1,417) | (1,600) |\n| Other income (expense), net | 346 | (183) | 203 |\n| Total non-operating income (expense) | (300) | (1,160) | (565) |\n| Income before income taxes | 3,806 | 11,261 | 13,976 |\n| Provision for income taxes | (769) | (1,197) | (2,374) |\n| Equity-method investment activity, net of tax | (4) | 9 | (14) |\n| Net income | $ 3,033 | $ 10,073 | $ 11,588 |\n| Basic earnings per share | $ 6.32 | $ 20.68 | $ 23.46 |\n| Diluted earnings per share | $ 6.15 | $ 20.14 | $ 23.01 |\n| Weighted-average shares used in computation of earnings per share: | | | |\n| Basic | 480 | 487 | 494 |\n| Diluted | 493 | 500 | 504 |\n\nSee accompanying notes to consolidated financial statements.\n\n38",
+  "image_path": "data/pages/amazon-2019-10k/p0038.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "a84aec30e2ea24556436faaa7e5e849d3477da6d1a9b28cfa403b5d2b36a0617",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 550,
+    "seconds": 50.53
+  }
+}

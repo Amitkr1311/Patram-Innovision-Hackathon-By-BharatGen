@@ -1,0 +1,24 @@
+{
+  "doc_id": "pepsico-2021-10k",
+  "page_num": 63,
+  "markdown_text": "Table of Contents\n\n# Consolidated Statement of Cash Flows\nPepsiCo, Inc. and Subsidiaries\nFiscal years ended December 25, 2021, December 26, 2020 and December 28, 2019\n(in millions)\n\n| | 2021 | 2020 | 2019 |\n|---|---|---|---|\n| **Operating Activities** | | | |\n| Net income | $ 7,679 | $ 7,175 | $ 7,353 |\n| Depreciation and amortization | 2,710 | 2,548 | 2,432 |\n| Operating lease right-of-use asset amortization | 505 | 478 | 412 |\n| Share-based compensation expense | 301 | 264 | 237 |\n| Restructuring and impairment charges | 247 | 289 | 370 |\n| Cash payments for restructuring charges | (256) | (255) | (350) |\n| Acquisition and divestiture-related charges | (4) | 255 | 55 |\n| Cash payments for acquisition and divestiture-related charges | (176) | (131) | (10) |\n| Pension and retiree medical plan expenses | 123 | 408 | 519 |\n| Pension and retiree medical plan contributions | (785) | (562) | (716) |\n| Deferred income taxes and other tax charges and credits | 298 | 361 | 453 |\n| Tax expense/(benefit) related to the TCJ Act | 190 | — | (8) |\n| Tax payments related to the TCJ Act | (309) | (78) | (423) |\n| Change in assets and liabilities: | | | |\n| Accounts and notes receivable | (651) | (420) | (650) |\n| Inventories | (582) | (516) | (190) |\n| Prepaid expenses and other current assets | 159 | 26 | (87) |\n| Accounts payable and other current liabilities | 1,762 | 766 | 735 |\n| Income taxes payable | 30 | (159) | (287) |\n| Other, net | 375 | 164 | (196) |\n| **Net Cash Provided by Operating Activities** | **11,616** | **10,613** | **9,649** |\n| | | | |\n| **Investing Activities** | | | |\n| Capital spending | (4,625) | (4,240) | (4,232) |\n| Sales of property, plant and equipment | 166 | 55 | 170 |\n| Acquisitions, net of cash acquired, and investments in noncontrolled affiliates | (61) | (6,372) | (2,717) |\n| Divestitures and sales of investments in noncontrolled affiliates | 169 | 6 | 253 |\n| Short-term investments, by original maturity: | | | |\n| More than three months - purchases | — | (1,135) | — |\n| More than three months - maturities | 1,135 | — | 16 |\n| More than three months - sales | — | — | 62 |\n| Three months or less, net | (58) | 27 | 19 |\n| Other investing, net | 5 | 40 | (8) |\n| **Net Cash Used for Investing Activities** | **(3,269)** | **(11,619)** | **(6,437)** |\n\n(Continued on following page)\n\n61",
+  "image_path": "data/pages/pepsico-2021-10k/p0063.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "c6eb7836cac1b03d02097ac168a1273fe4df76fbd65bd2d3c542d0fa676f7f98",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 743,
+    "seconds": 67.24
+  }
+}

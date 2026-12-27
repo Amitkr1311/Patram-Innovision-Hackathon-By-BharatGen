@@ -1,0 +1,24 @@
+{
+  "doc_id": "lockheedmartin-2021-10k",
+  "page_num": 67,
+  "markdown_text": "Table of Contents\n\n# Lockheed Martin Corporation\n## Consolidated Statements of Comprehensive Income\n### (in millions)\n\n| | Years Ended December 31, | | |\n|---|---|---|---|\n| | 2021 | 2020 | 2019 |\n| Net earnings | $ 6,315 | $ 6,833 | $ 6,230 |\n| Other comprehensive income (loss), net of tax | | | |\n| Postretirement benefit plans | | | |\n| Net other comprehensive income (loss) recognized during the period, net of tax of $925 million in 2021, $292 million in 2020 and $586 million in 2019 | 3,404 | (1,067) | (2,182) |\n| Amounts reclassified from accumulated other comprehensive loss, net of tax of $130 million in 2021, $119 million in 2020 and $247 million in 2019 | 477 | 440 | 908 |\n| Pension settlement charge, net of tax of $355 million in 2021 | 1,310 | — | — |\n| Other, net | (76) | 60 | 41 |\n| Other comprehensive income (loss), net of tax | 5,115 | (567) | (1,233) |\n| Comprehensive income | $ 11,430 | $ 6,266 | $ 4,997 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n67",
+  "image_path": "data/pages/lockheedmartin-2021-10k/p0067.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "cce5b86dc0aab818bde596b330286f9db2d9e682cef26d253aa80afb1ffe97c1",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 312,
+    "seconds": 0.05
+  }
+}

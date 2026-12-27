@@ -1,0 +1,24 @@
+{
+  "doc_id": "boeing-2018-10k",
+  "page_num": 53,
+  "markdown_text": "Table of Contents\n\nThe Boeing Company and Subsidiaries\nConsolidated Statements of Cash Flows\n\n(Dollars in millions)\n\n| Years ended December 31, | 2018 | 2017 | 2016 |\n|---|---|---|---|\n| Cash flows – operating activities: | | | |\n| Net earnings | $10,460 | $8,458 | $5,034 |\n| Adjustments to reconcile net earnings to net cash provided by operating activities: | | | |\n| Non-cash items – | | | |\n| Share-based plans expense | 202 | 202 | 190 |\n| Depreciation and amortization | 2,114 | 2,047 | 1,889 |\n| Investment/asset impairment charges, net | 93 | 113 | 90 |\n| Customer financing valuation (benefit)/expense | (3) | 2 | (7) |\n| (Gain)/loss on dispositions, net | (75) | (21) | 7 |\n| Other charges and credits, net | 247 | 293 | 371 |\n| Changes in assets and liabilities – | | | |\n| Accounts receivable | (795) | (840) | 326 |\n| Unbilled receivables | (1,826) | (1,600) | 792 |\n| Advances and progress billings | 2,636 | 4,700 | (1,362) |\n| Inventories | 568 | (1,403) | 4,004 |\n| Other current assets | 98 | (19) | (200) |\n| Accounts payable | 2 | 130 | 622 |\n| Accrued liabilities | 1,117 | 335 | 312 |\n| Income taxes receivable, payable and deferred | (180) | 656 | (734) |\n| Other long-term liabilities | 87 | 94 | (68) |\n| Pension and other postretirement plans | (153) | (582) | 153 |\n| Customer financing, net | 120 | 1,041 | (662) |\n| Other | 610 | (260) | (261) |\n| Net cash provided by operating activities | 15,322 | 13,346 | 10,496 |\n| Cash flows – investing activities: | | | |\n| Property, plant and equipment additions | (1,722) | (1,739) | (2,613) |\n| Property, plant and equipment reductions | 120 | 92 | 38 |\n| Acquisitions, net of cash acquired | (3,230) | (324) | (297) |\n| Contributions to investments | (2,607) | (3,569) | (1,719) |\n| Proceeds from investments | 2,898 | 3,607 | 1,206 |\n| Purchase of distribution rights | (69) | (131) | |\n| Other | (11) | 6 | 7 |\n| Net cash used by investing activities | (4,621) | (2,058) | (3,378) |\n| Cash flows – financing activities: | | | |\n| New borrowings | 8,548 | 2,077 | 1,325 |\n| Debt repayments | (7,183) | (953) | (1,359) |\n| Repayments of distribution rights and other asset financing | | | (24) |\n| Contributions from noncontrolling interests | 35 | | |\n| Stock options exercised | 81 | 311 | 321 |\n| Employee taxes on certain share-based payment arrangements | (257) | (132) | (93) |\n| Common shares repurchased | (9,000) | (9,236) | (7,001) |\n| Dividends paid | (3,946) | (3,417) | (2,756) |\n| Net cash used by financing activities | (11,722) | (11,350) | (9,587) |\n| Effect of exchange rate changes on cash and cash equivalents | (53) | 80 | (33) |\n| Net (decrease) / increase in cash & cash equivalents, including restricted | (1,074) | 18 | (2,502) |\n| Cash & cash equivalents, including restricted, at beginning of year | 8,887 | 8,869 | 11,371 |\n| Cash & cash equivalents, including restricted, at end of year | 7,813 | 8,887 | 8,869 |\n| Less restricted cash & cash equivalents, included in Investments | 176 | 74 | 68 |\n| Cash and cash equivalents at end of year | $7,637 | $8,813 | $8,801 |",
+  "image_path": "data/pages/boeing-2018-10k/p0053.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "b8a3efe3f3d7be23a6a4ade2b1c7edb5c0b4fc3b72458d6d036cca945ecff84d",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1009,
+    "seconds": 90.61
+  }
+}

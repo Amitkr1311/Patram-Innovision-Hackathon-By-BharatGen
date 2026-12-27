@@ -1,0 +1,24 @@
+{
+  "doc_id": "bestbuy-2019-10k",
+  "page_num": 53,
+  "markdown_text": "Table of Contents\n\n## Consolidated Statements of Earnings\n\n* $ and shares in millions, except per share amounts\n\n| Fiscal Years Ended | February 2, 2019 | February 3, 2018 | January 28, 2017 |\n|---|---|---|---|\n| Revenue | $ 42,879 | $ 42,151 | $ 39,403 |\n| Cost of goods sold | 32,918 | 32,275 | 29,963 |\n| Gross profit | 9,961 | 9,876 | 9,440 |\n| Selling, general and administrative expenses | 8,015 | 8,023 | 7,547 |\n| Restructuring charges | 46 | 10 | 39 |\n| Operating income | 1,900 | 1,843 | 1,854 |\n| Other income (expense): | | | |\n| Gain on sale of investments | 12 | 1 | 3 |\n| Investment income and other | 49 | 48 | 31 |\n| Interest expense | (73) | (75) | (72) |\n| Earnings from continuing operations before income tax expense | 1,888 | 1,817 | 1,816 |\n| Income tax expense | 424 | 818 | 609 |\n| Net earnings from continuing operations | 1,464 | 999 | 1,207 |\n| Gain from discontinued operations (Note 3), net of tax expense of $0, $0 and $7, respectively | — | 1 | 21 |\n| Net earnings | $ 1,464 | $ 1,000 | $ 1,228 |\n\n| Basic earnings per share | | | |\n|---|---|---|---|\n| Continuing operations | $ 5.30 | $ 3.33 | $ 3.79 |\n| Discontinued operations | — | — | 0.07 |\n| Basic earnings per share | $ 5.30 | $ 3.33 | $ 3.86 |\n| Diluted earnings per share | | | |\n| Continuing operations | $ 5.20 | $ 3.26 | $ 3.74 |\n| Discontinued operations | — | — | 0.07 |\n| Diluted earnings per share | $ 5.20 | $ 3.26 | $ 3.81 |\n| Weighted-average common shares outstanding | | | |\n| Basic | 276.4 | 300.4 | 318.5 |\n| Diluted | 281.4 | 307.1 | 322.6 |\n| See Notes to Consolidated Financial Statements. | | | |\n| 51 | | | |",
+  "image_path": "data/pages/bestbuy-2019-10k/p0053.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "b0f7220ca4084cf97d585b2ad3b1b2586a65593c0ee733a3ada55e280669fde2",
+    "max_new_tokens": 8192,
+    "input_tokens": 6277,
+    "output_tokens": 590,
+    "seconds": 57.82
+  }
+}

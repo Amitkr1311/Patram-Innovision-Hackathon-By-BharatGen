@@ -1,0 +1,24 @@
+{
+  "doc_id": "block-2020-10k",
+  "page_num": 85,
+  "markdown_text": "SQUARE, INC.\nCONSOLIDATED BALANCE SHEETS\n*(In thousands, except share and per share data)*\n\n| | December 31, | |\n|---|---|---|\n| | 2020 | 2019 |\n| **Assets** | | |\n| Current assets: | | |\n| Cash and cash equivalents | $ 3,158,058 | $ 1,047,118 |\n| Investments in short-term debt securities | 695,112 | 492,456 |\n| Settlements receivable | 1,024,895 | 588,692 |\n| Customer funds | 2,037,832 | 676,292 |\n| Loans held for sale | 462,665 | 164,834 |\n| Other current assets | 383,067 | 250,409 |\n| Total current assets | 7,761,629 | 3,219,801 |\n| Property and equipment, net | 233,520 | 149,194 |\n| Goodwill | 316,701 | 266,345 |\n| Acquired intangible assets, net | 137,612 | 69,079 |\n| Investments in long-term debt securities | 463,950 | 537,303 |\n| Operating lease right-of-use assets | 456,888 | 113,148 |\n| Other non-current assets | 499,250 | 196,388 |\n| Total assets | $ 9,869,550 | $ 4,551,258 |\n| **Liabilities and Stockholders' Equity** | | |\n| Current liabilities: | | |\n| Customers payable | $ 3,009,051 | $ 1,273,135 |\n| Settlements payable | 239,362 | 95,834 |\n| Accrued expenses and other current liabilities | 360,850 | 297,841 |\n| Operating lease liabilities, current | 52,747 | 27,275 |\n| PPP Liquidity Facility advances | 464,094 | — |\n| Total current liabilities | 4,126,104 | 1,694,085 |\n| Long-term debt | 2,586,924 | 938,832 |\n| Operating lease liabilities, non-current | 389,662 | 108,830 |\n| Other non-current liabilities | 85,291 | 94,461 |\n| Total liabilities | 7,187,981 | 2,836,208 |\n| Commitments and contingencies (Note 18) | | |\n| Stockholders' equity: | | |\n| Preferred stock, $0.0000001 par value: 100,000,000 shares authorized at December 31, 2020 and December 31, 2019. None issued and outstanding at December 31, 2020 and December 31, 2019. | — | — |\n| Class A common stock, $0.0000001 par value: 1,000,000,000 shares authorized at December 31, 2020 and December 31, 2019; 390,187,079 and 352,386,562 issued and outstanding at December 31, 2020 and December 31, 2019, respectively. | — | — |\n| Class B common stock, $0.0000001 par value: 500,000,000 shares authorized at December 31, 2020 and December 31, 2019; 65,997,697 and 80,410,158 issued and outstanding at December 31, 2020 and December 31, 2019, respectively. | — | — |\n| Additional paid-in capital | 2,955,464 | 2,223,749 |\n| Accumulated other comprehensive income | 23,328 | 1,629 |\n| Accumulated deficit | (297,223) | (510,328) |\n| Total stockholders' equity | 2,681,569 | 1,715,050 |\n| Total liabilities and stockholders' equity | $ 9,869,550 | $ 4,551,258 |\n\nSee accompanying notes to consolidated financial statements.\n\n84",
+  "image_path": "data/pages/block-2020-10k/p0085.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "6d2390d25142fa10ffae06daf8e41b102a3dac21d8c1610fd519ec55d2b17447",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 863,
+    "seconds": 77.64
+  }
+}

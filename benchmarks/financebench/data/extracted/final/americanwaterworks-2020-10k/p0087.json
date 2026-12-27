@@ -1,0 +1,24 @@
+{
+  "doc_id": "americanwaterworks-2020-10k",
+  "page_num": 87,
+  "markdown_text": "Table of Contents\n\n# American Water Works Company, Inc. and Subsidiary Companies\n## Consolidated Statements of Changes in Shareholders' Equity\n(In millions, except per share data)\n\n| | Common Stock | | | Retained Earnings (Accumulated Deficit) | Accumulated Other Comprehensive Loss | Treasury Stock | | Total Shareholders' Equity |\n|---|---|---|---|---|---|---|---|---|\n| | Shares | Par Value | Paid-in Capital | | | Shares | At Cost | |\n| Balance as of December 31, 2017 | 182.5 | $ 2 | $ 6,432 | $ (723) | $ (79) | (4.1) | $ (247) | $ 5,385 |\n| Cumulative effect of change in accounting principle | — | — | — | 20 | — | — | — | 20 |\n| Net income attributable to common shareholders | — | — | — | 567 | — | — | — | 567 |\n| Common stock issuances (a) | 2.9 | — | 225 | (1) | — | (0.1) | (5) | 219 |\n| Repurchases of common stock | — | — | — | — | — | (0.5) | (45) | (45) |\n| Net other comprehensive income | — | — | — | — | 45 | — | — | 45 |\n| Dividends ($1.82 declared per common share) | — | — | — | (327) | — | — | — | (327) |\n| Balance as of December 31, 2018 | 185.4 | $ 2 | $ 6,657 | $ (464) | $ (34) | (4.7) | $ (297) | $ 5,864 |\n| Cumulative effect of change in accounting principle | — | — | — | (2) | — | — | — | (2) |\n| Net income attributable to common shareholders | — | — | — | 621 | — | — | — | 621 |\n| Common stock issuances (a) | 0.5 | — | 43 | — | — | (0.1) | (5) | 38 |\n| Repurchases of common stock | — | — | — | — | — | (0.3) | (36) | (36) |\n| Net other comprehensive income | — | — | — | — | (2) | — | — | (2) |\n| Dividends ($2.00 declared per common share) | — | — | — | (362) | — | — | — | (362) |\n| Balance as of December 31, 2019 | 185.9 | $ 2 | $ 6,700 | $ (207) | $ (36) | (5.1) | $ (338) | $ 6,121 |\n| Net income attributable to common shareholders | — | — | — | 709 | — | — | — | 709 |\n| Common stock issuances (a) | 0.6 | — | 47 | — | — | (0.1) | (10) | 37 |\n| Net other comprehensive income | — | — | — | — | (13) | — | — | (13) |\n| Dividends ($2.20 declared per common share) | — | — | — | (400) | — | — | — | (400) |---|\n| Balance as of December 31, 2020 | 186.5 | $ 2 | $ 6,747 | $ 102 | $ (49) | (5.2) | $ (348) | $ 6,454 |\n\n(a) Includes stock-based compensation, employee stock purchase plan and direct stock reinvestment and purchase plan activity, as well as the issuance of shares in order to fund to the purchase of Pivotal Home Solutions (“Pivotal”) in 2018.\n\nThe accompanying notes are an integral part of these Consolidated Financial Statements.\n\n85",
+  "image_path": "data/pages/americanwaterworks-2020-10k/p0087.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "7bf742ffd29510425fd9718bdcf3778d724f8f359846c58594e507f9efb6ca0f",
+    "max_new_tokens": 8192,
+    "input_tokens": 6313,
+    "output_tokens": 937,
+    "seconds": 87.73
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "block-2020-10k",
+  "page_num": 89,
+  "markdown_text": "| | Convertible preferred stock Shares | Convertible preferred stock Amount | Class A and B common stock Shares | Class A and B common stock Amount | Additional paid-in capital | Accumulated other comprehensive income (loss) | Accumulated deficit | Total stockholders' equity |\n|---|---|---|---|---|---|---|---|---|\n| Issuance of common stock in connection with business combination | — | — | 607,974 | — | 35,319 | — | — | 35,319 |\n| Change in other comprehensive loss | — | — | — | — | — | 21,699 | — | 21,699 |\n| Share-based compensation | — | — | — | — | 411,673 | — | — | 411,673 |\n| Tax withholding related to vesting of restricted stock units | — | — | (2,852,127) | — | (314,019) | — | — | (314,019) |\n| Conversion feature of convertible senior notes, due 2027, net of allocated costs | — | — | — | — | 109,207 | — | — | 109,207 |\n| Purchase of bond hedges in conjunction with issuance of convertible senior notes, due 2027 | — | — | — | — | (104,305) | — | — | (104,305) |\n| Sale of warrants in conjunction with issuance of convertible senior notes, due 2027 | — | — | — | — | 68,022 | — | — | 68,022 |\n| Conversion feature of convertible senior notes, due 2026, net of allocated costs | — | — | — | — | 85,594 | — | — | 85,594 |\n| Purchase of bond hedges in conjunction with issuance of convertible senior notes, due 2026 | — | — | — | — | (84,640) | — | — | (84,640) |\n| Sale of warrants in conjunction with issuance of convertible senior notes, due 2026 | — | — | — | — | 64,573 | — | — | 64,573 |\n| Conversion feature of convertible senior notes, due 2025, net of allocated costs | — | — | — | — | 152,258 | — | — | 152,258 |\n| Purchase of bond hedges in conjunction with issuance of convertible senior notes, due 2025 | — | — | — | — | (149,200) | — | — | (149,200) |\n| Sale of warrants in conjunction with issuance of convertible senior notes, due 2025 | — | — | — | — | 99,500 | — | — | 99,500 |\n| Issuance of common stock in conjunction with the conversion of senior notes, due 2022 | — | — | 8,853,484 | — | 195,749 | — | — | 195,749 |\n| Exercise of bond hedges in conjunction with the conversion of senior notes, due 2022 | — | — | (2,234,913) | — | — | — | — | — |\n| Balance at December 31, 2020 | — | $ — | 456,184,776 | $ — | $ 2,955,464 | $ 23,328 | $ (297,223) | $ 2,681,569 |\n\nSee accompanying notes to consolidated financial statements.\n\n88",
+  "image_path": "data/pages/block-2020-10k/p0089.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "b72d95bc019c40fe9d1774335e652966372adb3fe0eb16db7f93dbf3932e5390",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 736,
+    "seconds": 0.04
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "pepsico-2021-10k",
+  "page_num": 62,
+  "markdown_text": "Table of Contents\n\n# Consolidated Statement of Comprehensive Income\n\nPepsiCo, Inc. and Subsidiaries\nFiscal years ended December 25, 2021, December 26, 2020 and December 28, 2019\n(in millions)\n\n| | 2021 | 2020 | 2019 |\n|---|---|---|---|\n| Net income | $ 7,679 | $ 7,175 | $ 7,353 |\n| Other comprehensive income/(loss), net of taxes: | | | |\n| Net currency translation adjustment | (369) | (650) | 628 |\n| Net change on cash flow hedges | 155 | 7 | (90) |\n| Net pension and retiree medical adjustments | 770 | (532) | 283 |\n| Other | 22 | (1) | (2) |\n| | 578 | (1,176) | 819 |\n| Comprehensive income | 8,257 | 5,999 | 8,172 |\n| Less: Comprehensive income attributable to noncontrolling interests | 61 | 55 | 39 |\n| Comprehensive Income Attributable to PepsiCo | $ 8,196 | $ 5,944 | $ 8,133 |\n\nSee accompanying notes to the consolidated financial statements.\n\n60",
+  "image_path": "data/pages/pepsico-2021-10k/p0062.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "594caf9745afc03975f617b9f0bb713f4872e2e499f981baeb014fdf65b6ccda",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 278,
+    "seconds": 27.44
+  }
+}

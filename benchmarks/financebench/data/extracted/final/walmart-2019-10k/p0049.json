@@ -1,0 +1,24 @@
+{
+  "doc_id": "walmart-2019-10k",
+  "page_num": 49,
+  "markdown_text": "Walmart Inc.\n## Consolidated Statements of Comprehensive Income\n\n| | Fiscal Years Ended January 31, | | |\n|---|---|---|---|\n| (Amounts in millions) | 2019 | 2018 | 2017 |\n| Consolidated net income | $ 7,179 | $ 10,523 | $ 14,293 |\n| Consolidated net income attributable to noncontrolling interest | (509) | (661) | (650) |\n| Consolidated net income attributable to Walmart | 6,670 | 9,862 | 13,643 |\n| Other comprehensive income (loss), net of income taxes | | | |\n| Currency translation and other | (226) | 2,540 | (3,027) |\n| Net investment hedges | 272 | (405) | 413 |\n| Cash flow hedges | (290) | 437 | 21 |\n| Minimum pension liability | 131 | 147 | (397) |\n| Unrealized gain on available-for-sale securities | — | 1,501 | 145 |\n| Other comprehensive income (loss), net of income taxes | (113) | 4,220 | (2,845) |\n| Other comprehensive (income) loss attributable to noncontrolling interest | 188 | (169) | 210 |\n| Other comprehensive income (loss) attributable to Walmart | 75 | 4,051 | (2,635) |\n| Comprehensive income, net of income taxes | 7,066 | 14,743 | 11,448 |\n| Comprehensive (income) loss attributable to noncontrolling interest | (321) | (830) | (440) |\n| Comprehensive income attributable to Walmart | $ 6,745 | $ 13,913 | $ 11,008 |\n\nSee accompanying notes.\n\n49",
+  "image_path": "data/pages/walmart-2019-10k/p0049.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "4e4a3d81c03883397ba512a71e8d6bb51804177c22a2bfa0d07fa62d2740b767",
+    "max_new_tokens": 8192,
+    "input_tokens": 6228,
+    "output_tokens": 389,
+    "seconds": 41.0
+  }
+}

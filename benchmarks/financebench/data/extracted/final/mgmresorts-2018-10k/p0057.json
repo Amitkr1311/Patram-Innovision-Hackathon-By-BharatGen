@@ -1,0 +1,24 @@
+{
+  "doc_id": "mgmresorts-2018-10k",
+  "page_num": 57,
+  "markdown_text": "MGM RESORTS INTERNATIONAL AND SUBSIDIARIES\nCONSOLIDATED BALANCE SHEETS\n*(In thousands, except share data)*\n\n| | December 31, | |\n|---|---|---|\n| | 2018 | 2017 |\n| **ASSETS** | | |\n| **Current assets** | | |\n| Cash and cash equivalents | $ 1,526,762 | $ 1,499,995 |\n| Accounts receivable, net | 657,206 | 542,273 |\n| Inventories | 110,831 | 102,292 |\n| Income tax receivable | 28,431 | 42,551 |\n| Prepaid expenses and other | 203,548 | 189,244 |\n| Total current assets | 2,526,778 | 2,376,355 |\n| **Property and equipment, net** | 20,729,888 | 19,635,459 |\n| **Other assets** | | |\n| Investments in and advances to unconsolidated affiliates | 732,867 | 1,033,297 |\n| Goodwill | 1,821,392 | 1,806,531 |\n| Other intangible assets, net | 3,944,463 | 3,877,960 |\n| Other long-term assets, net | 455,318 | 430,440 |\n| Total other assets | 6,954,040 | 7,148,228 |\n| | $ 30,210,706 | $ 29,160,042 |\n| **LIABILITIES AND STOCKHOLDERS' EQUITY** | | |\n| **Current liabilities** | | |\n| Accounts payable | $ 302,578 | $ 255,028 |\n| Construction payable | 311,793 | 474,807 |\n| Current portion of long-term debt | 43,411 | 158,042 |\n| Accrued interest on long-term debt | 140,046 | 135,785 |\n| Other accrued liabilities | 2,151,054 | 2,114,635 |\n| Total current liabilities | 2,948,882 | 3,138,297 |\n| Deferred income taxes, net | 1,342,538 | 1,295,375 |\n| Long-term debt, net | 15,088,005 | 12,751,052 |\n| Other long-term obligations | 259,240 | 284,416 |\n| Commitments and contingencies (Note 11) | | |\n| Redeemable noncontrolling interests | 102,250 | 79,778 |\n| Stockholders' equity | | |\n| Common stock, $.01 par value: authorized 1,000,000,000 shares, issued and outstanding 527,479,528 and 566,275,789 shares | 5,275 | 5,663 |\n| Capital in excess of par value | 4,092,085 | 5,357,709 |\n| Retained earnings | 2,423,479 | 2,217,299 |\n| Accumulated other comprehensive loss | (8,556) | (3,610) |\n| Total MGM Resorts International stockholders' equity | 6,512,283 | 7,577,061 |\n| Noncontrolling interests | 3,957,508 | 4,034,063 |\n| Total stockholders' equity | 10,469,791 | 11,611,124 |\n| | $ 30,210,706 | $ 29,160,042 |\n\n*The accompanying notes are an integral part of these consolidated financial statements.*\n\n55",
+  "image_path": "data/pages/mgmresorts-2018-10k/p0057.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "6ee27cff1fc495c113407a02ef1d1b6bf8ab854da408897255eb2dfa46375e32",
+    "max_new_tokens": 8192,
+    "input_tokens": 6274,
+    "output_tokens": 780,
+    "seconds": 73.75
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "americanwaterworks-2020-10k",
+  "page_num": 85,
+  "markdown_text": "Table of Contents\n\nAmerican Water Works Company, Inc. and Subsidiary Companies\nConsolidated Statements of Comprehensive Income\n(In millions)\n\n| | For the Years Ended December 31, | | |\n|---|---|---|---|\n| | 2020 | 2019 | 2018 |\n| Net income attributable to common shareholders | $ 709 | $ 621 | $ 567 |\n| Other comprehensive income (loss), net of tax: | | | |\n| Change in employee benefit plan funded status, net of tax of $(4), $3 and $20 in 2020, 2019 and 2018, respectively | (12) | 8 | 60 |\n| Defined benefit pension plan actuarial loss, net of tax of $1, $1 and $3 in 2020, 2019 and 2018, respectively | 3 | 4 | 7 |\n| Pension reclassification from accumulated other comprehensive loss of tax effects resulting from the Tax Cuts and Jobs Act | — | — | (22) |\n| Foreign currency translation adjustment | — | (1) | — |\n| Unrealized loss on cash flow hedges, net of tax of $(1), $(5) and $0 in 2020, 2019 and 2018, respectively | (4) | (13) | (2) |\n| Cash flow hedges reclassification from accumulated other comprehensive loss of tax effects resulting from the Tax Cuts and Jobs Act | — | — | 2 |\n| Net other comprehensive income (loss) | (13) | (2) | 45 |\n| Comprehensive income attributable to common shareholders | $ 696 | $ 619 | $ 612 |\n\nThe accompanying notes are an integral part of these Consolidated Financial Statements.\n\n83",
+  "image_path": "data/pages/americanwaterworks-2020-10k/p0085.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "a354ef81e1a1edcca1c985874fe7b7e303c7e53283cca95623d476da2f2324ba",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 374,
+    "seconds": 0.04
+  }
+}

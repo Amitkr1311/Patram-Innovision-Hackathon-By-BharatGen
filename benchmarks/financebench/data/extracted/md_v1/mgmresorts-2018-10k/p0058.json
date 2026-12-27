@@ -1,0 +1,24 @@
+{
+  "doc_id": "mgmresorts-2018-10k",
+  "page_num": 58,
+  "markdown_text": "MGM RESORTS INTERNATIONAL AND SUBSIDIARIES\nCONSOLIDATED STATEMENTS OF OPERATIONS\n*(In thousands, except per share data)*\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2018 | 2017 | 2016 |\n| **Revenues** | | | |\n| Casino | $ 5,753,150 | $ 5,016,426 | $ 4,108,126 |\n| Rooms | 2,212,573 | 2,152,741 | 2,003,027 |\n| Food and beverage | 1,959,021 | 1,871,969 | 1,727,805 |\n| Entertainment, retail and other | 1,412,860 | 1,354,301 | 1,242,159 |\n| Reimbursed costs | 425,492 | 402,042 | 397,152 |\n| | 11,763,096 | 10,797,479 | 9,478,269 |\n| **Expenses** | | | |\n| Casino | 3,199,775 | 2,673,397 | 2,213,922 |\n| Rooms | 791,761 | 748,947 | 697,977 |\n| Food and beverage | 1,501,868 | 1,414,611 | 1,310,969 |\n| Entertainment, retail and other | 999,979 | 954,125 | 901,201 |\n| Reimbursed costs | 425,492 | 402,042 | 397,152 |\n| General and administrative | 1,764,638 | 1,559,575 | 1,378,534 |\n| Corporate expense | 419,204 | 356,872 | 312,705 |\n| NV Energy exit expense | — | (40,629) | 139,335 |\n| Preopening and start-up expenses | 151,392 | 118,475 | 140,075 |\n| Property transactions, net | 9,147 | 50,279 | 17,078 |\n| Gain on Borgata transaction | — | — | (430,118) |\n| Depreciation and amortization | 1,178,044 | 993,480 | 849,527 |\n| | 10,441,300 | 9,231,174 | 7,928,357 |\n| **Income from unconsolidated affiliates** | 147,690 | 146,222 | 528,287 |\n| **Operating income** | 1,469,486 | 1,712,527 | 2,078,199 |\n| **Non-operating income (expense)** | | | |\n| Interest expense, net of amounts capitalized | (769,513) | (668,745) | (694,773) |\n| Non-operating items from unconsolidated affiliates | (47,827) | (34,751) | (53,139) |\n| Other, net | (18,140) | (48,241) | (72,698) |\n| | (835,480) | (751,737) | (820,610) |\n| **Income before income taxes** | 634,006 | 960,790 | 1,257,589 |\n| Benefit (provision) for income taxes | (50,112) | 1,127,394 | (21,743) |\n| **Net income** | 583,894 | 2,088,184 | 1,235,846 |\n| Less: Net income attributable to noncontrolling interests | (117,122) | (136,132) | (135,438) |\n| **Net income attributable to MGM Resorts International** | $ 466,772 | $ 1,952,052 | $ 1,100,408 |\n| **Earnings per share** | | | |\n| Basic | $ 0.82 | $ 3.38 | $ 1.94 |\n| Diluted | $ 0.81 | $ 3.34 | $ 1.92 |\n| **Weighted average common shares outstanding** | | | |\n| Basic | 544,253 | 572,253 | 568,134 |\n| Diluted | 549,536 | 578,795 | 573,317 |\n\n*The accompanying notes are an integral part of these consolidated financial statements.*\n\n56",
+  "image_path": "data/pages/mgmresorts-2018-10k/p0058.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "325c6680fbffcc34f8ea9b8d9a9fb67958dfc3fa9f4a33d8c23525a29718817c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 945,
+    "seconds": 84.93
+  }
+}

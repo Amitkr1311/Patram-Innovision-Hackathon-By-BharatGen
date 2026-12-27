@@ -31,7 +31,7 @@ from rag.systems import FULL_SYSTEM, build
 
 # Used until Patram has read every page.
 FALLBACK_SYSTEM = "2 pymupdf+hybrid"
-EXAMPLES = ["L6", "T5", "H1", "U1"]
+EXAMPLES = ["T3", "T5", "H2", "U1"]
 
 
 class Question(BaseModel):

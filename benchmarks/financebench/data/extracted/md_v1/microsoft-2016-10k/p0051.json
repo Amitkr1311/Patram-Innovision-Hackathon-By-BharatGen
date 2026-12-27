@@ -1,0 +1,24 @@
+{
+  "doc_id": "microsoft-2016-10k",
+  "page_num": 51,
+  "markdown_text": "Table of Contents\n\nPART II\nItem 7A\n\nThe following table sets forth the one-day VaR for substantially all of our positions as of June 30, 2016 and 2015 and for the year ended June 30, 2016:\n\n(In millions)\n\n| Risk Categories | June 30, 2016 | June 30, 2015 | Year Ended June 30, 2016 Average | Year Ended June 30, 2016 High | Year Ended June 30, 2016 Low |\n|---|---|---|---|---|---|\n| Foreign currency | $ 92 | $ 120 | $ 171 | $ 258 | $ 83 |\n| Interest rate | $ 58 | $ 51 | $ 56 | $ 63 | $ 50 |\n| Equity | $ 157 | $ 149 | $ 163 | $ 178 | $ 137 |\n| Commodity | $ 12 | 13 | $ 10 | $ 14 | $ 6 |\n\nTotal one-day VaR for the combined risk categories was $225 million as of June 30, 2016 and $237 million as of June 30, 2015. The total VaR is 29% less as of June 30, 2016 and June 30, 2015, respectively, than the sum of the separate risk categories in the table above due to the diversification benefit of the combination of risks.\n\n51",
+  "image_path": "data/pages/microsoft-2016-10k/p0051.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e0875319a5721d7a5cba28fb20a3feb717ed85add0a711559b7748d2ba65adc5",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 309,
+    "seconds": 30.02
+  }
+}

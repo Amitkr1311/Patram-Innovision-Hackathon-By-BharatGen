@@ -1,0 +1,24 @@
+{
+  "doc_id": "mgmresorts-2018-10k",
+  "page_num": 56,
+  "markdown_text": "# REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM\n\nTo the Stockholders and the Board of Directors of MGM Resorts International\n\n## Opinion on the Financial Statements\n\nWe have audited the accompanying consolidated balance sheets of MGM Resorts International and subsidiaries (the \"Company\") as of December 31, 2018 and 2017, the related consolidated statements of operations, comprehensive income, cash flows and stockholders' equity for each of the three years in the period ended December 31, 2018, and the related notes and the financial statement schedule of Valuation and Qualifying Accounts included in Item 15(a)(2), (collectively referred to as the \"financial statements\"). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2018 and 2017, and the results of its operations and its cash flows for each of the three years in the period ended December 31, 2018, in conformity with accounting principles generally accepted in the United States of America.\n\nWe have also audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the Company's internal control over financial reporting as of December 31, 2018, based on criteria established in *Internal Control — Integrated Framework (2013)* issued by the Committee of Sponsoring Organizations of the Treadway Commission and our report dated February 27, 2019, expressed an unqualified opinion on the Company's internal control over financial reporting.\n\n## Basis for Opinion\n\nThese financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial statements based on our audits. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.\n\nWe conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable basis for our opinion.\n\n/s/ DELOITTE & TOUCHE LLP\n\nLas Vegas, Nevada\n\nFebruary 27, 2019\n\nWe have served as the Company's auditor since 2002.\n\n54",
+  "image_path": "data/pages/mgmresorts-2018-10k/p0056.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "44eee12a7d8e35433561c809e69de9c99408bdbfdd53e883af448098559135d3",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 586,
+    "seconds": 0.04
+  }
+}

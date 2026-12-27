@@ -1,0 +1,24 @@
+{
+  "doc_id": "microsoft-2016-10k",
+  "page_num": 53,
+  "markdown_text": "Table of Contents\n\nPART II\nItem 8\n\n## COMPREHENSIVE INCOME STATEMENTS\n\n(In millions)\n\n| Year Ended June 30, | 2016 | 2015 | 2014 |\n|---|---|---|---|\n| Net income | $ 16,798 | $ 12,193 | $ 22,074 |\n| Other comprehensive income (loss): | | | |\n| Net unrealized gains (losses) on derivatives (net of tax effects of $(12), $20, and $(4)) | (238) | 559 | (35) |\n| Net unrealized gains (losses) on investments (net of tax effects of $(121), $(197), and $936) | (228) | (362) | 1,737 |\n| Translation adjustments and other (net of tax effects of $(33), $16, and $12) | (519) | (1,383) | 263 |\n| Other comprehensive income (loss) | (985) | (1,186) | 1,965 |\n| Comprehensive income | $ 15,813 | $ 11,007 | $ 24,039 |\n\nSee accompanying notes.\n\n53",
+  "image_path": "data/pages/microsoft-2016-10k/p0053.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "92ae45e6a5c2ce17bb69e5d0a9da7a5cfc506b495b0a14b12b6b87666bcc1f9f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 253,
+    "seconds": 0.04
+  }
+}

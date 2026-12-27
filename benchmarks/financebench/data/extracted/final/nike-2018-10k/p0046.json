@@ -1,0 +1,24 @@
+{
+  "doc_id": "nike-2018-10k",
+  "page_num": 46,
+  "markdown_text": "Table of Contents\n\n# NIKE, Inc. Consolidated Statements of Income\n\n(In millions, except per share data)\n\n| | Year Ended May 31, | | |\n|---|---|---|---|\n| | 2018 | 2017 | 2016 |\n| Revenues | $ 36,397 | $ 34,350 | $ 32,376 |\n| Cost of sales | 20,441 | 19,038 | 17,405 |\n| Gross profit | 15,956 | 15,312 | 14,971 |\n| Demand creation expense | 3,577 | 3,341 | 3,278 |\n| Operating overhead expense | 7,934 | 7,222 | 7,191 |\n| Total selling and administrative expense | 11,511 | 10,563 | 10,469 |\n| Interest expense (income), net | 54 | 59 | 19 |\n| Other expense (income), net | 66 | (196) | (140) |\n| Income before income taxes | 4,325 | 4,886 | 4,623 |\n| Income tax expense | 2,392 | 646 | 863 |\n| **NET INCOME** | **$ 1,933** | **$ 4,240** | **$ 3,760** |\n| Earnings per common share: | | | |\n| Basic | $ 1.19 | $ 2.56 | $ 2.21 |\n| Diluted | $ 1.17 | $ 2.51 | $ 2.16 |\n| Dividends declared per common share | $ 0.78 | $ 0.70 | $ 0.62 |\n\nThe accompanying Notes to the Consolidated Financial Statements are an integral part of this statement.\n\n44",
+  "image_path": "data/pages/nike-2018-10k/p0046.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "1869ff5fa0230bb75292e4ce9c80e4cfecf62170fb08a3d91ef0032a0fb96a68",
+    "max_new_tokens": 8192,
+    "input_tokens": 6228,
+    "output_tokens": 386,
+    "seconds": 40.76
+  }
+}

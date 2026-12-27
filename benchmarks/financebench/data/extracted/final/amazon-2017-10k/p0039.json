@@ -1,0 +1,24 @@
+{
+  "doc_id": "amazon-2017-10k",
+  "page_num": 39,
+  "markdown_text": "Table of Contents\n\nAMAZON.COM, INC.\nCONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME\n(in millions)\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2015 | 2016 | 2017 |\n| Net income | $ 596 | $ 2,371 | $ 3,033 |\n| Other comprehensive income (loss): | | | |\n| Foreign currency translation adjustments, net of tax of $10, $(49), and $5 | (210) | (279) | 533 |\n| Net change in unrealized gains (losses) on available-for-sale securities: | | | |\n| Unrealized gains (losses), net of tax of $(5), $(12), and $5 | (7) | 9 | (39) |\n| Reclassification adjustment for losses (gains) included in \"Other income (expense), net,\" net of tax of $0, $0, and $0 | 5 | 8 | 7 |\n| Net unrealized gains (losses) on available-for-sale securities | (2) | 17 | (32) |\n| Total other comprehensive income (loss) | (212) | (262) | 501 |\n| Comprehensive income | $ 384 | $ 2,109 | $ 3,534 |\n\nSee accompanying notes to consolidated financial statements.\n\n39",
+  "image_path": "data/pages/amazon-2017-10k/p0039.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "f3584a88dc99333ca43dea14dfe7dcda978e7804c6a9b48e20d87bcf40dacaca",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 298,
+    "seconds": 0.03
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "amazon-2017-10k",
+  "page_num": 38,
+  "markdown_text": "Table of Contents\n\n# AMAZON.COM, INC.\n## CONSOLIDATED STATEMENTS OF OPERATIONS\n(in millions, except per share data)\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2015 | 2016 | 2017 |\n| Net product sales | $ 79,268 | $ 94,665 | $ 118,573 |\n| Net service sales | 27,738 | 41,322 | 59,293 |\n| Total net sales | 107,006 | 135,987 | 177,866 |\n| Operating expenses: | | | |\n| Cost of sales | 71,651 | 88,265 | 111,934 |\n| Fulfillment | 13,410 | 17,619 | 25,249 |\n| Marketing | 5,254 | 7,233 | 10,069 |\n| Technology and content | 12,540 | 16,085 | 22,620 |\n| General and administrative | 1,747 | 2,432 | 3,674 |\n| Other operating expense, net | 171 | 167 | 214 |\n| Total operating expenses | 104,773 | 131,801 | 173,760 |\n| Operating income | 2,233 | 4,186 | 4,106 |\n| Interest income | 50 | 100 | 202 |\n| Interest expense | (459) | (484) | (848) |\n| Other income (expense), net | (256) | 90 | 346 |\n| Total non-operating income (expense) | (665) | (294) | (300) |\n| Income before income taxes | 1,568 | 3,892 | 3,806 |\n| Provision for income taxes | (950) | (1,425) | (769) |\n| Equity-method investment activity, net of tax | (22) | (96) | (4) |\n| Net income | $ 596 | $ 2,371 | $ 3,033 |\n| Basic earnings per share | $ 1.28 | $ 5.01 | $ 6.32 |\n| Diluted earnings per share | $ 1.25 | $ 4.90 | $ 6.15 |\n| Weighted-average shares used in computation of earnings per share: | | | |\n| Basic | 467 | 474 | 480 |\n| Diluted | 477 | 484 | 493 |\n\nSee accompanying notes to consolidated financial statements.\n\n38",
+  "image_path": "data/pages/amazon-2017-10k/p0038.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "1a604ef509edb839bfa54d445319f0c68ed53bb3385a6c19697442599827ee23",
+    "max_new_tokens": 8192,
+    "input_tokens": 6279,
+    "output_tokens": 561,
+    "seconds": 55.44
+  }
+}

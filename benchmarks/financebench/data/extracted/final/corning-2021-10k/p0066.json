@@ -1,0 +1,24 @@
+{
+  "doc_id": "corning-2021-10k",
+  "page_num": 66,
+  "markdown_text": "Table of Contents\n\n## Consolidated Statements of Comprehensive Income\n\n### Corning Incorporated and Subsidiary Companies\n\n| (In millions) | Year ended December 31, | | |\n| :--- | :---: | :---: | :---: |\n| | **2021** | **2020** | **2019** |\n| Net income attributable to Corning Incorporated | $ 1,906 | $ 512 | $ 960 |\n| Foreign currency translation adjustments and other (Note 17) | (604) | 528 | (143) |\n| Net unrealized gains on investments | | | 1 |\n| Unamortized gains (losses) and prior service credits (costs) for postretirement benefit plans | 178 | (88) | (64) |\n| Net unrealized (losses) gains on designated hedges | (9) | (9) | 45 |\n| Other comprehensive (loss) income, net of tax | (435) | 431 | (161) |\n| Comprehensive income attributable to Corning Incorporated | $ 1,471 | $ 943 | $ 799 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n66",
+  "image_path": "data/pages/corning-2021-10k/p0066.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "72c1d4d34799409959267628c4e101e163050d468e3d5b460290f32ac0010cae",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 253,
+    "seconds": 0.04
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "amcor-2020-10k",
+  "page_num": 51,
+  "markdown_text": "# Amcor plc and Subsidiaries\n## Consolidated Statement of Cash Flows\n(in millions)\n\n| For the years ended June 30, | 2020 | 2019 | 2018 |\n|---|---|---|---|\n| Cash flows from operating activities: | | | |\n| Net income | $ 616.6 | $ 437.4 | $ 586.6 |\n| Adjustments to reconcile net income to net cash provided by operating activities: | | | |\n| Depreciation, amortization and impairment | 651.6 | 453.0 | 357.1 |\n| Net periodic benefit cost | 9.1 | 12.5 | 7.7 |\n| Amortization of debt discount and deferred financing costs | 8.1 | 5.8 | 5.1 |\n| Amortization of deferred gain on sale and leasebacks | — | (7.0) | (4.4) |\n| Net gain on disposal of property, plant and equipment | (3.6) | (16.0) | (18.2) |\n| Gain on disposal of U.S. plants | — | (159.1) | — |\n| Equity in (income) loss of affiliated companies | 14.0 | (4.1) | 17.5 |\n| Net foreign exchange (gain) loss | (16.2) | (5.1) | 85.9 |\n| Share-based compensation | 34.0 | 18.6 | 21.0 |\n| Other, net | (0.2) | (77.9) | 0.4 |\n| Loss from hyperinflationary accounting for Argentine subsidiaries | 37.9 | 30.2 | — |\n| Deferred income taxes, net | (113.7) | 72.8 | (73.5) |\n| Dividends received from affiliated companies | 7.0 | 8.3 | 8.7 |\n| Changes in operating assets and liabilities, excluding effect of acquisitions, divestitures, and currency: | | | |\n| Trade receivables | 133.3 | (83.7) | 0.7 |\n| Inventories | 25.6 | 3.2 | (95.0) |\n| Prepaid expenses and other current assets | (23.2) | (52.0) | (10.0) |\n| Trade payables | (48.1) | 120.5 | 137.0 |\n| Other current liabilities | 8.4 | 97.6 | (68.2) |\n| Accrued employee costs | 81.3 | (32.4) | (53.9) |\n| Employee benefit obligations | (32.5) | (25.1) | (36.4) |\n| Other, net | (5.2) | (21.4) | 3.3 |\n| Net cash provided by operating activities | 1,384.2 | 776.1 | 871.4 |\n| Cash flows from investing activities: | | | |\n| (Issuance)/repayment of loans to/from affiliated companies | (0.2) | (0.5) | (0.7) |\n| Investments in affiliated companies | — | — | (13.2) |\n| Business acquisitions, net of cash acquired | — | 41.9 | — |\n| Purchase of property, plant and equipment and other intangible assets | (399.5) | (332.2) | (365.0) |\n| Proceeds from divesture | 424.9 | 216.3 | — |\n| Proceeds from sales of property, plant and equipment and other intangible assets | 12.7 | 84.7 | 137.0 |\n| Net cash (used in) provided by investing activities | 37.9 | 10.2 | (241.9) |\n| Cash flows from financing activities: | | | |\n| Proceeds from issuance of shares | 1.0 | 19.3 | 28.1 |\n| Settlement of forward contracts | — | (28.2) | (39.0) |\n| Purchase of treasury shares | (67.0) | (20.2) | (35.7) |\n| Proceeds from (purchase of) non-controlling interest | 4.3 | 3.6 | (0.1) |\n| Proceeds from issuance of long-term debt | 3,193.4 | 3,228.7 | 607.1 |\n| Repayment of long-term debt | (4,225.1) | (3,108.1) | (744.5) |\n| Net borrowing/(repayment) of commercial paper | 1,742.2 | (557.6) | 16.3 |\n| Net borrowing/(repayment) of short-term debt | (585.9) | 379.2 | 155.4 |\n| Repayment of lease liabilities | (1.6) | (1.9) | (3.5) |\n| Share buyback/cancellations | (536.6) | — | — |\n| Dividends paid | (761.1) | (679.7) | (526.8) |\n| Net cash used in financing activities | (1,236.4) | (764.9) | (542.7) |\n| Effect of exchange rates on cash and cash equivalents | (44.7) | 1.0 | (27.5) |\n| Cash and cash equivalents classified as held for sale assets | — | (41.6) | — |\n| Net increase (decrease) in cash and cash equivalents | 141.0 | (19.2) | 59.3 |\n| Cash and cash equivalents balance at beginning of year | 601.6 | 620.8 | 561.5 |\n| Cash and cash equivalents balance at end of year | $ 742.6 | $ 601.6 | $ 620.8 |\n\n*See accompanying notes to consolidated financial statements, including Note 22, \"Supplemental Cash Flow Information.\"*\n\n51",
+  "image_path": "data/pages/amcor-2020-10k/p0051.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 0.992,
+    "image_sha256": "813673c9cc94a0f27a2292f2aa7d4e7632b09f5efb0376256e6d0bdf6ba53714",
+    "max_new_tokens": 8192,
+    "input_tokens": 5534,
+    "output_tokens": 1350,
+    "seconds": 120.14
+  }
+}

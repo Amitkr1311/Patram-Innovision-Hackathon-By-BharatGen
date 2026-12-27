@@ -1,0 +1,24 @@
+{
+  "doc_id": "generalmills-2020-10k",
+  "page_num": 50,
+  "markdown_text": "## Consolidated Balance Sheets\nGENERAL MILLS, INC. AND SUBSIDIARIES\n(In Millions, Except Par Value)\n\n| | May 31, 2020 | May 26, 2019 |\n|---|---|---|\n| **ASSETS** | | |\n| Current assets: | | |\n| Cash and cash equivalents | $ 1,677.8 | $ 450.0 |\n| Receivables | 1,615.1 | 1,679.7 |\n| Inventories | 1,426.3 | 1,559.3 |\n| Prepaid expenses and other current assets | 402.1 | 497.5 |\n| Total current assets | 5,121.3 | 4,186.5 |\n| Land, buildings, and equipment | 3,580.6 | 3,787.2 |\n| Goodwill | 13,923.2 | 13,995.8 |\n| Other intangible assets | 7,095.8 | 7,166.8 |\n| Other assets | 1,085.8 | 974.9 |\n| Total assets | $ 30,806.7 | $ 30,111.2 |\n| **LIABILITIES AND EQUITY** | | |\n| Current liabilities: | | |\n| Accounts payable | $ 3,247.7 | $ 2,854.1 |\n| Current portion of long-term debt | 2,331.5 | 1,396.5 |\n| Notes payable | 279.0 | 1,468.7 |\n| Other current liabilities | 1,633.3 | 1,367.8 |\n| Total current liabilities | 7,491.5 | 7,087.1 |\n| Long-term debt | 10,929.0 | 11,624.8 |\n| Deferred income taxes | 1,947.1 | 2,031.0 |\n| Other liabilities | 1,545.0 | 1,448.9 |\n| Total liabilities | 21,912.6 | 22,191.8 |\n| Redeemable interest | 544.6 | 551.7 |\n| Stockholders' equity: | | |\n| Common stock, 754.6 shares issued, $0.10 par value | 75.5 | 75.5 |\n| Additional paid-in capital | 1,348.6 | 1,386.7 |\n| Retained earnings | 15,982.1 | 14,996.7 |\n| Common stock in treasury, at cost, shares of 144.8 and 152.7 | (6,433.3) | (6,779.0) |\n| Accumulated other comprehensive loss | (2,914.4) | (2,625.4) |\n| Total stockholders' equity | 8,058.5 | 7,054.5 |\n| Noncontrolling interests | 291.0 | 313.2 |\n| Total equity | 8,349.5 | 7,367.7 |\n| Total liabilities and equity | $ 30,806.7 | $ 30,111.2 |\n\nSee accompanying notes to consolidated financial statements.\n\n50",
+  "image_path": "data/pages/generalmills-2020-10k/p0050.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "ab7d253da33dcf35c8d5431c1c77d15edd2a61a8ddfcf7a45d531f5b006f79df",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 686,
+    "seconds": 62.24
+  }
+}

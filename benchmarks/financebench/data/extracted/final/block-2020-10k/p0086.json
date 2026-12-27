@@ -1,0 +1,24 @@
+{
+  "doc_id": "block-2020-10k",
+  "page_num": 86,
+  "markdown_text": "# SQUARE, INC.\n## CONSOLIDATED STATEMENTS OF OPERATIONS\n*(In thousands, except per share data)*\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | **2020** | **2019** | **2018** |\n| Revenue: | | | |\n| Transaction-based revenue | $ 3,294,978 | $ 3,081,074 | $ 2,471,451 |\n| Subscription and services-based revenue | 1,539,403 | 1,031,456 | 591,706 |\n| Hardware revenue | 91,654 | 84,505 | 68,503 |\n| Bitcoin revenue | 4,571,543 | 516,465 | 166,517 |\n| Total net revenue | 9,497,578 | 4,713,500 | 3,298,177 |\n| Cost of revenue: | | | |\n| Transaction-based costs | 1,911,848 | 1,937,971 | 1,558,562 |\n| Subscription and services-based costs | 222,712 | 234,270 | 169,884 |\n| Hardware costs | 143,901 | 136,385 | 94,114 |\n| Bitcoin costs | 4,474,534 | 508,239 | 164,827 |\n| Amortization of acquired technology | 11,174 | 6,950 | 7,090 |\n| Total cost of revenue | 6,764,169 | 2,823,815 | 1,994,477 |\n| Gross profit | 2,733,409 | 1,889,685 | 1,303,700 |\n| Operating expenses: | | | |\n| Product development | 881,826 | 670,606 | 497,479 |\n| Sales and marketing | 1,109,670 | 624,832 | 411,151 |\n| General and administrative | 579,203 | 436,250 | 339,245 |\n| Transaction and loan losses | 177,670 | 126,959 | 88,077 |\n| Amortization of acquired customer assets | 3,855 | 4,481 | 4,362 |\n| Total operating expenses | 2,752,224 | 1,863,128 | 1,340,314 |\n| Operating income (loss) | (18,815) | 26,557 | (36,614) |\n| Gain on sale of asset group | — | (373,445) | — |\n| Interest expense, net | 56,943 | 21,516 | 17,982 |\n| Other expense (income), net | (291,725) | 273 | (18,469) |\n| Income (loss) before income tax | 215,967 | 378,213 | (36,127) |\n| Provision for income taxes | 2,862 | 2,767 | 2,326 |\n| Net income (loss) | $ 213,105 | $ 375,446 | $ (38,453) |\n| Net income (loss) per share: | | | |\n| Basic | $ 0.48 | $ 0.88 | $ (0.09) |\n| Diluted | $ 0.44 | $ 0.81 | $ (0.09) |\n| Weighted-average shares used to compute net income (loss) per share: | | | |\n| Basic | 443,126 | 424,999 | 405,731 |\n| Diluted | 482,167 | 466,076 | 405,731 |\n\nSee accompanying notes to consolidated financial statements.\n\n85",
+  "image_path": "data/pages/block-2020-10k/p0086.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "1fcda3b4f1c9aaf545752a802f4af2cb490682b3b0f8bfd83b3539da800b733f",
+    "max_new_tokens": 8192,
+    "input_tokens": 6279,
+    "output_tokens": 806,
+    "seconds": 76.13
+  }
+}

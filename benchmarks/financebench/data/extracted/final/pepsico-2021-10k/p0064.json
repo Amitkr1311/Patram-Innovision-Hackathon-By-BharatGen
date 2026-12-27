@@ -1,0 +1,24 @@
+{
+  "doc_id": "pepsico-2021-10k",
+  "page_num": 64,
+  "markdown_text": "Table of Contents\n\n# Consolidated Statement of Cash Flows (continued)\n\nPepsiCo, Inc. and Subsidiaries\nFiscal years ended December 25, 2021, December 26, 2020 and December 28, 2019\n(in millions)\n\n| | 2021 | 2020 | 2019 |\n|---|---|---|---|\n| **Financing Activities** | | | |\n| Proceeds from issuances of long-term debt | $ 4,122 | $ 13,809 | $ 4,621 |\n| Payments of long-term debt | (3,455) | (1,830) | (3,970) |\n| Cash tender offers/debt redemption | (4,844) | (1,100) | (1,007) |\n| Short-term borrowings, by original maturity: | | | |\n| More than three months - proceeds | 8 | 4,077 | 6 |\n| More than three months - payments | (397) | (3,554) | (2) |\n| Three months or less, net | 434 | (109) | (3) |\n| Payments of acquisition-related contingent consideration | (773) | — | — |\n| Cash dividends paid | (5,815) | (5,509) | (5,304) |\n| Share repurchases - common | (106) | (2,000) | (3,000) |\n| Proceeds from exercises of stock options | 185 | 179 | 329 |\n| Withholding tax payments on restricted stock units (RSUs) and performance stock units (PSUs) converted | (92) | (96) | (114) |\n| Other financing | (47) | (48) | (45) |\n| **Net Cash (Used for)/Provided by Financing Activities** | **(10,780)** | **3,819** | **(8,489)** |\n| Effect of exchange rate changes on cash and cash equivalents and restricted cash | (114) | (129) | 78 |\n| **Net (Decrease)/Increase in Cash and Cash Equivalents and Restricted Cash** | **(2,547)** | **2,684** | **(5,199)** |\n| **Cash and Cash Equivalents and Restricted Cash, Beginning of Year** | **8,254** | **5,570** | **10,769** |\n| **Cash and Cash Equivalents and Restricted Cash, End of Year** | **$ 5,707** | **$ 8,254** | **$ 5,570** |\n\nSee accompanying notes to the consolidated financial statements.\n\n62",
+  "image_path": "data/pages/pepsico-2021-10k/p0064.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "ce7cf655da8d6de1c281ea0a67e94c93385eb3066658ba3622dd61a79fb6a6d1",
+    "max_new_tokens": 8192,
+    "input_tokens": 6228,
+    "output_tokens": 566,
+    "seconds": 56.11
+  }
+}

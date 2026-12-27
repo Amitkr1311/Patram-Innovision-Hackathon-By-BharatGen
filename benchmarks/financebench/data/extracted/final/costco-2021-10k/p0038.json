@@ -1,0 +1,24 @@
+{
+  "doc_id": "costco-2021-10k",
+  "page_num": 38,
+  "markdown_text": "Table of Contents\n\n# COSTCO WHOLESALE CORPORATION\n## CONSOLIDATED BALANCE SHEETS\n(amounts in millions, except par value and share data)\n\n| | August 29, 2021 | August 30, 2020 |\n|---|---|---|\n| **ASSETS** | | |\n| **CURRENT ASSETS** | | |\n| Cash and cash equivalents | $ 11,258 | $ 12,277 |\n| Short-term investments | 917 | 1,028 |\n| Receivables, net | 1,803 | 1,550 |\n| Merchandise inventories | 14,215 | 12,242 |\n| Other current assets | 1,312 | 1,023 |\n| Total current assets | 29,505 | 28,120 |\n| **OTHER ASSETS** | | |\n| Property and equipment, net | 23,492 | 21,807 |\n| Operating lease right-of-use assets | 2,890 | 2,788 |\n| Other long-term assets | 3,381 | 2,841 |\n| **TOTAL ASSETS** | **$ 59,268** | **$ 55,556** |\n| **LIABILITIES AND EQUITY** | | |\n| **CURRENT LIABILITIES** | | |\n| Accounts payable | $ 16,278 | $ 14,172 |\n| Accrued salaries and benefits | 4,090 | 3,605 |\n| Accrued member rewards | 1,671 | 1,393 |\n| Deferred membership fees | 2,042 | 1,851 |\n| Current portion of long-term debt | 799 | 95 |\n| Other current liabilities | 4,561 | 3,728 |\n| Total current liabilities | 29,441 | 24,844 |\n| OTHER LIABILITIES | | |\n| Long-term debt, excluding current portion | 6,692 | 7,514 |\n| Long-term operating lease liabilities | 2,642 | 2,558 |\n| Other long-term liabilities | 2,415 | 1,935 |\n| TOTAL LIABILITIES | 41,190 | 36,851 |\n| COMMITMENTS AND CONTINGENCIES | | |\n| EQUITY | | |\n| Preferred stock $0.01 par value; 100,000,000 shares authorized; no shares issued and outstanding | — | — |\n| Common stock $0.01 par value; 900,000,000 shares authorized; 441,825,000 and 441,255,000 shares issued and outstanding | 4 | 4 |\n| Additional paid-in capital | 7,031 | 6,698 |\n| Accumulated other comprehensive loss | (1,137) | (1,297) |\n| Retained earnings | 11,666 | 12,879 |\n| Total Costco stockholders' equity | 17,564 | 18,284 |\n| Noncontrolling interests | 514 | 421 |\n| TOTAL EQUITY | 18,078 | 18,705 |\n| TOTAL LIABILITIES AND EQUITY | $ 59,268 | $ 55,556 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n38",
+  "image_path": "data/pages/costco-2021-10k/p0038.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "3bd95f36c1e02ba91b7ae69790118172bce8400a34b99dbb7aacf6e7bf57815b",
+    "max_new_tokens": 8192,
+    "input_tokens": 6284,
+    "output_tokens": 710,
+    "seconds": 68.11
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "netflix-2017-10k",
+  "page_num": 44,
+  "markdown_text": "Table of Contents\n\nNETFLIX, INC.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(in thousands)\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2017 | 2016 | 2015 |\n| Cash flows from operating activities: | | | |\n| Net income | $ 558,929 | $ 186,678 | $ 122,641 |\n| Adjustments to reconcile net income to net cash used in operating activities: | | | |\n| Additions to streaming content assets | (9,805,763) | (8,653,286) | (5,771,652) |\n| Change in streaming content liabilities | 900,006 | 1,772,650 | 1,162,413 |\n| Amortization of streaming content assets | 6,197,817 | 4,788,498 | 3,405,382 |\n| Amortization of DVD content assets | 60,657 | 78,952 | 79,380 |\n| Depreciation and amortization of property, equipment and intangibles | 71,911 | 57,528 | 62,283 |\n| Stock-based compensation expense | 182,209 | 173,675 | 124,725 |\n| Excess tax benefits from stock-based compensation | — | (65,121) | (80,471) |\n| Other non-cash items | 57,207 | 40,909 | 31,628 |\n| Foreign currency remeasurement loss on long-term debt | 140,790 | — | — |\n| Deferred taxes | (208,688) | (46,847) | (58,655) |\n| Changes in operating assets and liabilities: | | | |\n| Other current assets | (234,090) | 46,970 | 18,693 |\n| Accounts payable | 74,559 | 32,247 | 51,615 |\n| Accrued expenses | 114,337 | 68,706 | 48,810 |\n| Deferred revenue | 177,974 | 96,751 | 72,135 |\n| Other non-current assets and liabilities | (73,803) | (52,294) | (18,366) |\n| Net cash used in operating activities | (1,785,948) | (1,473,984) | (749,439) |\n| Cash flows from investing activities: | | | |\n| Acquisitions of DVD content assets | (53,720) | (77,177) | (77,958) |\n| Purchases of property and equipment | (173,302) | (107,653) | (91,248) |\n| Other assets | (6,689) | (941) | (1,912) |\n| Purchases of short-term investments | (74,819) | (187,193) | (371,915) |\n| Proceeds from sale of short-term investments | 320,154 | 282,484 | 259,079 |\n| Proceeds from maturities of short-term investments | 22,705 | 140,245 | 104,762 |\n| Net cash provided by (used in) investing activities | 34,329 | 49,765 | (179,192) |\n| Cash flows from financing activities: | | | |\n| Proceeds from issuance of debt | 3,020,510 | 1,000,000 | 1,500,000 |\n| Issuance costs | (32,153) | (10,700) | (17,629) |\n| Proceeds from issuance of common stock | 88,378 | 36,979 | 77,980 |\n| Excess tax benefits from stock-based compensation | — | 65,121 | 80,471 |\n| Other financing activities | 255 | 230 | (545) |\n| Net cash provided by financing activities | 3,076,990 | 1,091,630 | 1,640,277 |\n| Effect of exchange rate changes on cash and cash equivalents | 29,848 | (9,165) | (15,924) |\n| Net increase (decrease) in cash and cash equivalents | 1,355,219 | (341,754) | 695,722 |\n| Cash and cash equivalents, beginning of year | 1,467,576 | 1,809,330 | 1,113,608 |\n| Cash and cash equivalents, end of year | $ 2,822,795 | $ 1,467,576 | $ 1,809,330 |\n| Supplemental disclosure: | | | |\n| Income taxes paid | $ 113,591 | $ 26,806 | $ 27,658 |\n| Interest paid | 213,313 | 138,566 | 111,761 |\n| Increase (decrease) in investing activities included in liabilities | (32,643) | 27,504 | (4,978) |\n\nSee accompanying notes to consolidated financial statements.\n\n42",
+  "image_path": "data/pages/netflix-2017-10k/p0044.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "ea3ba35a833e97492e07f1955ccbd498e8656cc5239f042d1306486d717303ca",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1071,
+    "seconds": 96.16
+  }
+}

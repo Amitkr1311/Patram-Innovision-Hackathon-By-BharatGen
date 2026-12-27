@@ -1,0 +1,24 @@
+{
+  "doc_id": "block-2016-10k",
+  "page_num": 69,
+  "markdown_text": "# SQUARE, INC.\n## CONSOLIDATED STATEMENTS OF OPERATIONS\n*(In thousands, except per share data)*\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2016 | 2015 | 2014 |\n| Revenue: | | | |\n| Transaction-based revenue | $ 1,456,160 | $ 1,050,445 | $ 707,799 |\n| Starbucks transaction-based revenue | 78,903 | 142,283 | 123,024 |\n| Subscription and services-based revenue | 129,351 | 58,013 | 12,046 |\n| Hardware revenue | 44,307 | 16,377 | 7,323 |\n| Total net revenue | 1,708,721 | 1,267,118 | 850,192 |\n| Cost of revenue: | | | |\n| Transaction-based costs | 943,200 | 672,667 | 450,858 |\n| Starbucks transaction-based costs | 69,761 | 165,438 | 150,955 |\n| Subscription and services-based costs | 43,132 | 22,470 | 2,973 |\n| Hardware costs | 68,562 | 30,874 | 18,330 |\n| Amortization of acquired technology | 8,028 | 5,639 | 1,002 |\n| Total cost of revenue | 1,132,683 | 897,088 | 624,118 |\n| Gross profit | 576,038 | 370,030 | 226,074 |\n| Operating expenses: | | | |\n| Product development | 268,537 | 199,638 | 144,637 |\n| Sales and marketing | 173,876 | 145,618 | 112,577 |\n| General and administrative | 251,993 | 143,466 | 94,220 |\n| Transaction, loan and advance losses | 51,235 | 54,009 | 24,081 |\n| Amortization of acquired customer assets | 850 | 1,757 | 1,050 |\n| Total operating expenses | 746,491 | 544,488 | 376,565 |\n| Operating loss | (170,453) | (174,458) | (150,491) |\n| Interest and other (income) expense, net | (780) | 1,613 | 2,162 |\n| Loss before income tax | (169,673) | (176,071) | (152,653) |\n| Provision for income taxes | 1,917 | 3,746 | 1,440 |\n| Net loss | (171,590) | (179,817) | (154,093) |\n| Deemed dividend on Series E preferred stock | — | (32,200) | — |\n| Net loss attributable to common stockholders | $ (171,590) | $ (212,017) | $ (154,093) |\n| Net loss per share attributable to common stockholders: | | | |\n| Basic | $ (0.50) | $ (1.24) | $ (1.08) |\n| Diluted | $ (0.50) | $ (1.24) | $ (1.08) |\n| Weighted-average shares used to compute net loss per share attributable to common stockholders: | | | |\n| Basic | 341,555 | 170,498 | 142,042 |\n| Diluted | 341,555 | 170,498 | 142,042 |\n\nSee accompanying notes to consolidated financial statements.\n\n69",
+  "image_path": "data/pages/block-2016-10k/p0069.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "54edb8284982b0766da4b0b3d68f4fbe2988f80b14783a366122ca8c8f036363",
+    "max_new_tokens": 8192,
+    "input_tokens": 6279,
+    "output_tokens": 785,
+    "seconds": 74.25
+  }
+}

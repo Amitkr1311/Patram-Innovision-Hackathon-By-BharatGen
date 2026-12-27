@@ -1,0 +1,24 @@
+{
+  "doc_id": "amcor-2020-10k",
+  "page_num": 50,
+  "markdown_text": "# Amcor plc and Subsidiaries\n## Consolidated Balance Sheet\n(in millions)\n\n| As of June 30, | | 2020 | 2019 |\n|---|---|---|---|\n| **Assets** | | | |\n| **Current assets:** | | | |\n| Cash and cash equivalents | $ | 742.6 | $ 601.6 |\n| Trade receivables, net | | 1,615.9 | 1,864.3 |\n| Inventories, net | | 1,831.9 | 1,953.8 |\n| Prepaid expenses and other current assets | | 344.3 | 374.3 |\n| Assets held for sale | | — | 416.1 |\n| Total current assets | | 4,534.7 | 5,210.1 |\n| **Non-current assets:** | | | |\n| Investments in affiliated companies | | 77.7 | 98.9 |\n| Property, plant and equipment, net | | 3,614.8 | 3,975.0 |\n| Operating lease assets | | 525.3 | — |\n| Deferred tax assets | | 135.4 | 190.9 |\n| Other intangible assets, net | | 1,994.3 | 2,306.8 |\n| Goodwill | | 5,339.3 | 5,156.0 |\n| Employee benefit assets | | 43.4 | 40.2 |\n| Other non-current assets | | 177.2 | 187.1 |\n| Total non-current assets | | 11,907.4 | 11,954.9 |\n| **Total assets** | **$** | **16,442.1** | **$ 17,165.0** |\n| **Liabilities** | | | |\n| **Current liabilities:** | | | |\n| Current portion of long-term debt | $ | 11.1 | $ 5.4 |\n| Short-term debt | | 195.2 | 788.8 |\n| Trade payables | | 2,170.8 | 2,303.4 |\n| Accrued employee costs | | 476.5 | 378.4 |\n| Other current liabilities | | 1,120.0 | 1,044.9 |\n| Liabilities held for sale | | — | 20.9 |\n| Total current liabilities | | 3,973.6 | 4,541.8 |\n| **Non-current liabilities:** | | | |\n| Long-term debt, less current portion | | 6,028.4 | 5,309.0 |\n| Operating lease liabilities | | 465.7 | — |\n| Deferred tax liabilities | | 672.4 | 1,011.7 |\n| Employee benefit obligations | | 391.7 | 386.8 |\n| Other non-current liabilities | | 223.2 | 241.0 |\n| Total non-current liabilities | | 7,781.4 | 6,948.5 |\n| **Total liabilities** | | **11,755.0** | **11,490.3** |\n| Commitments and contingencies (See Note 19) | | | |\n| **Shareholders' Equity** | | | |\n| **Amcor plc shareholders' equity:** | | | |\n| Ordinary shares ($0.01 par value): | | | |\n| Authorized (9,000.0 shares) | | | |\n| Issued (1,568.5 and 1,625.9 shares, respectively) | | 15.7 | 16.3 |\n| Additional paid-in capital | | 5,480.0 | 6,007.5 |\n| Retained earnings | | 246.5 | 323.7 |\n| Accumulated other comprehensive income (loss) | | (1,049.3) | (722.4) |\n| Treasury shares (6.7 and 1.4 shares, respectively) | | (67.0) | (16.1) |\n| **Total Amcor plc shareholders' equity** | | **4,625.9** | **5,609.0** |\n| Non-controlling interest | | 61.2 | 65.7 |\n| **Total shareholders' equity** | | **4,687.1** | **5,674.7** |\n| Total liabilities and shareholders' equity | | 16,442.1 | 17,165.0 |\n| See accompanying notes to consolidated financial statements. | | | |",
+  "image_path": "data/pages/amcor-2020-10k/p0050.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 0.976,
+    "image_sha256": "1d48a15903555543c9480a346c4c3b29da6793f23bc32e0dcb7b618e15f2243b",
+    "max_new_tokens": 8192,
+    "input_tokens": 5529,
+    "output_tokens": 999,
+    "seconds": 89.72
+  }
+}

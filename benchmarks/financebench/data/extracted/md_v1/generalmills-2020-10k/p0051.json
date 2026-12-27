@@ -1,0 +1,24 @@
+{
+  "doc_id": "generalmills-2020-10k",
+  "page_num": 51,
+  "markdown_text": "# Consolidated Statements of Total Equity and Redeemable Interest\n## GENERAL MILLS, INC. AND SUBSIDIARIES\n(In Millions, Except per Share Data)\n\n| | Fiscal Year | | | |\n|---|---|---|---|---|\n| | 2020 | 2019 | 2018 | |\n| | Shares | Amount | Shares | Amount | Shares | Amount |\n| Total equity, beginning balance | | $ 7,367.7 | | $ 6,492.4 | | $ 4,685.5 |\n| Common stock | 754.6 | 75.5 | 754.6 | 75.5 | 754.6 | 75.5 |\n| Additional paid-in capital: | | | | | | |\n| Beginning balance | 1,386.7 | | 1,202.5 | | 1,120.9 | |\n| Shares issued | - | | - | | (39.1) | |\n| Stock compensation plans | (12.1) | | (96.4) | | (57.9) | |\n| Unearned compensation related to stock unit awards | (85.7) | | (71.3) | | (58.1) | |\n| Earned compensation | 92.8 | | 82.8 | | 77.0 | |\n| (Increase) decrease in redemption value of redeemable interest | (33.1) | | 269.1 | | 159.7 | |\n| Ending balance | 1,348.6 | | 1,386.7 | | 1,202.5 | |\n| Retained earnings: | | | | | | |\n| Beginning balance | 14,996.7 | | 14,459.6 | | 13,138.9 | |\n| Comprehensive income | 2,181.2 | | 1,752.7 | | 2,131.0 | |\n| Cash dividends declared ($1.96, $1.96, and $1.96 per share) | (1,195.8) | | (1,181.7) | | (1,139.7) | |\n| Reclassification of certain income tax effects | - | | - | | 329.4 | |\n| Adoption of revenue recognition accounting requirements | - | | (33.9) | | - | |\n| Ending balance | 15,982.1 | | 14,996.7 | | 14,459.6 | |\n| Common stock in treasury: | | | | | | |\n| Beginning balance | (152.7) | (6,779.0) | (161.5) | (7,167.5) | (177.7) | (7,762.9) |\n| Shares purchased | (0.1) | (3.4) | - | (1.1) | (10.9) | (601.6) |\n| Shares issued | - | - | - | - | 22.7 | 1,009.0 |\n| Stock compensation plans | 8.0 | 349.1 | 8.8 | 389.6 | 4.4 | 188.0 |\n| Ending balance | (144.8) | (6,433.3) | (152.7) | (6,779.0) | (161.5) | (7,167.5) |\n| Accumulated other comprehensive loss: | | | | | | |\n| Beginning balance | (2,625.4) | | (2,429.0) | | (2,244.5) | |\n| Comprehensive (loss) income | (289.0) | | (196.4) | | 144.9 | |\n| Reclassification of certain income tax effects | - | | - | | (329.4) | |\n| Ending balance | (2,914.4) | | (2,625.4) | | (2,429.0) | |\n| Noncontrolling interests: | | | | | | |\n| Beginning balance | 313.2 | | 351.3 | | 357.6 | |\n| Comprehensive income | 10.3 | | 0.4 | | 26.9 | |\n| Distributions to redeemable and noncontrolling interest holders | (32.5) | | (38.5) | | (33.2) | |\n| Ending balance | 291.0 | | 313.2 | | 351.3 | |\n| Total equity, ending balance | $ 8,349.5 | | $ 7,367.7 | | $ 6,492.4 | |\n| Redeemable interest: | | | | | | |\n| Beginning balance | 551.7 | | 776.2 | | 910.9 | |\n| Comprehensive (loss) income | (0.2) | | (11.1) | | 43.6 | |\n| Increase in investment in redeemable interest | - | | 55.7 | | - | |\n| Increase (decrease) in redemption value of redeemable interest | 33.1 | | (269.1) | | (159.7) | |\n| Distributions to redeemable and noncontrolling interest holders | (40.0) | | - | | (18.6) | |\n| Ending balance | $ 544.6 | | $ 551.7 | | $ 776.2 | |\n\nSee accompanying notes to consolidated financial statements.\n\n51",
+  "image_path": "data/pages/generalmills-2020-10k/p0051.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "62a574ea710e19098e148b1b2bff46f237f5f1e9ec7ac1ae2597f718a179c7ac",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1193,
+    "seconds": 107.23
+  }
+}

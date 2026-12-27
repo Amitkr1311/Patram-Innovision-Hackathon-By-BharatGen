@@ -1,0 +1,24 @@
+{
+  "doc_id": "boeing-2018-10k",
+  "page_num": 52,
+  "markdown_text": "Table of Contents\n\nThe Boeing Company and Subsidiaries\nConsolidated Statements of Financial Position\n\n*(Dollars in millions, except per share data)*\n\n| December 31, | 2018 | 2017 |\n|---|---|---|\n| **Assets** | | |\n| Cash and cash equivalents | $7,637 | $8,813 |\n| Short-term and other investments | 927 | 1,179 |\n| Accounts receivable, net | 3,879 | 2,894 |\n| Unbilled receivables, net | 10,025 | 8,194 |\n| Current portion of customer financing, net | 460 | 309 |\n| Inventories | 62,567 | 61,388 |\n| Other current assets | 2,335 | 2,417 |\n| **Total current assets** | **87,830** | **85,194** |\n| Customer financing, net | 2,418 | 2,756 |\n| Property, plant and equipment, net | 12,645 | 12,672 |\n| Goodwill | 7,840 | 5,559 |\n| Acquired intangible assets, net | 3,429 | 2,573 |\n| Deferred income taxes | 284 | 321 |\n| Investments | 1,087 | 1,260 |\n| Other assets, net of accumulated amortization of $503 and $482 | 1,826 | 2,027 |\n| **Total assets** | **$117,359** | **$112,362** |\n| **Liabilities and equity** | | |\n| Accounts payable | $12,916 | $12,202 |\n| Accrued liabilities | 14,808 | 13,069 |\n| Advances and progress billings | 50,676 | 48,042 |\n| Short-term debt and current portion of long-term debt | 3,190 | 1,335 |\n| **Total current liabilities** | **81,590** | **74,648** |\n| Deferred income taxes | 1,736 | 2,188 |\n| Accrued retiree health care | 4,584 | 5,545 |\n| Accrued pension plan liability, net | 15,323 | 16,471 |\n| Other long-term liabilities | 3,059 | 2,015 |\n| Long-term debt | 10,657 | 9,782 |\n| **Shareholders' equity:** | | |\n| Common stock, par value $5.00 – 1,200,000,000 shares authorized; 1,012,261,159 shares issued | 5,061 | 5,061 |\n| Additional paid-in capital | 6,768 | 6,804 |\n| Treasury stock, at cost | (52,348) | (43,454) |\n| Retained earnings | 55,941 | 49,618 |\n| Accumulated other comprehensive loss | (15,083) | (16,373) |\n| Total shareholders' equity | 339 | 1,656 |\n| Noncontrolling interests | 71 | 57 |\n| **Total equity** | **410** | **1,713** |\n| **Total liabilities and equity** | **$117,359** | **$112,362** |\n\nSee Notes to the Consolidated Financial Statements on pages 54 – 113 .\n\n50",
+  "image_path": "data/pages/boeing-2018-10k/p0052.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "7d9913046a2e82b322e298dbfb1e520f35284b930166078a25f4c1c870e82799",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 718,
+    "seconds": 65.02
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "generalmills-2020-10k",
+  "page_num": 52,
+  "markdown_text": "# Consolidated Statements of Cash Flows\n## GENERAL MILLS, INC. AND SUBSIDIARIES\n(In Millions)\n\n| | Fiscal Year | | |\n|---|---|---|---|\n| | 2020 | 2019 | 2018 |\n| Cash Flows - Operating Activities | | | |\n| Net earnings, including earnings attributable to redeemable and noncontrolling interests | $ 2,210.8 | $ 1,786.2 | $ 2,163.0 |\n| Adjustments to reconcile net earnings to net cash provided by operating activities: | | | |\n| Depreciation and amortization | 594.7 | 620.1 | 618.8 |\n| After-tax earnings from joint ventures | (91.1) | (72.0) | (84.7) |\n| Distributions of earnings from joint ventures | 76.5 | 86.7 | 113.2 |\n| Stock-based compensation | 94.9 | 84.9 | 77.0 |\n| Deferred income taxes | (29.6) | 93.5 | (504.3) |\n| Pension and other postretirement benefit plan contributions | (31.1) | (28.8) | (31.8) |\n| Pension and other postretirement benefit plan costs | (32.3) | 6.1 | 4.6 |\n| Divestitures loss | - | 30.0 | - |\n| Restructuring, impairment, and other exit costs | 43.6 | 235.7 | 126.0 |\n| Changes in current assets and liabilities, excluding the effects of acquisitions and divestitures | 793.9 | (7.5) | 542.1 |\n| Other, net | 45.9 | (27.9) | (182.9) |\n| Net cash provided by operating activities | 3,676.2 | 2,807.0 | 2,841.0 |\n| Cash Flows - Investing Activities | | | |\n| Purchases of land, buildings, and equipment | (460.8) | (537.6) | (622.7) |\n| Acquisition, net of cash acquired | - | - | (8,035.8) |\n| Investments in affiliates, net | (48.0) | 0.1 | (17.3) |\n| Proceeds from disposal of land, buildings, and equipment | 1.7 | 14.3 | 1.4 |\n| Proceeds from divestitures | - | 26.4 | - |\n| Other, net | 20.9 | (59.7) | (11.0) |\n| Net cash used by investing activities | (486.2) | (556.5) | (8,685.4) |\n| Cash Flows - Financing Activities | | | |\n| Change in notes payable | (1,158.6) | (66.3) | 327.5 |\n| Issuance of long-term debt | 1,638.1 | 339.1 | 6,550.0 |\n| Payment of long-term debt | (1,396.7) | (1,493.8) | (600.1) |\n| Proceeds from common stock issued on exercised options | 263.4 | 241.4 | 99.3 |\n| Proceeds from common stock issued | - | - | 969.9 |\n| Purchases of common stock for treasury | (3.4) | (1.1) | (601.6) |\n| Dividends paid | (1,195.8) | (1,181.7) | (1,139.7) |\n| Investments in redeemable interest | - | 55.7 | - |\n| Distributions to noncontrolling and redeemable interest holders | (72.5) | (38.5) | (51.8) |\n| Other, net | (16.0) | (31.2) | (108.0) |\n| Net cash (used) provided by financing activities | (1,941.5) | (2,176.4) | 5,445.5 |\n| Effect of exchange rate changes on cash and cash equivalents | (20.7) | (23.1) | 31.8 |\n| Increase (decrease) in cash and cash equivalents | 1,227.8 | 51.0 | (367.1) |\n| Cash and cash equivalents - beginning of year | 450.0 | 399.0 | 766.1 |\n| Cash and cash equivalents - end of year | $ 1,677.8 | $ 450.0 | $ 399.0 |\n| Cash flow from changes in current assets and liabilities, excluding the effects of acquisitions and divestitures: | | | |\n| Receivables | $ 37.9 | $ (42.7) | $ (122.7) |\n| Inventories | 103.1 | 53.7 | 15.6 |\n| Prepaid expenses and other current assets | 94.2 | (114.3) | (10.7) |\n| Accounts payable | 392.5 | 162.4 | 575.3 |\n| Other current liabilities | 166.2 | (66.6) | 84.6 |\n| Changes in current assets and liabilities | $ 793.9 | $ (7.5) | $ 542.1 |\n\nSee accompanying notes to consolidated financial statements.\n\n52",
+  "image_path": "data/pages/generalmills-2020-10k/p0052.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "82a697680aa1559e17e30ec3b1aa0e2359604dfc5b47f863a5fca86cd49f4362",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1186,
+    "seconds": 106.53
+  }
+}

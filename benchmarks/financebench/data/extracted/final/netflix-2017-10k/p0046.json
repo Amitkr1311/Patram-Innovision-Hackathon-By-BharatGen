@@ -1,0 +1,24 @@
+{
+  "doc_id": "netflix-2017-10k",
+  "page_num": 46,
+  "markdown_text": "Table of Contents\n\nNETFLIX, INC.\n\nCONSOLIDATED STATEMENTS OF STOCKHOLDERS' EQUITY\n(in thousands, except share data)\n\n| | Common Stock and Additional Paid-in Capital | | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Total Stockholders' Equity |\n|---|---|---|---|---|---|\n| | Shares | Amount | | | |\n| Balances as of December 31, 2014 | 422,910,887 | $ 1,042,870 | $ (4,446) | $ 819,284 | $1,857,708 |\n| Net income | — | — | — | 122,641 | 122,641 |\n| Other comprehensive loss | — | — | (38,862) | — | (38,862) |\n| Issuance of common stock upon exercise of options | 5,029,553 | 77,334 | — | — | 77,334 |\n| Stock-based compensation expense | — | 124,725 | — | — | 124,725 |\n| Excess stock option income tax benefits | — | 79,880 | — | — | 79,880 |\n| Balances as of December 31, 2015 | 427,940,440 | $ 1,324,809 | $ (43,308) | $ 941,925 | $2,223,426 |\n| Net income | — | — | — | 186,678 | 186,678 |\n| Other comprehensive loss | — | — | (5,257) | — | (5,257) |\n| Issuance of common stock upon exercise of options | 2,113,772 | 36,979 | — | — | 36,979 |\n| Stock-based compensation expense | — | 173,675 | — | — | 173,675 |\n| Excess stock option income tax benefits | — | 64,299 | — | — | 64,299 |\n| Balances as of December 31, 2016 | 430,054,212 | $ 1,599,762 | $ (48,565) | $1,128,603 | $2,679,800 |\n| Net income | — | — | — | 558,929 | 558,929 |\n| Other comprehensive income | — | — | 28,008 | — | 28,008 |\n| Issuance of common stock upon exercise of options | 3,338,474 | 89,425 | — | — | 89,425 |\n| Stock-based compensation expense | — | 182,209 | — | — | 182,209 |\n| Cumulative Effect Adjustment of ASU 2016-09 (Note 1) | — | — | — | 43,585 | 43,585 |\n| Balances as of December 31, 2017 | 433,392,686 | $ 1,871,396 | $ (20,557) | $1,731,117 | $3,581,956 |\n\nSee accompanying notes to consolidated financial statements.\n\n44",
+  "image_path": "data/pages/netflix-2017-10k/p0046.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "3e0655ae890e9c286ed8904b811f054affc708b8b4aabf01ddc1bf088a0f2563",
+    "max_new_tokens": 8192,
+    "input_tokens": 6303,
+    "output_tokens": 711,
+    "seconds": 68.27
+  }
+}

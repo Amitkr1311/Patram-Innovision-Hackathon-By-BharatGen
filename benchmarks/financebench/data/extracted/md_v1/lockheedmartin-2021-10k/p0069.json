@@ -1,0 +1,24 @@
+{
+  "doc_id": "lockheedmartin-2021-10k",
+  "page_num": 69,
+  "markdown_text": "Table of Contents\n\nLockheed Martin Corporation\nConsolidated Statements of Cash Flows\n(in millions)\n\n| | Years Ended December 31, | | |\n|---|---|---|---|\n| | 2021 | 2020 | 2019 |\n| **Operating activities** | | | |\n| Net earnings | $ 6,315 | $ 6,833 | $ 6,230 |\n| Adjustments to reconcile net earnings to net cash provided by operating activities | | | |\n| Depreciation and amortization | 1,364 | 1,290 | 1,189 |\n| Stock-based compensation | 227 | 221 | 189 |\n| Equity method investment impairment | — | 128 | — |\n| Tax resolution related to former IS&GS business | — | 55 | — |\n| Deferred income taxes | (183) | 5 | 222 |\n| Pension settlement charge | 1,665 | — | — |\n| Severance and restructuring charges | 36 | 27 | — |\n| Gain on property sale | — | — | (51) |\n| Changes in assets and liabilities | | | |\n| Receivables, net | 15 | 359 | 107 |\n| Contract assets | (1,034) | (451) | 378 |\n| Inventories | 564 | 74 | (622) |\n| Accounts payable | (98) | (372) | (1,098) |\n| Contract liabilities | 562 | 491 | 563 |\n| Income taxes | 45 | (19) | (151) |\n| Postretirement benefit plans | (267) | (1,197) | 81 |\n| Other, net | 10 | 739 | 274 |\n| Net cash provided by operating activities | 9,221 | 8,183 | 7,311 |\n| **Investing activities** | | | |\n| Capital expenditures | (1,522) | (1,766) | (1,484) |\n| Acquisitions of businesses | — | (282) | — |\n| Other, net | 361 | 38 | 243 |\n| Net cash used for investing activities | (1,161) | (2,010) | (1,241) |\n| **Financing activities** | | | |\n| Repayment of commercial paper, net | — | — | (600) |\n| Issuance of long-term debt, net of related costs | — | 1,131 | — |\n| Repayments of long-term debt | (500) | (1,650) | (900) |\n| Repurchases of common stock | (4,087) | (1,100) | (1,200) |\n| Dividends paid | (2,940) | (2,764) | (2,556) |\n| Other, net | (89) | (144) | (72) |\n| Net cash used for financing activities | (7,616) | (4,527) | (5,328) |\n| Net change in cash and cash equivalents | 444 | 1,646 | 742 |\n| Cash and cash equivalents at beginning of year | 3,160 | 1,514 | 772 |\n| Cash and cash equivalents at end of year | $ 3,604 | $ 3,160 | $ 1,514 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n69",
+  "image_path": "data/pages/lockheedmartin-2021-10k/p0069.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "9bfe09702e2ae7cb6a1fc35d1c1021c6aeb6c04a3fab08ac2cd9ca74b77c865f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 727,
+    "seconds": 65.84
+  }
+}

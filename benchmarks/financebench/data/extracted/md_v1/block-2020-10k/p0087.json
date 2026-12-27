@@ -1,0 +1,24 @@
+{
+  "doc_id": "block-2020-10k",
+  "page_num": 87,
+  "markdown_text": "SQUARE, INC.\nCONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME (LOSS)\n*(In thousands)*\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2020 | 2019 | 2018 |\n| Net income (loss) | $ 213,105 | $ 375,446 | $ (38,453) |\n| Net foreign currency translation adjustments | 20,439 | 1,879 | (4,496) |\n| Net unrealized gain on revaluation of intercompany loans | — | 75 | 303 |\n| Net unrealized gain (loss) on marketable debt securities | 1,260 | 5,728 | (542) |\n| Total comprehensive income (loss) | $ 234,804 | $ 383,128 | $ (43,188) |\n\nSee accompanying notes to consolidated financial statements.\n\n86",
+  "image_path": "data/pages/block-2020-10k/p0087.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "41c2e822fbc6ef51721d930f33e78b9455a8a2c414e17eeca4792362d963924d",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 195,
+    "seconds": 20.45
+  }
+}

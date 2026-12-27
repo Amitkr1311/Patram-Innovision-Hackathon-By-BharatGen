@@ -1,0 +1,24 @@
+{
+  "doc_id": "lockheedmartin-2022-10k",
+  "page_num": 63,
+  "markdown_text": "Table of Contents\n\nLockheed Martin Corporation\nConsolidated Statements of Earnings\n(in millions, except per share data)\n\n| | Years Ended December 31, | | |\n|---|---|---|---|\n| | 2022 | 2021 | 2020 |\n| **Net sales** | | | |\n| Products | $ 55,466 | $ 56,435 | $ 54,928 |\n| Services | 10,518 | 10,609 | 10,470 |\n| Total net sales | 65,984 | 67,044 | 65,398 |\n| **Cost of sales** | | | |\n| Products | (49,577) | (50,273) | (48,996) |\n| Services | (9,280) | (9,463) | (9,371) |\n| Severance and other charges | (100) | (36) | (27) |\n| Other unallocated, net | 1,260 | 1,789 | 1,650 |\n| Total cost of sales | (57,697) | (57,983) | (56,744) |\n| Gross profit | 8,287 | 9,061 | 8,654 |\n| Other income (expense), net | 61 | 62 | (10) |\n| **Operating profit** | 8,348 | 9,123 | 8,644 |\n| Interest expense | (623) | (569) | (591) |\n| Non-service FAS pension (expense) income | (971) | (1,292) | 219 |\n| Other non-operating (expense) income, net | (74) | 288 | (37) |\n| Earnings from continuing operations before income taxes | 6,680 | 7,550 | 8,235 |\n| Income tax expense | (948) | (1,235) | (1,347) |\n| Net earnings from continuing operations | 5,732 | 6,315 | 6,888 |\n| Net loss from discontinued operations | — | — | (55) |\n| **Net earnings** | $ 5,732 | $ 6,315 | $ 6,833 |\n| **Earnings (loss) per common share** | | | |\n| Basic | | | |\n| Continuing operations | $ 21.74 | $ 22.85 | $ 24.60 |\n| Discontinued operations | — | — | (0.20) |\n| Basic earnings per common share | $ 21.74 | $ 22.85 | $ 24.40 |\n| Diluted | | | |\n| Continuing operations | $ 21.66 | $ 22.76 | $ 24.50 |\n| Discontinued operations | — | — | (0.20) |\n| Diluted earnings per common share | $ 21.66 | $ 22.76 | $ 24.30 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n63",
+  "image_path": "data/pages/lockheedmartin-2022-10k/p0063.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "aef35b92d2a8881cd2de2df71de8af68830fb203bf05583a8174c8e36a446125",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 640,
+    "seconds": 58.28
+  }
+}

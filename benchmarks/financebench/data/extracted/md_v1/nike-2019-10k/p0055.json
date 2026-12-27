@@ -1,0 +1,24 @@
+{
+  "doc_id": "nike-2019-10k",
+  "page_num": 55,
+  "markdown_text": "Table of Contents\n\n# NIKE, INC.\n## CONSOLIDATED STATEMENTS OF CASH FLOWS\n\n(Dollars in millions)\n\n| | YEAR ENDED MAY 31, | | |\n|---|---|---|---|\n| | 2019 | 2018 | 2017 |\n| **Cash provided by operations:** | | | |\n| Net income | $ 4,029 | $ 1,933 | $ 4,240 |\n| Adjustments to reconcile net income to net cash provided by operations: | | | |\n| Depreciation | 705 | 747 | 706 |\n| Deferred income taxes | 34 | 647 | (273) |\n| Stock-based compensation | 325 | 218 | 215 |\n| Amortization and other | 15 | 27 | 10 |\n| Net foreign currency adjustments | 233 | (99) | (117) |\n| Changes in certain working capital components and other assets and liabilities: | | | |\n| (Increase) decrease in accounts receivable | (270) | 187 | (426) |\n| (Increase) decrease in inventories | (490) | (255) | (231) |\n| (Increase) decrease in prepaid expenses and other current and non-current assets | (203) | 35 | (120) |\n| Increase (decrease) in accounts payable, accrued liabilities and other current and non-current liabilities | 1,525 | 1,515 | (158) |\n| Cash provided by operations | 5,903 | 4,955 | 3,846 |\n| **Cash provided (used) by investing activities:** | | | |\n| Purchases of short-term investments | (2,937) | (4,783) | (5,928) |\n| Maturities of short-term investments | 1,715 | 3,613 | 3,623 |\n| Sales of short-term investments | 2,072 | 2,496 | 2,423 |\n| Additions to property, plant and equipment | (1,119) | (1,028) | (1,105) |\n| Disposals of property, plant and equipment | 5 | 3 | 13 |\n| Other investing activities | — | (25) | (34) |\n| Cash provided (used) by investing activities | (264) | 276 | (1,008) |\n| **Cash used by financing activities:** | | | |\n| Net proceeds from long-term debt issuance | — | — | 1,482 |\n| Long-term debt payments, including current portion | (6) | (6) | (44) |\n| Increase (decrease) in notes payable | (325) | 13 | 327 |\n| Payments on capital lease and other financing obligations | (27) | (23) | (17) |\n| Proceeds from exercise of stock options and other stock issuances | 700 | 733 | 489 |\n| Repurchase of common stock | (4,286) | (4,254) | (3,223) |\n| Dividends — common and preferred | (1,332) | (1,243) | (1,133) |\n| Tax payments for net share settlement of equity awards | (17) | (55) | (29) |\n| Cash used by financing activities | (5,293) | (4,835) | (2,148) |\n| Effect of exchange rate changes on cash and equivalents | (129) | 45 | (20) |\n| Net increase (decrease) in cash and equivalents | 217 | 441 | 670 |\n| Cash and equivalents, beginning of year | 4,249 | 3,808 | 3,138 |\n| **CASH AND EQUIVALENTS, END OF YEAR** | **$ 4,466** | **$ 4,249** | **$ 3,808** |\n| **Supplemental disclosure of cash flow information:** | | | |\n| Cash paid during the year for: | | | |\n| Interest, net of capitalized interest | $ 153 | $ 125 | $ 98 |\n| Income taxes | 757 | 529 | 703 |\n| Non-cash additions to property, plant and equipment | 160 | 294 | 266 |\n| Dividends declared and not paid | 347 | 320 | 300 |\n\nThe accompanying Notes to the Consolidated Financial Statements are an integral part of this statement.\n\n2019 FORM 10-K 53",
+  "image_path": "data/pages/nike-2019-10k/p0055.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d17c3758e452c88648463a448bfb2a3bf061be507ba7fd555a09068005c22a0b",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 954,
+    "seconds": 85.85
+  }
+}

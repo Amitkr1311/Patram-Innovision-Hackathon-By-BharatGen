@@ -1,0 +1,24 @@
+{
+  "doc_id": "amazon-2017-10k",
+  "page_num": 37,
+  "markdown_text": "Table of Contents\n\nAMAZON.COM, INC.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(in millions)\n\n| | Year Ended December 31, | | |\n|---|---|---|---|\n| | 2015 | 2016 | 2017 |\n| CASH AND CASH EQUIVALENTS, BEGINNING OF PERIOD | $ 14,557 | $ 15,890 | $ 19,334 |\n| OPERATING ACTIVITIES: | | | |\n| Net income | 596 | 2,371 | 3,033 |\n| Adjustments to reconcile net income to net cash from operating activities: | | | |\n| Depreciation of property and equipment, including internal-use software and website development, and other amortization, including capitalized content costs | 6,281 | 8,116 | 11,478 |\n| Stock-based compensation | 2,119 | 2,975 | 4,215 |\n| Other operating expense, net | 155 | 160 | 202 |\n| Other expense (income), net | 250 | (20) | (292) |\n| Deferred income taxes | 81 | (246) | (29) |\n| Changes in operating assets and liabilities: | | | |\n| Inventories | (2,187) | (1,426) | (3,583) |\n| Accounts receivable, net and other | (1,755) | (3,367) | (4,786) |\n| Accounts payable | 4,294 | 5,030 | 7,175 |\n| Accrued expenses and other | 913 | 1,724 | 283 |\n| Unearned revenue | 1,292 | 1,955 | 738 |\n| Net cash provided by (used in) operating activities | 12,039 | 17,272 | 18,434 |\n| INVESTING ACTIVITIES: | | | |\n| Purchases of property and equipment, including internal-use software and website development | (5,387) | (7,804) | (11,955) |\n| Proceeds from property and equipment incentives | 798 | 1,067 | 1,897 |\n| Acquisitions, net of cash acquired, and other | (795) | (116) | (13,972) |\n| Sales and maturities of marketable securities | 3,025 | 4,733 | 9,988 |\n| Purchases of marketable securities | (4,091) | (7,756) | (13,777) |\n| Net cash provided by (used in) investing activities | (6,450) | (9,876) | (27,819) |\n| FINANCING ACTIVITIES: | | | |\n| Proceeds from long-term debt and other | 353 | 621 | 16,231 |\n| Repayments of long-term debt and other | (1,652) | (354) | (1,372) |\n| Principal repayments of capital lease obligations | (2,462) | (3,860) | (4,799) |\n| Principal repayments of finance lease obligations | (121) | (147) | (200) |\n| Net cash provided by (used in) financing activities | (3,882) | (3,740) | 9,860 |\n| Foreign currency effect on cash and cash equivalents | (374) | (212) | 713 |\n| Net increase (decrease) in cash and cash equivalents | 1,333 | 3,444 | 1,188 |\n| CASH AND CASH EQUIVALENTS, END OF PERIOD | $ 15,890 | $ 19,334 | $ 20,522 |\n| SUPPLEMENTAL CASH FLOW INFORMATION: | | | |\n| Cash paid for interest on long-term debt | $ 325 | $ 290 | $ 328 |\n| Cash paid for interest on capital and finance lease obligations | 153 | 206 | 319 |\n| Cash paid for income taxes, net of refunds | 273 | 412 | 957 |\n| Property and equipment acquired under capital leases | 4,717 | 5,704 | 9,637 |\n| Property and equipment acquired under build-to-suit leases | 544 | 1,209 | 3,541 |\n\nSee accompanying notes to consolidated financial statements.\n\n37",
+  "image_path": "data/pages/amazon-2017-10k/p0037.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "775b46bdf62246b626c2d686e07a00594ccef523d6b1988895258ab213221304",
+    "max_new_tokens": 8192,
+    "input_tokens": 6279,
+    "output_tokens": 953,
+    "seconds": 89.11
+  }
+}
