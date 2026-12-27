@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 14,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n## PERFORMANCE REVIEW: INDIA AND GLOBAL MARKETS\n\n- **Economy to expand at 7.4 per cent:** As per first advanced estimates released by MoSPI, India's economy is estimated to grow at 7.4 per cent making it world's fastest growing major economy. It marks an improvement over 6.5 per cent expansion recorded in the previous fiscal. In nominal terms, GDP is expected is grow at 8.0 percent.\n\n### Chart 15: Annual GDP Estimates along with Y-o-Y Growth Rates at Constant Prices\n\n| Annual GDP Estimates (₹ Lakh Crore in Constant Prices) | YoY Growth Rate |\n|---|---|\n| 2021-22 | 9.7% |\n| 2022-23 | 7.6% |\n| 2023-24 | 9.2% |\n| 2024-25 | 6.5% |\n| 2025-26 | 7.4% |\n\nSource: MoSPI\n\n- **Heightened Uncertainty:** The World Uncertainty Index (WUI) captures periods of elevated geopolitical tensions, financial stress, policy unpredictability and global shocks. The recent sharp uptick in the index signals a renewed phase of global instability, which may dampen investor confidence, amplify market volatility and delay capital market activities, including cross border investments and fund mobilisation. Historically, sustained periods of elevated uncertainty have been associated with increased risk aversion, tighter financial conditions and more cautious corporate financing decisions, potentially moderating both equity and debt issuance activity.\n\n### Chart 16: World Uncertainty Index\n\n| World Uncertainty Index |\n|---|\n| Mar 2014 |\n| Sep 2014 |\n| Mar 2015 |\n| Sep 2015 |\n| Mar 2016 |\n| Sep 2016 |\n| Mar 2017 |\n| Sep 2017 |\n| Mar 2018 |\n| Sep 2018 |\n| Mar 2019 |\n| Sep 2019 |\n| Mar 2020 |\n| Sep 2020 |\n| Mar 2021 |\n| Sep 2021 |\n| Mar 2022 |\n| Sep 2022 |\n| Mar 2023 |\n| Sep 2023 |\n| Mar 2024 |\n| Sep 2024 |\n| Mar 2025 |\n| Sep 2025 |\n\nSource: www.policyuncertainty.com\n\n14",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "dcd20bd27123ef4d5c5f8be4d12a2697b53875df022ecdfabd7203969c3ff05f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 505,
+    "seconds": 46.55
+  }
+}

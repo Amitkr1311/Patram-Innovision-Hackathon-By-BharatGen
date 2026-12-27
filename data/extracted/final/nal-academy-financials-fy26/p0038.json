@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 38,
+  "markdown_text": "12\n\n| | Cash and cash equivalents | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|---|\n| | Cash and cash equivalents | | |\n| | Balances with banks : | | |\n| | In current accounts | 447.93 | 640.12 |\n| | Certificate of Deposits with banks - with original maturity less than 3 months | 4,660.50 | - |\n| | Cash on hand | - | - |\n| | Total | 5,108.44 | 640.12 |\n\n13\n\n| | Bank balances other than cash and cash equivalents | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|---|\n| | Fixed deposits | | |\n| | - with original maturity for more than 3 months but less than 12 months | 3,038.34 | 0.32 |\n| | - with maturity of less than 12 months at the balance sheet date | 18.38 | 16.95 |\n| | Total | 3,056.72 | 17.28 |\n\n14\n\n| | Other current financial assets | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|---|\n| | Others | | |\n| | -Interest accrued on Bank deposits | 112.41 | 0.44 |\n| | Amount Receivable on account of Sale of Subsidiary (refer note 44) | 2,420.00 | - |\n| | -Interest accrued on inter company loan (TSPL) | - | 26.52 |\n| | -Deposits | - | 1.32 |\n| | Total | 2,532.41 | 28.29 |\n\n15\n\n| | Other Current Assets | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|---|\n| | Prepaid Expenses | - | 47.05 |\n| | Balance with GST Authorities | 142.64 | 43.97 |\n| | Receivable from GST Authorities* | 120.47 | - |\n| | Other Advance recoverable | - | 0.65 |\n| | Deferred Transaction Cost | 13.24 | 14.25 |\n| | Prepaid Lease Rental | - | 0.76 |\n| | Total | 276.35 | 106.69 |\n\n*The Company has filed GST refund applications for FY 2022-23 for Rs. 29.20 lakhs and FY 2023-24 for Rs. 91.27 lakhs aggregating to Rs. 120.47 lakhs on April 29, 2025 and June 14, 2025 respectively. The management is hopeful of getting the refund of the said amounts.",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0038.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "84912b38f7e52e4d6d47d21129aaebd6f3cd81859deaf19d9c4885b69a81f61d",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 673,
+    "seconds": 0.04
+  }
+}

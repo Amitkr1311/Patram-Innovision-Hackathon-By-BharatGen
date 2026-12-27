@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 11,
+  "markdown_text": "Annual Report 2025-26\n\nTable 3.8: Size-wise Resource Mobilization through Public Debt Issues\n\n| Issue Size | 2024-25 No. of Issues | 2024-25 Amount (₹ crore) | 2024-25 Percentage Share in Total Amount | 2025-26 No. of Issues | 2025-26 Amount (₹ crore) | 2025-26 Percentage Share in Total Amount |\n|---|---|---|---|---|---|---|\n| < ₹ 50 crore | 0 | 0 | 0.0 | 0 | 0 | 0.0 |\n| ≥ ₹ 50 crore & < ₹ 100 crore | 14 | 1022 | 12.5 | 11 | 941 | 8.3 |\n| ≥ ₹ 100 crore & < ₹ 500 crore | 27 | 5,327 | 65.4 | 26 | 5,679 | 50.1 |\n| ≥ ₹ 500 crore | 2 | 1,800 | 22.1 | 6 | 4,722 | 41.6 |\n| Total | 43 | 8,149 | 100 | 43 | 11,343 | 100 |\n\nSource: BSE and NSE\n\nTable 3.9: Details on Listed Commercial Papers\n\n| Year | No. of Issuers which Listed CPs | No. of Unique ISINs | Value of Listed CPs (₹ crore) at the end of the period | Total Amount Outstanding of Listed CPs at the end of the period (₹ crore) |\n|---|---|---|---|---|\n| 2024-25 | 245 | 4,222 | 15,48,091 | 4,30,663 |\n| 2025-26 | 275 | 4,492 | 16,68,834 | 4,46,583 |\n\nNote: The above information pertains to total number of issuers who listed their CPs and unique ISINs listed.\nSource: BSE and NSE\n\nnon-financial sector. Size-wise comparison shows that 50.1 per cent of the total funds were mobilized through issues ranging between ₹100 crore and ₹500 crore. Similarly, issues exceeding ₹500 crore accounted for 41.6 per cent of the total funds mobilized (Table 3.8).\n\nto ₹16,68,834 crore in 2025-26 as compared to ₹15,48,091 crore in 2024-25 (Table 3.9).\n\nBox 3.3 highlights the targeted stakeholder engagement programs undertaken by SEBI to strengthen the corporate bond, municipal bond and REIT/InvIT ecosystems in India.\n\nB. Listed Commercial Papers: The value of CPs listed on exchanges increased by 7.8 per cent\n\nC. Issuance of Municipal Bonds: During 2025-26, the municipal bond market witnessed a surge\n\nBox 3.3: Deepening India's Corporate Bond, Municipal Bond and REIT/InvIT Ecosystem\n\nDuring 2025-26, SEBI conducted 22 outreach programs aimed at deepening institutional participation, enhancing investor awareness and strengthening issuer capacity across the REIT/InvIT, corporate bond and municipal bond markets.\n\nREITs & InvITs\n\n- A Pan-India outreach programme was organised to promote greater participation by insurance companies and pension funds in REITs and InvITs. In this program representatives of 49 insurance companies, 12 pension funds, IRDAI, PFRDA, Bharat InvIT Association, Indian REIT Association and REIT/InvIT Managers participated. The recommendations of the participants were shared with PFRDA and IRDAI.\n\n- Four outreach programmes were conducted with State governments namely Uttar Pradesh, Rajasthan, Tamil Nadu and Gujarat to create awareness regarding the use of REITs and InvITs as innovative instruments for monetisation of State Government assets and accelerating infrastructure development.\n\n(Contd...)\n\n36",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0011.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "96fff3ef4994b9a136d774002a392181d8353fb89b42863bd2a6220e95c24d8c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 846,
+    "seconds": 75.35
+  }
+}

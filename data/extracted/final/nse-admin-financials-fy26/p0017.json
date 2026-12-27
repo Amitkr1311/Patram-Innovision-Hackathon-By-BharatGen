@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 17,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\n16 Trade payables\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| To others | 0.00 | 0.02 |\n| Total | 0.00 | 0.02 |\n\nAgeing of Trade Payables as on March 31, 2026\n\n| Description | Outstanding for following periods from the due date of payment | | | | Total |\n|---|---|---|---|---|---|\n| | Not due | Less than 1 year | 2 - 3 years | More than 3 years | |\n| Undisputed | | | | | |\n| Trade Payables - MSME | - | - | - | - | - |\n| Trade Payables - Others | - | 0.00 | - | - | 0.00 |\n| Total | - | 0.00 | - | - | |\n\nAgeing of Trade Payables as on March 31, 2025\n\n| Description | Outstanding for following periods from the due date of payment | | | | Total |\n|---|---|---|---|---|---|\n| | Not due | Less than 1 year | 2 - 3 years | More than 3 years | |\n| Undisputed | | | | | |\n| Trade Payables - MSME | - | - | - | - | - |\n| Trade Payables - Others | - | 0.02 | - | - | 0.02 |\n| Total | - | 0.02 | - | - | |\n\n17 Other liabilities (Current)\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Statutory dues payable | 149.51 | 12.95 |\n| Others | 1.70 | 1.17 |\n| Total | 151.20 | 14.12 |",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0017.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "8795e7a39730270cb24abbbb202f871ddd439f5856a2540785c5bfc1eeb77319",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 462,
+    "seconds": 0.05
+  }
+}

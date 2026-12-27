@@ -1,0 +1,218 @@
+[
+  {
+    "doc_id": "3m-2018-10k",
+    "title": "3M: 10-K annual report, fiscal year 2018",
+    "publisher": "3M",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/3M_2018_10K.pdf",
+    "file": "3m-2018-10k.pdf",
+    "pages": "57,58,59,60,61",
+    "sha256": "faf10c53fc6f1a8aa346ec3db79145e3ae6fbb3753c8064924e174d0a973934d"
+  },
+  {
+    "doc_id": "adobe-2016-10k",
+    "title": "Adobe: 10-K annual report, fiscal year 2016",
+    "publisher": "Adobe",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/ADOBE_2016_10K.pdf",
+    "file": "adobe-2016-10k.pdf",
+    "pages": "61,62,63",
+    "sha256": "655153cdaed14d7093e98ff75595bf850a0d2299fa851ccf5b344ebc2d5038ae"
+  },
+  {
+    "doc_id": "amazon-2017-10k",
+    "title": "Amazon: 10-K annual report, fiscal year 2017",
+    "publisher": "Amazon",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/AMAZON_2017_10K.pdf",
+    "file": "amazon-2017-10k.pdf",
+    "pages": "37,38,39",
+    "sha256": "f8af08ff6c4147351ec3a6e5e2c74e104678ce68fb0d6d476b1e43f685c09a3f"
+  },
+  {
+    "doc_id": "amazon-2019-10k",
+    "title": "Amazon: 10-K annual report, fiscal year 2019",
+    "publisher": "Amazon",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/AMAZON_2019_10K.pdf",
+    "file": "amazon-2019-10k.pdf",
+    "pages": "37,38,39",
+    "sha256": "d7df8c6cf3e351a8d68c7473be4159723d545260a32dbc82a8dd11c254c5584a"
+  },
+  {
+    "doc_id": "amcor-2020-10k",
+    "title": "Amcor: 10-K annual report, fiscal year 2020",
+    "publisher": "Amcor",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/AMCOR_2020_10K.pdf",
+    "file": "amcor-2020-10k.pdf",
+    "pages": "49,50,51",
+    "sha256": "da158d5c68835374bcc52205663aa7653af1c2a6b31b09ab775c6e02a40da026"
+  },
+  {
+    "doc_id": "americanwaterworks-2020-10k",
+    "title": "American Water Works: 10-K annual report, fiscal year 2020",
+    "publisher": "American Water Works",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/AMERICANWATERWORKS_2020_10K.pdf",
+    "file": "americanwaterworks-2020-10k.pdf",
+    "pages": "85,86,87",
+    "sha256": "6b43f1ed70b67c06483d28f8054270d597bce8507f298af2b1b6d9356d728602"
+  },
+  {
+    "doc_id": "bestbuy-2017-10k",
+    "title": "Best Buy: 10-K annual report, fiscal year 2017",
+    "publisher": "Best Buy",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/BESTBUY_2017_10K.pdf",
+    "file": "bestbuy-2017-10k.pdf",
+    "pages": "55,56,57",
+    "sha256": "4570187fa697f252e08c8f99c409446fbcde05b08358851d34d4cb1c8bd1cec8"
+  },
+  {
+    "doc_id": "bestbuy-2019-10k",
+    "title": "Best Buy: 10-K annual report, fiscal year 2019",
+    "publisher": "Best Buy",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/BESTBUY_2019_10K.pdf",
+    "file": "bestbuy-2019-10k.pdf",
+    "pages": "51,52,53",
+    "sha256": "d3228e9acd2ce498b97a9d2cb99c2330b9a04687b7947908646d205b3eadf30d"
+  },
+  {
+    "doc_id": "block-2016-10k",
+    "title": "Block: 10-K annual report, fiscal year 2016",
+    "publisher": "Block",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/BLOCK_2016_10K.pdf",
+    "file": "block-2016-10k.pdf",
+    "pages": "67,68,69",
+    "sha256": "5ef866a19b1110dcdbd1b0bc3c513a04e3d05322384c754cf394ad63f9af8191"
+  },
+  {
+    "doc_id": "block-2020-10k",
+    "title": "Block: 10-K annual report, fiscal year 2020",
+    "publisher": "Block",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/BLOCK_2020_10K.pdf",
+    "file": "block-2020-10k.pdf",
+    "pages": "85,86,87,89,90,91",
+    "sha256": "c19a9fb25db3270e3a908c202855f4a54f000a06bf19a8b284331810228646fe"
+  },
+  {
+    "doc_id": "boeing-2018-10k",
+    "title": "Boeing: 10-K annual report, fiscal year 2018",
+    "publisher": "Boeing",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/BOEING_2018_10K.pdf",
+    "file": "boeing-2018-10k.pdf",
+    "pages": "51,52,53",
+    "sha256": "6f1ace34b3b01778ad7d92d43ccd2f76513d5159ef48fbc07b510296cf2d07dc"
+  },
+  {
+    "doc_id": "cocacola-2021-10k",
+    "title": "Coca-Cola: 10-K annual report, fiscal year 2021",
+    "publisher": "Coca-Cola",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/COCACOLA_2021_10K.pdf",
+    "file": "cocacola-2021-10k.pdf",
+    "pages": "61,62,63",
+    "sha256": "46a7059b9da795cd1ea9862d5b4f82a21e9b72e799351927a11f5cb4c528b592"
+  },
+  {
+    "doc_id": "corning-2021-10k",
+    "title": "Corning: 10-K annual report, fiscal year 2021",
+    "publisher": "Corning",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/CORNING_2021_10K.pdf",
+    "file": "corning-2021-10k.pdf",
+    "pages": "64,65,66",
+    "sha256": "8023fac91ad417f996b692c506ee0e097effd091e698275288e4126cb8a2020e"
+  },
+  {
+    "doc_id": "costco-2021-10k",
+    "title": "Costco: 10-K annual report, fiscal year 2021",
+    "publisher": "Costco",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/COSTCO_2021_10K.pdf",
+    "file": "costco-2021-10k.pdf",
+    "pages": "37,38,39",
+    "sha256": "29e05b3862cf6ffa6cfda34ac82a9fa0fe76b67338c5924da3325c2ee3b08748"
+  },
+  {
+    "doc_id": "generalmills-2020-10k",
+    "title": "General Mills: 10-K annual report, fiscal year 2020",
+    "publisher": "General Mills",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/GENERALMILLS_2020_10K.pdf",
+    "file": "generalmills-2020-10k.pdf",
+    "pages": "49,50,51,52,53",
+    "sha256": "626dd53f9b52e5895b7a7073e1c491008769970609c10e2f6cf8247ed85d6fae"
+  },
+  {
+    "doc_id": "lockheedmartin-2021-10k",
+    "title": "Lockheed Martin: 10-K annual report, fiscal year 2021",
+    "publisher": "Lockheed Martin",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/LOCKHEEDMARTIN_2021_10K.pdf",
+    "file": "lockheedmartin-2021-10k.pdf",
+    "pages": "67,68,69",
+    "sha256": "d2486265fedea887bcc621f0b2dbb9670e66fe05203e1378b8e650c9564732fb"
+  },
+  {
+    "doc_id": "lockheedmartin-2022-10k",
+    "title": "Lockheed Martin: 10-K annual report, fiscal year 2022",
+    "publisher": "Lockheed Martin",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/LOCKHEEDMARTIN_2022_10K.pdf",
+    "file": "lockheedmartin-2022-10k.pdf",
+    "pages": "62,63,64",
+    "sha256": "9a2317300d0f1e2623ba291fe9ec38fc779c1d1ad989dcfe6f862b77435c6923"
+  },
+  {
+    "doc_id": "mgmresorts-2018-10k",
+    "title": "MGM Resorts: 10-K annual report, fiscal year 2018",
+    "publisher": "MGM Resorts",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/MGMRESORTS_2018_10K.pdf",
+    "file": "mgmresorts-2018-10k.pdf",
+    "pages": "56,57,58",
+    "sha256": "1b540737f91716aaa23b062499e6cab9c51d258e151f37eb8c65646bb588a0da"
+  },
+  {
+    "doc_id": "microsoft-2016-10k",
+    "title": "Microsoft: 10-K annual report, fiscal year 2016",
+    "publisher": "Microsoft",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/MICROSOFT_2016_10K.pdf",
+    "file": "microsoft-2016-10k.pdf",
+    "pages": "51,52,53",
+    "sha256": "f3555bd5ea1802770cc8f2a7ca766392e16fe6504f18688db681d852029404dc"
+  },
+  {
+    "doc_id": "netflix-2017-10k",
+    "title": "Netflix: 10-K annual report, fiscal year 2017",
+    "publisher": "Netflix",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/NETFLIX_2017_10K.pdf",
+    "file": "netflix-2017-10k.pdf",
+    "pages": "44,45,46",
+    "sha256": "981a69bba010dd1709c74ccec9ca26c61635c02a4f22b76345d26021e88077d6"
+  },
+  {
+    "doc_id": "nike-2018-10k",
+    "title": "Nike: 10-K annual report, fiscal year 2018",
+    "publisher": "Nike",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/NIKE_2018_10K.pdf",
+    "file": "nike-2018-10k.pdf",
+    "pages": "45,46,47",
+    "sha256": "31de66f1e37cabf1785e0ffa66955bf003bf2a9dcf3f4ebe93732d063b7b6ebe"
+  },
+  {
+    "doc_id": "nike-2019-10k",
+    "title": "Nike: 10-K annual report, fiscal year 2019",
+    "publisher": "Nike",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/NIKE_2019_10K.pdf",
+    "file": "nike-2019-10k.pdf",
+    "pages": "53,54,55",
+    "sha256": "7dbdf1bcbf37dd6d6e694ce95bcb23cd6943d08cc9cd1e5ee9832ed8f7eebdc6"
+  },
+  {
+    "doc_id": "pepsico-2021-10k",
+    "title": "PepsiCo: 10-K annual report, fiscal year 2021",
+    "publisher": "PepsiCo",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/PEPSICO_2021_10K.pdf",
+    "file": "pepsico-2021-10k.pdf",
+    "pages": "62,63,64",
+    "sha256": "f2c7cf1969c7f6dfc8c0596824e1d6b3cc70f662ee2dd06be84bb27af5635364"
+  },
+  {
+    "doc_id": "walmart-2019-10k",
+    "title": "Walmart: 10-K annual report, fiscal year 2019",
+    "publisher": "Walmart",
+    "source_url": "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb/pdfs/WALMART_2019_10K.pdf",
+    "file": "walmart-2019-10k.pdf",
+    "pages": "47,48,49",
+    "sha256": "f1d1b052c2b68c5d68e3575de7069dc47914f03abb02771d2629b10bf7d9e377"
+  }
+]

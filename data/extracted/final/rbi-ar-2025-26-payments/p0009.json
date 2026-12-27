@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 9,
+  "markdown_text": "PAYMENT AND SETTLEMENT SYSTEMS AND\nINFORMATION TECHNOLOGY\n\nIX.29 As part of phase I of the initiative, all banks were advised to commence migration of their existing domains to '.bank.in' and complete the process by October 31, 2025. By March 2026, all public sector banks, privates sector banks, small finance banks, payment banks, regional rural banks and local area banks had migrated their corporate website to '.bank.in' domain. Currently, the remaining foreign banks and co-operative banks are in the process of migration.\n\n## Major Initiatives\n\n### Upgradation of NGRTGS\n\nIX.30 As part of its ongoing efforts to modernise payment infrastructure, the Reserve Bank upgraded NGRTGS from version 3.0 to 4.0. The enhanced system features a richer web interface, improved performance and security, and an integrated partitioning and data archival mechanism.\n\n### Making NEFT Compliant to ISO 20022 Messaging Standards\n\nIX.31 The Reserve Bank's National Electronic Fund Transfer (NEFT) system has been ISO 20022 compliant since 2023, with more than 230 member banks migrating through a converter solution. During the year, all member banks completed migration of their core banking solutions (CBS)/middleware to ISO 20022 messaging standard, enabling direct end-to-end transmission of ISO messages (without converters). This will provide structured and granular data, better global harmonisation and pave the way for interoperability across payment systems.\n\n### Enhancements in e-Kuber\n\nIX.32 Continuous clearing and 'on-realisation settlement' of cheques under cheque truncation system (CTS), went live on October 4, 2025. With this change, the cheque clearing cycle has been reduced from the 'T+1' days to a few hours.\n\nIX.33 Previously, cheque inward clearing was handled at 19 regional offices (ROs), each requiring a separate infrastructure. This practice was overhauled by establishing a service branch at Chennai RO, thus, centralising the inward clearing operations.\n\nIX.34 A functionality was developed to automate the process of availing standing liquidity facility (SLF) by standalone primary dealers (SPDs).\n\n### Second Greenfield Data Centre and Enterprise Computing and Cyber Security Training Institute (ECCTI)\n\nIX.35 The construction of the second greenfield data centre and ECCTI has been completed and all statutory approvals are in place.\n\n## Agenda for 2026-27\n\nIX.36 The Department's goals for 2026-27 are set out below:\n\n- *Operationalisation of Next-Generation Core Banking Solution (e-Kuber 3.0)* [Utkarsh 2029]: The modules pertaining to government accounts are under development and expected to go live/ migrate from e-Kuber 2.0 in a phased manner;\n- *Development of a Common Bank-wide Enterprise Platform: e-Kuber3.0 will be the first payment application to be integrated with the platform and phased migration of existing applications to the platform will be*\n\n135",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "29d683af87e4cb3a5d60e27e186e153b06bb7f829b9d2c41e489313e5c236fcd",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 623,
+    "seconds": 0.04
+  }
+}

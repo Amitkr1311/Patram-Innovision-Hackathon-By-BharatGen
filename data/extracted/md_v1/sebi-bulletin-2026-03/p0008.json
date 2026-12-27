@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 8,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n- **Equity Derivatives:** The average daily notional turnover (ADNT) in the equity F&O market across NSE and BSE decreased by 13 per cent (month-on-month) to ₹514 lakh crore during February 2026, after reaching a fiscal-year high of ₹592 lakh crore in January 2026. However, on a year to date basis, the ADNT stood at ₹441 lakh crore for FY26, up from ₹425 lakh crore recorded in FY25.\n\n**Chart 4:** Trends in Average Daily Turnover in Equity Derivatives Segment (₹crore)\n\n| Notional ADT (RHS) | Premium Options ADT | Future ADT |\n|---|---|---|\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n| 1,00,000 | 300 | 600 |\n\nSource: BSE and NSE\n\n- **Currency Derivatives:** The notional turnover in currency derivatives segment declined consecutively for the second month to reach ₹72,617 crore during February 2026, an eight per cent fall as compared to January 2026. On a year-to-date basis, this segment experienced a significant fall in trading activity, with the notional ADT almost halving to ₹3,452 crore from ₹6,793 crore observed in FY25, largely attributable to the continued impact of underlying exposure norms.\n\n- **Interest Rate Derivatives:** Interest Rate Futures (IRF) turnover went up by 14 per cent month-on-month, reaching ₹2,287 crore in February 2026. This marks the highest monthly turnover of the current financial year, crossing the ₹2,207 crore peak touched in November 2025.\n\n**Chart 5:** Trends in Notional Turnover in Currency Derivatives Segment (₹crore)\n\n| Mar-25 | Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 | Feb-26 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 80,000 | 80,000 | 80,000 | 60,000 | 60,000 | 80,000 | 80,000 | 80,000 | 80,000 | 80,000 | 80,000 | 80,000 |\n\nSource: BSE, NSE and MSEI\n\n**Chart 6:** Trends in Turnover in Interest Rate Derivatives (₹crore)\n\n| Mar-25 | Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 | Feb-26 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2,000 | 1,000 | 1,000 | 1,000 | 1,000 | 1,500 | 1,500 | 2,000 | 2,500 | 2,000 | 2,500 | 2,500 |\n\nSource: NSE\n\n8",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0008.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "de2b872b8f77f1931351a1a6488f84247c970be695bc070e6d68ae1dcf4320e2",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 843,
+    "seconds": 75.05
+  }
+}

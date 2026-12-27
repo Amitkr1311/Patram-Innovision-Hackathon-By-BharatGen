@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 8,
+  "markdown_text": "d. During the year ended on 31st March 2026, investments made in security receipts backed by NPAs is ₹755.79 crore.\n\ne. The Security Receipts other than those guaranteed by Government of India are fully provided for and hence the book value is nil across various categories of ratings assigned to Security Receipts. Rating wise distribution of Security Receipts as on 31st March 2026 is as follows.\n\n| | Rating | Face Value | Carrying Value | Provision held | Net Amount |\n|---|---|---|---|---|---|\n| (A1) | Securities not backed by Government Guarantee | | | | |\n| i) | RR1+ | 24.00 | 0.00 | 0.00 | - |\n| ii) | RR1 | 0.03 | 0.00 | 0.00 | - |\n| iii) | RR2 | 24.77 | 0.00 | 0.00 | - |\n| iv) | RR3 | 76.15 | 0.00 | 0.00 | - |\n| v) | RR4 | 33.11 | 0.00 | 0.00 | - |\n| vi) | RR5 | 144.59 | 3.24 | 3.24 | - |\n| vii) | Not rated | 10,645.12 | 5,616.02 | 5,616.02 | - |\n| | Sub Total (A1) | 10,947.77 | 5,619.26 | 5,619.26 | - |\n| (A2) | Government Guaranteed Security Receipts | | | | |\n| i) | RR1+ | 3.11 | 3.11 | - | 3.11 |\n| ii) | RR1 | 4,253.73 | 4,253.73 | - | 4,253.73 |\n| iii) | RR2 | 27.85 | 20.26 | - | 20.26 |\n| | Sub Total (A2) | 4,284.69 | 4,277.10 | - | 4,277.10 |\n| | Total (A) (A1+A2) | 15,232.46 | 9,896.36 | 5,619.26 | 4,277.10 |\n\n## Sale of Loans (Overseas):\n\na. Details of loans not in default transferred by overseas branches during financial year ended on 31st March 2026 are as follows:\n\n| Particulars<br>(All amounts in ₹ Crore) | To Asset Reconstruction Companies (ARCs) | To permitted transferees | To other transferees |\n|---|---|---|---|\n| Number of accounts | - | 5 | 10 |\n| Aggregate principal outstanding of loans transferred | - | 570.64 | 953.59 |\n| Weighted average residual tenor of the loans transferred (Years) | - | 5.40 | 6.57 |\n| Net book value of loans transferred (at the time of transfer) | - | 570.64 | 590.80 |\n| Aggregate consideration | - | 555.52 | 572.08 |",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0008.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "37556976211edd325be9d7ad304606abe5658948569e46019545456e50a0a0a9",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 695,
+    "seconds": 62.84
+  }
+}

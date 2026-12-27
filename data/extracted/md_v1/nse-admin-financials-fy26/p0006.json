@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 6,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(d) Trade receivables\nTrade receivables are recognised initially at fair value and subsequently allowances for receivables and unbilled revenues with no significant financing component is measured at an amount equal to lifetime expected credit loss (ECL) where there is significant increase in credit risk.\n\n(e) Investments and other financial assets\nRecognition\nAll financial assets are recognized and de-recognized on a trade date basis where the purchase or sale of an investment is under a contract whose terms require delivery of the investment within the timeframe established by the market concerned.\n\nClassification\nThe Company classifies its financial assets in the following measurement categories:\n- those to be measured subsequently at fair value (either through other comprehensive income, or through profit or loss), and\n- those measured at amortised cost.\nThe classification depends on the entity's business model for managing the financial assets and the contractual terms of the cash flows.\nThe Company reclassifies debt investments when and only when its business model for managing those assets changes.\n\n(i) Measurement\nAt initial recognition, the Company measures a financial asset at its fair value plus, in the case of a financial asset not at fair value through profit or loss, transaction costs that are directly attributable to the acquisition of the financial asset. Transaction costs of financial assets carried at fair value through profit or loss are expensed in profit or loss.\n\nDebt instruments\nSubsequent measurement of debt instruments depends on the Company's business model for managing the asset and the cash flow characteristics of the asset. There are three measurement categories into which the Company classifies its debt instruments:\n\n- **Amortised cost:** Assets that are held for collection of contractual cash flows where those cash flows represent solely payments of principal and interest are measured at amortised cost. A gain or loss on a debt investment that is subsequently measured at amortised cost and is not part of a hedging relationship is recognized in profit or loss when the asset is derecognised or impaired. Interest income from these financial assets is included in finance income using the effective interest rate method.\n- **Fair value through other comprehensive income (FVOCI):** Assets that are held for collection of contractual cash flows and for selling the financial assets, where the assets' cash flows represent solely payments of principal and interest, are measured at fair value through other comprehensive income (FVOCI). Movements in the carrying amount are taken through OCI, except for the recognition of impairment gains or losses, interest revenue and foreign exchange gains and losses which are recognized in profit and loss. When the financial asset is derecognised, the cumulative gain or loss previously recognized in OCI is reclassified from equity to profit or loss and recognized in other gains/ (losses). Interest income from these financial assets is included in other income using the effective interest rate method.\n- **Fair value through profit or loss:** Assets that do not meet the criteria for amortised cost or FVOCI are measured at fair value through profit or loss.",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "3c253aa71447c464a8cd55a435c40ba03480571957c6974af2bbde6b0cfed737",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 635,
+    "seconds": 57.41
+  }
+}

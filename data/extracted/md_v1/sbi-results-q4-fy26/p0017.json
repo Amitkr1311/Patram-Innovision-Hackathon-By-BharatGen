@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 17,
+  "markdown_text": "16. SBI Macquarie Infrastructure Management Pvt. Ltd. and SBI Macquarie Infrastructure Trustee Pvt. Ltd., jointly controlled entities of SBI, have initiated voluntary liquidation process with effect from 1st April 2026 and it is not material for SBI Group.\n\n17. SBI has revalued its freehold immovable properties on 1st April 2025 (earlier revalued in financial year 2022-2023) based on valuation reports obtained from empaneled independent valuers. The net revaluation surplus amounting to ₹7,288.48 Crore has been credited to Revaluation Reserve.\n\n18. In accordance with current RBI guidelines, the general clarification issued by ICAI has been considered in the preparation of the consolidated financial results. Accordingly, additional statutory information disclosed on separate financial statements of the parent and its subsidiaries having no bearing on the true and fair view of the consolidated financial results and also the information pertaining to the items which are not material have not been disclosed in the consolidated financial statements in view of the Accounting Standard Interpretation issued by ICAI.\n\n19. The Central Board has declared a dividend of ₹ 17.35 per share @ 1735% for the year ended 31st March 2026.\n\n20. Previous period/ year figures have been regrouped/ reclassified, wherever necessary, to conform to current period classification.\n\nRavi Ranjan\nManaging Director\n(R, C & SARG)\n\nRama Mohan Rao Amara\nManaging Director\n(RB & O)\n\nRana Ashutosh Kumar Singh\nManaging Director\n(IB, GM & T)\n\nAshwini Kumar Tewari\nManaging Director\n(CB & Subsidiaries)\n\nChalla Sreenivasulu Setty\n(Chairman)\n\nIn terms of our Report of even date\nFor R G N Price & Co.\nChartered Accountants\nFRN: 002785S\n\nCA P.M. Veeramani\nPartner\nM. No. 023933\nPlace: Mumbai\nDate: 8th May 2026",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0017.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "66d564485158b1e73e78e889ef782f1aabcc7e53d6d76b29ec3de9c09f7d19c5",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 431,
+    "seconds": 40.02
+  }
+}

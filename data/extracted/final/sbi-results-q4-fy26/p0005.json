@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 5,
+  "markdown_text": "| | | | | |\n|---|---|---|---|---|\n| CASH FLOW FROM INVESTING ACTIVITIES | | | | |\n| Purchase of Investments in Subsidiaries / Joint Ventures / Associates | -1,747.36 | 0.00 | -108.27 | 0.00 |\n| Proceeds from sale of Investments in Subsidiaries/ Joint Ventures/ Associates | 10,892.77 | 1,122.80 | 7,779.42 | -6.52 |\n| Income received from Investment in Subsidiaries / Joint Ventures / Associates | 5,012.30 | 1,977.29 | | |\n| Income received from Investment in Associates | | | 0.93 | 9.00 |\n| (Increase) /Decrease in Fixed Assets | -7,440.69 | -5,112.34 | -8,362.96 | -5,637.22 |\n| NET CASH GENERATED FROM / (USED IN) INVESTING ACTIVITIES (B) | 6,717.02 | -2,012.25 | -690.88 | -5,634.74 |\n| CASH FLOW FROM FINANCING ACTIVITIES | | | | |\n| Proceeds from Issue of equity shares Including share premium net of share issue expenses* | 24,994.53 | 0.13 | 24,994.53 | 0.13 |\n| Issue of Capital Instruments | 13,551.00 | 20,000.00 | 13,738.50 | 21,500.00 |\n| Redemption of Capital Instruments | -19,700.00 | -13,961.40 | -19,672.00 | -15,103.90 |\n| Interest paid on Capital Instruments | -7,457.87 | -7,136.34 | -7,721.71 | -7,268.61 |\n| Dividend paid | -14,190.15 | -12,226.72 | -14,190.15 | -12,226.72 |\n| Dividend tax paid by Subsidiaries/Joint Ventures | | | -41.00 | -31.85 |\n| Increase/(Decrease) in Minority Interest | | | -535.31 | 2,394.16 |\n| NET CASH GENERATED FROM / (USED IN) FINANCING ACTIVITIES (C) | -2,802.49 | -13,324.33 | -3,427.14 | -10,736.79 |\n| EFFECT OF EXCHANGE FLUCTUATION ON TRANSLATION RESERVE (D) | 8,521.50 | 1,906.70 | 9,930.90 | 2,248.17 |\n| NET INCREASE / (DECREASE) IN CASH AND CASH EQUIVALENTS (A)+(B)+(C)+(D) | 44,330.14 | 29,427.70 | 43,910.27 | 31,360.64 |\n| CASH AND CASH EQUIVALENTS AS AT 1ST APRIL | 3,40,229.69 | 3,10,801.99 | 3,57,932.94 | 3,26,572.30 |\n| CASH AND CASH EQUIVALENTS AS AT END OF THE REPORTING PERIOD | 3,84,559.83 | 3,40,229.69 | 4,01,843.21 | 3,57,932.94 |\n\n*During the financial year ended 31.03.2025, equity shares amounting to ₹0.13 Crore were issued out of shares held in abeyance for resolution of dispute for title of Right Issue 2008. On 21st July 2025, the bank allotted equity shares to the eligible Qualified Institutional Buyers (QIBs), proceeds of which are ₹24,994.15 Crore.\n\nNote:\n\n| | 31.03.2026 | 31.03.2025 | 31.03.2026 | 31.03.2025 |\n|---|---|---|---|---|\n| 1 Components of Cash & Cash Equivalents as at: | | | | |\n| Cash & Balances with Reserve Bank of India | 2,68,445.30 | 2,27,217.50 | 2,68,681.74 | 2,27,485.16 |\n| Balances with Banks and money at call & short notice | 1,16,114.53 | 1,13,012.19 | 1,33,161.47 | 1,30,447.78 |\n| Total | 3,84,559.83 | 3,40,229.69 | 4,01,843.21 | 3,57,932.94 |\n\n2 Cash flow from operating activities is reported by using indirect method.\n\nThe above results have been approved by the Central Board of the Bank at the meeting held on May 8, 2026 and were subjected to Audit by the Bank's Statutory Central Auditors.\n\nRavi Ranjan\nManaging Director (R, C & SARG)\n\nRama Mohan Rao Amara\nManaging Director (RB & O)\n\nRana Ashutosh Kumar Singh\nManaging Director (IB, GM & T)\n\nAshwini Kumar Tewari\nManaging Director (CB & Subsidiaries)\n\nChalla Sreepivasulu Setty\nChairman\n\nPlace: Mumbai\nDate: May 8, 2026",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "17775d850f7fa6c15cd5ca90046691bb1b2160689c2bbbc98f93a659575e5807",
+    "max_new_tokens": 8192,
+    "input_tokens": 6366,
+    "output_tokens": 1197,
+    "seconds": 110.19
+  }
+}

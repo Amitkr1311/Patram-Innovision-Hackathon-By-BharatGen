@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 4,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n# CAPITAL MARKET REVIEW*\n\n## I. Trends in Resource Mobilisation by Corporates (Annexure Tables 3 to 14)\n\n- IPO activity moderated in January 2026 following a period of elevated issuance in the preceding months. 18 IPOs mobilised ₹5,533 crore, marking the third lowest monthly issuance count in FY26 so far. The aggregate amount raised was also the second lowest during the period (after April 2025).\n- **Listing Day Performance:** The overall IPO listing performance remained **moderate** with ten issues debuting at or above their issue price. On the listing day, total offer value of ₹5,533 crore translated into a listed market capitalisation of ₹6,233 crore, implying an **average listing-day gain of 12.6 per cent**.\n\nTable 1: Fund Mobilization by Corporates (₹ crore)\n\n| Particulars | 2025-26 (up to Jan-26) | Jan-26 |\n|---|---|---|\n| I. Equity Issues | 4,23,522 | 40,833 |\n| a. IPOs (i+ii) | 1,75,460 | 5,533 |\n| i. Main Board | 1,64,965 | 4,765 |\n| ii. SME Platform | 10,495 | 768 |\n| b. FPOs | 88 | - |\n| c. Equity Rights Issues | 44,452 | 561 |\n| d. QIPs/IPP | 67,641 | 4,150 |\n| e. Preferential Allotments | 1,35,881 | 30,589 |\n| II. Debt Issues | 7,38,652 | 55,304 |\n| a. Debt Public Issues | 8,685 | 1601 |\n| b. Private Placement of Debt | 7,29,967 | 53,703 |\n| III. REITs/InvITs | 20,543 | 1,900 |\n| a. REITs | 9,300 | 0 |\n| b. InvITs | 11,243 | 1,900 |\n| Total Funds Mobilised (I+II+III) | 11,82,717 | 98,037 |\n\nSource: SEBI, BSE and NSE\n\n- **Mainboard IPO Sectoral Analysis:** In FY26 (up to January 2026), Mainboard IPOs were led by **financial services** sector, which accounted for **36 per cent** of the total funds mobilised, reflecting sustained capital demand from NBFCs and other financial intermediaries. This was followed by **Consumer Services** (16 per cent) and **Consumer Durables** (10 per cent), indicating investor appetite for consumer-oriented businesses. Capital intensive sectors such as **Capital Goods** (9 per cent) and **Automobiles** (6 per cent) also witnessed significant fund raising, aligning with the ongoing domestic manufacturing expansion and infrastructure push.\n\n4\n\n*The views expressed herein are those of the author(s) and do not necessarily reflect the views of SEBI.",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0004.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "aa75c9c3374abcf762a00973a9b3819663d41a3da6f5df898b699f8eced1caf9",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 668,
+    "seconds": 0.04
+  }
+}

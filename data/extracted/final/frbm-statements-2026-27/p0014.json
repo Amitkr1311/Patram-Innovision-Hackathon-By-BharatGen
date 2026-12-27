@@ -1,0 +1,24 @@
+{
+  "doc_id": "frbm-statements-2026-27",
+  "page_num": 14,
+  "markdown_text": "8\n\noperational target. In line with the above targets, it is estimated that Central Government debt to GDP ratio will be 55.6 per cent of GDP in BE 2026-27 with Fiscal Deficit target of 4.3 per cent of GDP.\n\n38. Other aspects of the fiscal strategy include support to economic growth through continued focus on capital expenditure, leaving adequate fiscal room to respond to global economic events and to ensure continued prosperity of the country in its journey towards Viksit Bharat.\n\n## Tax Policy\n\n39. Any reform is a dynamic and ongoing process, and in this endeavor, several measures have been undertaken in the domain of direct taxes – both legislative and administrative. In addition, technological innovations have been at the forefront of direct tax administration to make it transparent and responsive, while reducing the compliance burden and strengthening the information networks to augment revenue.\n\n40. Some important reform measures, initiated under direct taxes in recent years include the following:\n\na) The new simplified Income-tax Act, 2025 has been enacted by the Parliament which shall come into effect on 01.04.2026. The Act is a simplified version of the erstwhile Income-tax Act, 1961, making it concise, lucid, easy to read and understand. The simplification exercise was guided by three core principles of textual and structural simplification for improved clarity and coherence, no major tax policy changes to ensure continuity and certainty, and no modifications in tax rates, preserving predictability for taxpayers.\n\nb) Finance Act, 2025 provided substantial relief under the new tax regime with new slabs and tax rates.\n\nc) The period of holding of capital assets has been simplified with amended provisions, providing for a period of 12/24 months as holding period for capital assets.\n\nd) To provide a level playing field between new manufacturing co-operative societies and new manufacturing companies, a new section 115BAE was introduced vide Finance Act, 2023 to provide concessional tax regime to such co-operative societies.\n\ne) Measures have been undertaken to relax the norms for prosecution such as decriminalisation of Section 276A, substantial increase in threshold for launching prosecution. In line with the relaxation for prosecution in respect of TDS payments under 276B, prosecution in respect of TCS payments under section 276BB of the Act has also been decriminalised up to the due date of filing of quarterly TCS Statements.\n\nf) Equalisation Levy at the rate of 2 per cent of consideration received for e-commerce supply of goods or services has been removed w.e.f 1st August, 2024. Further, equalisation levy at the rate of 6% of consideration for specified services has been removed from 1st April, 2025.\n\ng) Amendments have been made in the Act to extend tax benefits to subscribers of Unified Pension Scheme, incentivize start-ups by extending eligibility of tax benefits to those incorporated before 01.04.2030, extension of tax benefits to specified persons under section 10(23FE) till FY 2029-30 for making investments etc.\n\nh) PAN is being leveraged to become Business Identification Number (BIN) for providing registration to a number of government departments and services.\n\ni) An Integrated e-Filing and Centralised Processing Center 2.0 (CPC 2.0) project was launched with a view to providing better e-filing experience, ease of compliance, more accurate and faster processing of ITRs.\n\n41. In Indirect taxes, several measures to augment receipts under Goods and Services Tax (GST) have been taken. These, *inter-alia*, include:\n\na) Union Government on the recommendation of GST Council has undertaken a comprehensive rate rationalisation and structural simplification of 4-tiered tax rate structure into a citizen-friendly 'Simple Tax' - a 2-rate structure with a standard rate of 18% and a merit rate of 5%, a special de-merit rate of 40% for a select few goods and services. This will simplify the present tax structure and boost domestic consumption.\n\nb) The Union Government has notified an optimal simplified GST registration scheme wherein registration shall be granted on",
+  "image_path": "data/pages/frbm-statements-2026-27/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "dd930520b4023427e10aa6609c8a212a9ee10a75401859d508767fc1bae248c4",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 848,
+    "seconds": 0.04
+  }
+}

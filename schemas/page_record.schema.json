@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PageRecord",
+  "description": "One page read by Patram 1.5. Stored at data/extracted/<run>/<doc_id>/p<page_num>.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["doc_id", "page_num", "markdown_text", "image_path", "status", "error", "provenance"],
+  "properties": {
+    "doc_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "page_num": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "1-based position in the source PDF, not the number printed on the page"
+    },
+    "markdown_text": {"type": "string"},
+    "image_path": {"type": "string", "description": "Relative to the repo root, forward slashes"},
+    "status": {
+      "enum": ["ok", "blank", "truncated", "repetition", "error"],
+      "description": "truncated: hit the token limit. repetition: output ends in a suspected loop."
+    },
+    "error": {"type": ["string", "null"]},
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model_id", "revision", "backend", "precision", "prompt_id", "prompt_sha256", "strips", "reading", "coverage",
+                   "image_sha256", "max_new_tokens", "input_tokens", "output_tokens", "seconds"],
+      "properties": {
+        "model_id": {"type": "string"},
+        "revision": {"type": "string"},
+        "backend": {"enum": ["hf", "vllm"]},
+        "precision": {"type": "string"},
+        "prompt_id": {"type": "string"},
+        "prompt_sha256": {"type": "string"},
+        "strips": {"type": "integer", "minimum": 1, "description": "Horizontal parts requested for this run"},
+        "reading": {
+          "enum": ["whole", "strips", "strips_no_header"],
+          "description": "How markdown_text was read. With --check-with, whole means the page has no dense table or the strips lost content."
+        },
+        "coverage": {"type": ["number", "null"], "description": "Share of the whole-page numbers also found in the last strip reading"},
+        "image_sha256": {"type": "string"},
+        "max_new_tokens": {"type": "integer", "description": "Per strip"},
+        "input_tokens": {"type": ["integer", "null"], "description": "Includes image tokens"},
+        "output_tokens": {"type": ["integer", "null"]},
+        "seconds": {"type": "number"}
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 16,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n- While in the technology related sectors, Semiconductors witnessed higher mobilization compared to Software, driven by AI and ML. Healthcare and energy maintained moderate presence.\n- Overall, the sectoral trends indicate that global IPO activity during the month was focused on sectors linked to infrastructure, essential demand and long-term growth, rather than being broad-based.\n\n### Chart 16: Global IPO market sector distribution for the Month (USD Mn)\n\n| | | | | | |\n|---|---|---|---|---|---|\n| Others, $2,862 | Machinery- Construction, $1,739 | Beverages, $1,423 | Machinery-Diversified, $1,355 | Biotechnology, $781 | |\n| Agriculture, $1,620 | Semiconductors, $1,420 | Pharmaceuticals, $762 | Energy- Alternates, $608 | Retail, $488 | Software, $422 |\n\nSource: Bloomberg, Industry group and sector classification as per Bloomberg\n\n- **Europe Gains, US underperforms, Asia mixed, India Lags:** Global equity in February 2026 exhibited divergence across regions. European Market's performed strongly, supported by improving economic activity and investor shift towards cyclical sectors. In contrast USA's market underperformed, reflecting weakness in technology stocks as the tech heavy Nasdaq fell more than the broader S&P 500.\n- Asian markets presented a mixed picture with Korea' KOSPI (20 per cent), Taiwan's TWSE (10 per cent) and Japan's Nikkei (10 per cent) recording strong gains where as China remained relatively flat. India lagged with both SENSEX (-1.2 per cent) and Nifty (-0.6 per cent) posting marginal negative return due to weaker performance of its index heavy IT sector, while Hong Kong's HSI Index declined.\n\n### Chart 17: Absolute Monthly Return of Selected Indices (Indices on Feb 01 rebased to 100)\n\n| | |\n|---|---|\n| 125 | |\n| 120 | |\n| 115 | |\n| 110 | |\n| 105 | |\n| 100 | |\n| 95 | |\n| 90 | |\n\nKOSPI TWSE Nikkei STOXX 600 NIFTY S&P 500\n\nSource: Bloomberg\n\n16",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0016.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d390dd4c68f36bccf3677e7bad7b430a193a2c5dc35c1d8ab38efe3196020606",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 490,
+    "seconds": 0.04
+  }
+}

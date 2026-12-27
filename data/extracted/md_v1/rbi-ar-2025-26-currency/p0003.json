@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-currency",
+  "page_num": 3,
+  "markdown_text": "# CURRENCY MANAGEMENT\n\nReserve Bank. The ₹2000 banknotes can also be sent through India Post from any post office in the country to any of the Reserve Bank's 19 Issue offices for credit to the bank accounts in India.\n\n## Coins\n\nVIII.11 The total value as well as volume of coins in circulation increased by 11.4 per cent and 4.5 per cent, respectively, during 2025-26 (Table VIII.2). As on March 31, 2026, coins of ₹1, ₹2 and ₹5 together constituted 80.7 per cent of the total volume of coins in circulation, while in value terms, these denominations accounted for 60.2 per cent.\n\n## e₹ in Circulation\n\nVIII.12 As on March 31, 2026, the value of e₹ in circulation stood at ₹771.7 crore as against ₹1,016.5 crore as on March 31, 2025.\n\n## Currency Management Infrastructure\n\nVIII.13 The functions relating to issuance of currency (i.e., banknotes and coins) and their management are performed by the Reserve Bank through its 19 Issue Offices, 2,599 Currency Chests and 2,119 Small Coin Depots across the country. As on March 31, 2026, State Bank of India accounted for the highest share of Currency Chests (Table VIII.3).\n\n## Indent and Supply of Currency\n\nVIII.14 The indent of banknotes for 2025-26 was lower than 2024-25 whereas the indent of coins for 2025-26 was higher than the previous year (Tables VIII.4 and VIII.5). The printing presses supplied banknotes as per the indent placed with them.\n\n### Table VIII.2: Coins in Circulation (end-March)\n\n| Denomination (₹) | Volume (pieces in lakh) 2024 | Volume (pieces in lakh) 2025 | Volume (pieces in lakh) 2026 | Value (₹ crore) 2024 | Value (₹ crore) 2025 | Value (₹ crore) 2026 |\n|---|---|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n| 50 paise | 1,47,880 | 1,47,880 | 1,47,880 | 739 | 739 | 739 |\n| | (11.2) | (10.8) | (10.3) | (2.2) | (2.0) | (1.8) |\n| 1 | 5,29,934 | 5,38,720 | 5,49,855 | 5,299 | 5,387 | 5,499 |\n| | (40.0) | (39.3) | (38.4) | (15.9) | (14.7) | (13.5) |\n| 2 | 3,55,929 | 3,64,605 | 3,75,287 | 7,119 | 7,292 | 7,506 |\n| | (26.9) | (26.6) | (26.2) | (21.3) | (19.9) | (18.4) |\n| 5 | 2,05,471 | 2,16,198 | 2,31,658 | 10,274 | 10,810 | 11,583 |\n| | (15.5) | (15.8) | (16.2) | (30.8) | (29.5) | (28.4) |\n| 10 | 68,637 | 83,636 | 1,01,542 | 6,864 | 8,364 | 10,154 |\n| | (5.2) | (6.1) | (7.1) | (20.6) | (22.9) | (24.9) |\n| 20 | 15,667 | 20,180 | 26,667 | 3,133 | 4,036 | 5,333 |\n| | (1.2) | (1.5) | (1.9) | (9.4) | (11.0) | (13.1) |\n| Total | 13,23,518 | 13,71,218 | 14,32,889 | 33,428 | 36,628 | 40,814 |\n\nNotes: 1. Figures in parentheses represent the percentage share in total volume/value.\n2. Figures may not add up to total due to rounding-off of the numbers.\nSource: RBI.\n\n123",
+  "image_path": "data/pages/rbi-ar-2025-26-currency/p0003.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "baff2fb4e2e12b0ca475f6910452dd5f193e9cde8ef007894f4443b27e0b3322",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1022,
+    "seconds": 90.7
+  }
+}

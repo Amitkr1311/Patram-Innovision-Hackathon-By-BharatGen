@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 5,
+  "markdown_text": "1\n\n# बजट का सार Budget at a Glance\n\n(₹ करोड़) (In ₹ crore)\n\n| | | 2024-2025<br>वास्तविक<br>Actuals | 2025-2026<br>बजट<br>अनुमान<br>Budget<br>Estimates | 2025-2026<br>संशोधित<br>अनुमान<br>Revised<br>Estimates | 2026-2027<br>बजट<br>अनुमान<br>Budget<br>Estimates |\n|---|---|---|---|---|---|\n| 1. राजस्व प्राप्तियां | 1. Revenue Receipts | 3036619 | 3420409 | 3342323 | 3533150 |\n| 2. कर राजस्व<br>(केंद्र को निवल) ¹ | 2. Tax Revenue (Net to<br>Centre) ¹ | 2500039 | 2837409 | 2674661 | 2866922 |\n| 3. कर भिन्न राजस्व | 3. Non Tax Revenue | 536580 | 583000 | 667662 | 666228 |\n| 4. पूंजीगत प्राप्तियां | 4. Capital Receipts | 1616249 | 1644936 | 1622519 | 1814165 |\n| 5. ऋणों की वसूली | 5. Recovery of Loans | 24617 | 29000 | 30190 | 38397 |\n| 6. अन्य प्राप्तियां | 6. Other Receipts | 17202 | 47000 | 33837 | 80000 |\n| 7. उधार और अन्य देयताएं ² | 7. Borrowings and Other<br>Liabilities ² | 1574431 | 1568936 | 1558492 | 1695768 |\n| 8. कुल प्राप्तियां (1+4) | 8. Total Receipts (1+4) | 4652867 | 5065345 | 4964842 | 5347315 |\n| 9. कुल व्यय (10+13) | 9. Total Expenditure<br>(10+13) | 4652867 | 5065345 | 4964842 | 5347315 |\n| 10. राजस्व लेखा<br>पर<br>जिसमें से | 10. On Revenue Account<br>of which | 3600914 | 3944255 | 3869087 | 4125494 |\n| 11. ब्याज भुगतान | 11. Interest Payments | 1115575 | 1276338 | 1274338 | 1403972 |\n| 12. पूंजीगत आस्तियों के सृजन हेतु सहायता अनुदान | 12. Grants in Aid for creation of Capital Assets | 272656 | 427192 | 308151 | 492702 |\n| 13. पूंजीगत लेखा पर | 13. On Capital Account | 1051953 | 1121090 | 1095755 | 1221821 |\n| 14. प्रभावी पूंजीगत व्यय (12+13) | 14. Effective Capital Expenditure (12+13) | 1324609 | 1548282 | 1403906 | 1714523 |\n| 15. राजस्व घाटा (10-1) | 15. Revenue Deficit (10-1) | 564296 | 523846 | 526764 | 592344 |\n| | | (1.7) | (1.5) | (1.5) | (1.5) |\n| 16. प्रभावी राजस्व घाटा (15-12) | 16. Effective Revenue Deficit (15-12) | 291640 | 96654 | 218613 | 99642 |\n| | | (0.9) | (0.3) | (0.6) | (0.3) |\n| 17. राजकोषीय घाटा [9-(1+5+6)] | 17. Fiscal Deficit [9-(1+5+6)] | 1574431 | 1568936 | 1558492 | 1695768 |\n| | | (4.8) | (4.4) | (4.4) | (4.3) |\n| 18. प्राथमिक घाटा (17-11) | 18. Primary Deficit (17-11) | 458856 | 292598 | 284154 | 291796 |\n| | | (1.4) | (0.8) | (0.8) | (0.7) |\n\n1 केन्द्र द्वारा राज्यों को पिछले वर्षों के लिए देय निवल राशि होने के कारण सं.अं 2025-26 में ₹9,084 करोड़ की कमी की गई है।\n2 इससे नगदी शेष में आहरण द्वारा कमी शामिल है।\nटिप्पणी :\n(i) एनएसओ द्वारा जारी सूचना के अधार पर वित्त वर्ष 2026-27 के लिए जीडीपी अनुमान ₹393,00,393 करोड़ है और इसमें वित्त वर्ष 2025-26 के लिए पूर्व अनुमान ₹357,13,886 करोड़ की राशि में 10% की वृद्धि हुई है।\n(ii) इस दस्तावेज में पृथक -पृथक मदें पूर्णांकन के कारण जोड़ में शामिल की जा सकती।\n(iii) कोषक में दिये गए आंकड़े जीडीपी के प्रतिशत के रूप में हैं।\n\n1 RE 2025-26 is adjusted by ₹9,084 crore on account of net amount receivable by Centre from the States for prior years.\n2 Includes drawdown of Cash Balance.\n\nNotes:\n(i) The GDP for FY 2026-27 is estimated at ₹393,00,393 crore, which is 10% over the Advance Estimates for FY 2025-26 of ₹357,13,886 crore released by NSO.\n(ii) Individual items in this document may not sum up to the totals due to rounding off.\n(iii) Figures in parentheses are percentages of GDP.",
+  "image_path": "data/pages/budget-glance-2026-27/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "88f05b312465835b5a8f36340c5455f7f75a55feb9abc13484808c350263069b",
+    "max_new_tokens": 8192,
+    "input_tokens": 6395,
+    "output_tokens": 2027,
+    "seconds": 181.98
+  }
+}

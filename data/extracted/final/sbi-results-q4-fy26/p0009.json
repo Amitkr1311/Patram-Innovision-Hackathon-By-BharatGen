@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 9,
+  "markdown_text": "| Particulars | To Asset Reconstruction Companies (ARCs) | To permitted transferees | To other transferees |\n|---|---|---|---|\n| Additional consideration realized in respect of accounts transferred in earlier years | - | - | - |\n| Weighted average holding period of the loans transferred (Years) | - | - | 1 |\n| Retention of beneficial economic interest (%) | - | - | 91.21% |\n| Tangible Security Coverage (%) | - | 54.98% | - |\n\nb. The quantum of excess provision reversed to the Profit and Loss Account during FY 2025-2026 in respect of above NPAs sold is NIL.\n\n## Purchase of Loans (Domestic)\n\na. The Bank has not acquired any stressed loan during year ended on 31st March 2026.\n\nb. The Bank has purchased homogeneous loan assets which are not in default from NBFCs/HFCs/MFIs under Direct Assignment Route. During the year ended on 31st March 2026, the Bank has purchased secured & unsecured SME loans and Agri (ABU) loans. Details of loans not in default acquired (domestic) through assignment during the year ended on 31st March 2026, are given below:\n\n| Particulars | From SCBs, RRBs, UCBs, SICBs, DCCBs, AIFIs, SFBs and NBFCs including Housing Finance Companies (HFCs) | | From ARCs | |\n|---|---|---|---|---|\n| | Secured Loan | Unsecured Loan | Secured Loan | Unsecured Loan |\n| Aggregate principal outstanding of loans acquired (₹ in Crore) | 12,413.65 | 9,693.90 | - | - |\n| Aggregate consideration paid (₹ in Crore) | 11,021.35 | 8,359.23 | - | - |\n| Weighted average residual tenor of the loans acquired (years) | 9.11 | 2.11 | - | - |\n| weighted average holding period by the originator (years) | 1.35 | 0.72 | - | - |\n| Retention of the beneficial economic interest by the originator (%) | 11.22% | 13.73% | - | - |\n| Tangible Security Coverage (%) | 295.56% | Not Applicable | - | - |\n\nc. The loans acquired are not rated as these are not corporate borrowers.\n\nd. Rating of pool under Direct Assignment is not mandatory, accordingly as per Industry Practice and Bank's Assignment Policy. Loss Estimates are obtained from External Rating Agency",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "4e2faa40df5263a1d034d02a3435ff8b6880ebc82a3eeeff97ddca147c48ba76",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 562,
+    "seconds": 0.06
+  }
+}

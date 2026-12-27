@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 9,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n# STATEMENT OF SIGNIFICANT ACCOUNTING POLICIES FOR THE YEAR ENDED MARCH 31, 2026\n\n## (a) General\n\n1.1 The Reserve Bank was established under the Reserve Bank of India Act, 1934 (RBI Act, 1934) \"to regulate the issue of Bank notes and the keeping of reserves with a view to securing monetary stability in India and generally to operate the currency and credit system of the country to its advantage\".\n\n1.2 The RBI Act, 1934 requires that the issue of Bank notes should be conducted by the Reserve Bank in an Issue Department which shall be separated and kept wholly distinct from the Banking Department. The assets of the Issue Department shall not be subject to any liability other than the liabilities of the Issue Department. The assets of the Issue Department shall consist of gold coins, gold bullion, foreign securities, rupee coins and rupee securities to such aggregate amount as is not less than the total of the liabilities of the Issue Department. The RBI Act, 1934 requires that the liabilities of the Issue Department shall be an amount equal to the total of the amount of the currency notes of the Government of India and Bank notes in circulation.\n\n## (b) Significant Accounting Policies\n\n### 2.1 Convention\n\nThe Financial Statements are prepared in accordance with the RBI Act, 1934 and notifications issued thereunder, in the form, prescribed by the Reserve Bank of India General Regulations, 1949. These are based on historical cost except where it is modified to reflect revaluation and/or amortisation. The accounting policies followed in preparing financial statements are consistent with those followed in the previous year unless otherwise stated.\n\n### 2.2 Revenue Recognition\n\na) Income and expenditure are recognised on accrual basis except penal interest charged from banks which is accounted for only when there is certainty of realisation. Dividend income on shares is recognised on accrual basis when the right to receive is established.\n\nb) Balances unclaimed and outstanding for more than three clear consecutive accounting years in certain transit accounts including Drafts Payable Account, Payment Orders Account, Sundry Deposit Account-Miscellaneous-BD, Remittance Clearance Account, Earnest Money Deposit Account and Security Deposit Account are reviewed and written back to income. Claims, if any, are considered and charged against income in the year of payment.\n\nc) Income and expenditure in foreign currency are recorded at exchange rates prevailing on the day.\n\nd) Exchange gains/ losses on sale of foreign currencies and gold are accounted for using the weighted average cost method for arriving at the cost.\n\n### 2.3 Gold & Foreign Currency Assets and Liabilities\n\nTransactions in gold and foreign currency assets and liabilities are accounted for on settlement date basis.\n\n#### a) Gold\n\nGold (including Gold Deposit) is revalued on a daily basis at ninety (90) per cent of the London Bullion Market Association (LBMA)\n\n178",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "991aeb2347354ff7e255cd977d94fae44e86db5cc922daa6ebc919a96b12f799",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 605,
+    "seconds": 0.05
+  }
+}

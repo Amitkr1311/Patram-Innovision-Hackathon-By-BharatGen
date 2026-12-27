@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 9,
+  "markdown_text": "5\n\nघाटे की प्रवृत्तियां (जीडीपी का %)\n# DEFICIT TRENDS (% of GDP)\n\n| Fiscal Deficit | Revenue Deficit | Effective Revenue Deficit | Primary Deficit |\n|---|---|---|---|\n| 3.5% | 2.6% | 1.5% | 0.4% |\n| 3.4% | 2.4% | 1.4% | 0.4% |\n| 4.6% | 3.3% | 2.4% | 1.6% |\n| 9.2% | 7.3% | 6.1% | 5.7% |\n| 6.7% | 4.4% | 3.3% | 3.3% |\n| 6.5% | 4.0% | 2.8% | 3.0% |\n| 5.5% | 2.5% | 1.5% | 2.0% |\n| 4.8% | 1.7% | 0.9% | 1.4% |\n| 4.4% | 1.5% | 0.6% | 0.8% |\n| 4.3% | 1.5% | 0.3% | 0.7% |\n\n# ऋण की प्रवृत्तियां (जीडीपी का %)\n## TRENDS IN DEBT (% of GDP)\n\n| | Debt as per Statement of Liabilities (Receipt Budget) | Debt as defined in the FRBM Act |\n|---|---|---|\n| 2017-18 | 48.2% | 48.9% |\n| 2018-19 | 48.1% | 49.3% |\n| 2019-20 | 50.7% | 52.3% |\n| 2020-21 | 60.7% | 61.4% |\n| 2021-22 | 57.4% | 58.8% |\n| 2022-23 | 56.6% | 58.1% |\n| 2023-24 | 56.4% | 57.0% |\n| 2024-25 | 55.3% | 56.2% |\n| 2025-26 RE | 55.2% | 56.1% |\n| 2026-27 BE | 54.7% | 55.6% |\n\nNote: Debt as defined in the FRBM Act includes external debt valued at current exchange rate, and liabilities on account of extra budgetary resources as reported in Statement 27 of Expenditure Profile.\n\nटिप्पणी : एफआरबीएम अधिनियम में ऋण की परिभाषा में वर्तमान विनिमय दर पर मूल्यांकित विदेशी ऋण और अतिरिक्त बजटीय संसाधन के कारण हुई देयताएं शामिल हैं जैसा कि व्यय की रूपरेखा के विवरण 27 में रिपोर्ट किया गया है।",
+  "image_path": "data/pages/budget-glance-2026-27/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips_no_header",
+    "coverage": 0.981,
+    "image_sha256": "4b05b32768f5b88d254751f6554ee4b9d26e5f7a501f7b2770dbb807d14d4559",
+    "max_new_tokens": 8192,
+    "input_tokens": 6228,
+    "output_tokens": 842,
+    "seconds": 116.77
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 12,
+  "markdown_text": "Chapter 3 » Primary Markets\n\n## Corporate Bonds\n\n- A Pan-India outreach program to encourage corporates to leverage the bond market for their capital requirements was conducted. In this program, four investor awareness videos, a documentary on the evolution of India's bond market, and the \"Bonds – Ek Sashakt Bandhan\" campaign identity were launched.\n- 12 bond-focused investor awareness programmes across country for students, corporates, public sector officials, law enforcement personnel and industry associations were conducted.\n\n## Municipal Bonds\n\n- Four municipal bond outreach programmes were organised across Kerala, Madhya Pradesh, Chhattisgarh and Tamil Nadu to build awareness among Urban Local Bodies and State Government departments about raising funds through municipal bond.\n\nGoing forward, SEBI will continue to engage with the stakeholders to support the development of India's Corporate Bond, Municipal Bond and REIT/InvIT markets.\n\n### Chart 3.7: Fund Mobilisation by Municipal Corporations (₹crore)\n\n| 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|---|\n| 100 | 244 | 500 | 100 | 1,756 |\n\nSource: SEBI\n\nin activity, as 14 issues raised ₹1,756 crore. This marked a significant expansion compared to the previous year, during which the market saw a single issuance that raised ₹100 crore (Chart 3.7). This increased traction was backed by SEBI's targeted outreach by conducting four municipal bond awareness programs during the year.\n\n## 3.3 CORPORATE GOVERNANCE AND CORPORATE RESTRUCTURING\n\nThe following sections highlight the major policy measures taken by SEBI in 2025-26 for enhancing transparency and governance of listed entities and also show key trends in corporate restructuring.\n\n### 3.3.1 Policy Developments\n\nA. **Framework for Environment, Social and Governance Debt Securities:** The operational framework for the issuance of social, sustainability, and sustainability-linked bonds was introduced, which, alongside green debt securities, were collectively termed as Environment, Social, and Governance (ESG) Debt Securities (Box 3.4).\n\nB. **Threshold for identification of HVDE:** The high value debt listed entity (HVDE) identification threshold was raised from ₹1,000 crore to ₹5,000 crore while aligning governance standards with equity-listed norms, such as substituting income with turnover for subsidiary thresholds. Key reforms included mandating special resolutions for directors over age 75, enforcing a three-month timeline to fill board and KMP vacancies, and exempting nominee directors from shareholder approval. The amendments also streamlined RPTs and intra-group asset sales while retaining the requirements of obtaining no objection certificate of debenture trustee and debenture holders to ensure rigorous oversight for large-scale debt issuers.\n\n### 3.3.2 Merger and Acquisition Deals\n\nA. **Open Offer:** During 2025-26, 122 open offers with offer size of ₹35,185 crore were closed compared to 71 open offers with open offer size\n\n37",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "818fc85c299e9a19679d44a0ad465b38bf7f5bd433ce1fef8d12b5d0d8b40a9b",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 644,
+    "seconds": 0.05
+  }
+}

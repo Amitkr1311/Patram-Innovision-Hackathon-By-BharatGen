@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 4,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n# RESERVE BANK OF INDIA\n## BALANCE SHEET AS ON MARCH 31, 2026\n\n(Amount in ₹ crore)\n\n| Liabilities | Schedule | 2024-25 | 2025-26 | Assets | Schedule | 2024-25 | 2025-26 |\n|---|---|---|---|---|---|---|---|\n| Capital | | 5.00 | 5.00 | Assets of Banking Department (BD) | | | |\n| Reserve Fund | | 6,500.00 | 6,500.00 | Notes, Rupee Coin, Small Coin | 6 | 11.26 | 11.72 |\n| Other Reserves | 1 | 242.00 | 244.00 | Gold-BD | 7 | 4,31,624.80 | 7,06,162.36 |\n| Deposits | 2 | 17,17,404.03 | 19,16,692.11 | Investments-Foreign-BD | 8 | 14,32,572.10 | 15,32,082.73 |\n| Risk Provisions | | | | Investments-Domestic-BD | 9 | 15,58,573.83 | 22,58,591.14 |\n| Contingency Fund | | 5,42,426.96 | 5,68,333.19 | Bills Purchased and Discounted | | 0.00 | 0.00 |\n| Asset Development Fund | | 22,974.68 | 22,974.68 | Loans and Advances | 10 | 4,34,710.24 | 4,77,218.69 |\n| Revaluation Accounts | 3 | 13,26,793.43 | 21,68,530.23 | Investment in Subsidiaries | 11 | 2,063.60 | 2,063.60 |\n| Other Liabilities | 4 | 3,21,248.79 | 3,89,074.99 | Other Assets | 12 | 78,039.06 | 96,223.96 |\n| Liabilities of Issue Department | | | | Assets of Issue Department (ID) (As backing for Notes Issued) | | | |\n| Notes Issued | 5 | 36,87,827.04 | 41,24,766.88 | Gold-ID | 7 | 2,36,537.54 | 3,88,147.13 |---|\n| | | | | Rupee Coin | | 328.76 | 468.22 |\n| | | | | Investments-Foreign-ID | 8 | 34,50,960.74 | 37,36,151.53 |\n| | | | | Investments-Domestic-ID | 9 | 0.00 | 0.00 |\n| | | | | Domestic Bills of Exchange and other Commercial Papers | | 0.00 | 0.00 |\n| | | | | | | 36,87,827.04 | 41,24,766.88 |\n| Total Liabilities | | 76,25,421.93 | 91,97,121.08 | Total Assets | | 76,25,421.93 | 91,97,121.08 |\n\nSangeeta Lalwani\nChief General Manager-In-Charge\n\nRohit Jain\nDeputy Governor\n\nShirish Chandra Murmu\nDeputy Governor\n\nPoonam Gupta\nDeputy Governor\n\nSwaminathan J\nDeputy Governor\n\nSanjay Malhotra\nGovernor\n\n173",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0004.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "ff54432bd3e769c3426ccacb92e7a63b73d3d1926ac0431f1a2c3472d769ff95",
+    "max_new_tokens": 8192,
+    "input_tokens": 6310,
+    "output_tokens": 846,
+    "seconds": 79.45
+  }
+}

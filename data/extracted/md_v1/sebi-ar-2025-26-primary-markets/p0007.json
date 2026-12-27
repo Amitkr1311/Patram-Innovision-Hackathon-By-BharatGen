@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 7,
+  "markdown_text": "Annual Report 2025-26\n\nTable 3.3: Industry-wise Resource Mobilisation\n\n| Sector | 2024-25 No. | 2024-25 Amount (₹crore) | 2024-25 Percentage Share in Total Amount | 2025-26 No. | 2025-26 Amount (₹crore) | 2025-26 Percentage Share in Total Amount |\n|---|---|---|---|---|---|---|\n| Automobile and Auto Components | 19 | 36,659 | 17.4 | 13 | 10,788 | 4.6 |\n| Capital Goods | 86 | 18,127 | 8.6 | 92 | 20,658 | 8.8 |\n| Chemicals | 23 | 4,611 | 2.2 | 33 | 4,325 | 1.8 |\n| Construction | 26 | 9,425 | 4.5 | 28 | 5,068 | 2.2 |\n| Construction Materials | 1 | 400 | 0.2 | 2 | 4,100 | 1.7 |\n| Consumer Durables | 24 | 3,128 | 1.5 | 37 | 18,432 | 7.8 |\n| Consumer Services | 23 | 28,696 | 13.7 | 27 | 26,455 | 11.3 |\n| Fast Moving Consumer Goods | 38 | 6,689 | 3.2 | 43 | 5,137 | 2.2 |\n| Financial Services | 43 | 23,962 | 11.4 | 43 | 67,241 | 28.6 |\n| Forest Materials | 2 | 85 | 0.0 | 6 | 247 | 0.1 |\n| Healthcare | 23 | 14,820 | 7.1 | 32 | 9,784 | 4.2 |\n| Information Technology | 22 | 14,566 | 6.9 | 37 | 8,329 | 3.5 |\n| Media, Entertainment & Publication | 8 | 221 | 0.1 | 13 | 1,005 | 0.4 |\n| Metals & Mining | 4 | 342 | 0.2 | 12 | 28,222 | 12.0 |\n| Power | 3 | 10,298 | 4.9 | 2 | 3,129 | 1.3 |\n| Oil, Gas & Consumables Fuels | 3 | 79 | 0.0 | 4 | 3,928 | 1.7 |\n| Realty | 8 | 2,643 | 1.3 | 5 | 4,061 | 1.7 |\n| Services | 64 | 9,306 | 4.4 | 49 | 11,855 | 5.0 |\n| Telecommunication | 4 | 22,725 | 10.8 | 2 | 844 | 0.4 |\n| Textiles | 29 | 1,597 | 0.8 | 23 | 1,201 | 0.5 |\n| Utilities | 10 | 1,803 | 0.9 | 2 | 57 | 0.0 |\n| Diversified | 1 | 7 | 0.0 | 1 | 6 | 0.0 |\n| Total | 464 | 2,10,190 | 100 | 506 | 2,34,872 | 100 |\n\nSource: BSE and NSE\n\ninvestors in the domestic market. During 2025-26, ₹67,853 crore was raised through QIPs\n\nChart 3.4: Size-wise Resource Mobilisation of SME Issuers\n\n| Size Category | Amount | Number |\n|---|---|---|\n| ≥ ₹ 25 crore | 1,029 | 57 |\n| ≥ ₹ 10 crore & < ₹ 25 crore | 10,531 | 197 |\n| ≥ ₹ 5 crore & < ₹ 10 crore | 273 | 3 |\n| < ₹ 5 crore | 0 | 0 |\n\nSource: BSE and NSE\n\n(including institutional placement programme - IIP), representing a 50 percent decline from the ₹1,35,597 crore raised during 2024-25 (Table 3.4). However, the average QIP issue size grew to ₹1,885 crore, up from ₹1,490 crore in the previous year.\n\nTable 3.4: Resource Mobilisation through Qualified Institutional Placement\n\n| Year | Total No. of Issues | Total Amount (₹crore) |\n|---|---|---|\n| 2024-25 | 91 | 1,35,597 |\n| 2025-26 | 36 | 67,853 |\n\nSource: BSE and NSE\n\n32",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0007.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e18dd9d46c125d7d185320670aee7b49ccb09bbad5c0a8154848612c032cd2b3",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1069,
+    "seconds": 94.9
+  }
+}

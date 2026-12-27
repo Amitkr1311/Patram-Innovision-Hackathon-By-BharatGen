@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 11,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n## (s) Income tax\n\nThe income tax expense or credit for the period is the tax payable on the current period's taxable income based on the applicable income tax rate adjusted by changes in deferred tax assets and liabilities attributable to temporary differences and to unused tax losses, if any.\n\nThe current income tax charge is calculated on the basis of the tax laws enacted or substantively enacted at the end of the reporting period. Management periodically evaluates positions taken in tax returns with respect to situations in which applicable tax regulation is subject to interpretation. It establishes provisions where appropriate on the basis of amounts expected to be paid to the tax authorities.\n\nDeferred income tax is provided in full, on temporary differences arising between the tax bases of assets and liabilities and their carrying amounts in the financial statements. Deferred income tax is determined using tax rates (and laws) that have been enacted or substantively enacted by the end of the reporting period and are expected to apply when the related deferred income tax asset is realised or the deferred income tax liability is settled.\n\nThe carrying amount of deferred tax assets is reviewed at the end of each reporting period and reduced to the extent that it is no longer probable that sufficient taxable profits will be available to allow all or part of the asset to be recovered.\n\nDeferred tax assets and liabilities are offset when there is a legally enforceable right to offset deferred tax assets and liabilities and when the deferred tax balances relate to the same taxation authority. Current tax assets and tax liabilities are offset where the entity has a legally enforceable right to offset and intends either to settle on a net basis, or to realise the asset and settle the liability simultaneously.\n\nCurrent & Deferred tax is recognized in profit or loss, except to the extent that it relates to items recognized in other comprehensive income or directly in equity. In this case, the tax is also recognized in other comprehensive income or directly in equity, respectively.\n\n## (t) Rounding of amounts\n\nAll amounts disclosed in the financial statements and notes have been rounded off to the nearest lakhs as per the requirement of Schedule III, unless otherwise stated.",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0011.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "df501cdb88291c860004cf4ea7091b1b7368bb367b953dacf90e1e744a08f771",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 452,
+    "seconds": 42.02
+  }
+}

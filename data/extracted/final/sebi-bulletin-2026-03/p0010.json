@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 10,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\nChart 9: Monthly New Demat Accounts Added (lakh)\n\n| | NSDL (LHS) | CDSL (RHS) |\n|---|---|---|\n| Feb-25 | 3.5 | 20.0 |\n| Mar-25 | 2.8 | 18.0 |\n| Apr-25 | 2.9 | 18.0 |\n| May-25 | 3.2 | 20.0 |\n| Jun-25 | 4.2 | 22.0 |\n| Jul-25 | 5.2 | 25.0 |\n| Aug-25 | 4.2 | 22.0 |\n| Sep-25 | 4.5 | 20.0 |\n| Oct-25 | 4.3 | 25.0 |\n| Nov-25 | 4.2 | 22.0 |\n| Dec-25 | 4.5 | 25.0 |\n| Jan-26 | 4.5 | 30.0 |\n| Feb-26 | 4.3 | 25.0 |\n\nSource: CDSL and NSDL\n\n## IV. Foreign Portfolio Investors¹ (FPIs) (Annexure Table No. 49)\n\n- During February 2026, FPIs emerged as net buyers in the Indian market with net investment of ₹37,804 crore across asset classes. This significant inflow reversed the ₹29,240 crore net outflow recorded during the previous month, reflecting a positive shift in global investor sentiment.\n- In equity segment, FPIs were net buyers amounting ₹22,615 crore during February 2026. This represents the highest monthly inflows in past 17 months (since September 2024), reversing a three-month selling streak (during Nov' 25- Jan'26) that saw outflows of ₹62,338 crore from Indian equities. This reversal maybe primarily due to India-US interim trade deal, which significantly reduced the export tariffs, alongside robust Q3 corporate earnings and a growth-oriented Union Budget.\n- In debt segment also, FPI net investment went up to ₹18,791 crore during February 2026, more than tripling the ₹6,013 crore recorded in January 2026. All the categories of debt segment viz. Debt general limit, Debt FAR and Debt-VRR recorded FPI inflows, largely driven by RBI regulatory shift that merged the ₹2.5 trillion VRR cap into the General/FAR limits, alongside the India-US interim trade deal and the Union Budget's reinforced fiscal discipline, which collectively enhanced global confidence and access to Indian capital markets.\n- During February 2026, domestic institutional investors (DIIs) continued to be net buyers in the equity segment with monthly net inflows of ₹38,574 crore. This robust participation, driven by\n\n¹ FPIs' net investment included investments in mutual funds starting from September 2024.\n\n10",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "cc0e46f47440dafa5c232cce3a57e0e5d945990124e2bb3d51bcf5f38006a3a4",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 623,
+    "seconds": 0.04
+  }
+}

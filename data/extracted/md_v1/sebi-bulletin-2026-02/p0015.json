@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 15,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n- **Moderated Global IPO Activity:** In January 2026, Global IPO activity moderated compared to the elevated levels observed in December 2025, with **both deal volume and fund mobilization declining** significantly. This indicates a post year-end normalization in primary market worldwide.\n- Prague based *CSG NV's* IPO of USD 4.4 billion was the largest offering of January 2026, touted as the world's largest defense IPO till date. In the backdrop of rising geopolitical tensions in Europe and the region's increasing emphasis to become more military self-reliant, CSG debuted on Euronext with a strong performance, listing at a premium of 30 per cent.\n- **China recorded highest the number of listings (21), raising USD 6.3 billion.** The United States witnessed moderate activity with seven IPOs raising USD 2.4 billion, ranking third globally in terms of capital raised. India ranked second in deal volume, with 18 IPOs mobilizing USD 607 million, reflecting relatively smaller average deal sizes.\n- **Volume Driven v/s Value Driven Markets:** Emerging markets, particularly across Asia, demonstrated stronger deal activity in terms of volume, indicating sustained risk appetite and robust domestic capital market depth.\n- In contrast, **developed markets recorded fewer listings but larger average deal sizes**, reflecting the presence of mature institutional investor base. Europe, however, displayed relatively subdued activity, barring the Czech Republic's large defence IPO, contribution from other markets were minimal, indicating concentrated and selective investor appetite across the region.\n\nChart 17: Global IPO amount raised, Volume and top Domicile cities of the IPO Firms\n\na) Amount raised\n\n| Country | Percentage |\n|---|---|\n| China | 43% |\n| Czech | 30% |\n| USA | 16% |\n| India | 4% |\n| Brazil | 3% |\n| Rest of the world | 4% |\n\nSource: Bloomberg\n\nb) Number of IPOs\n\n| Country | Number of IPOs |\n|---|---|\n| China | 21 |\n| India | 18 |\n| USA | 7 |\n| Taiwan | 7 |\n| Malaysia | 6 |\n| Hong... | 5 |\n| Turkey | 4 |\n| Others | 14 |\n\nc) Domicile Cities of IPO Firms\n\n| Domicile City | Count |\n|---|---|\n| Shanghai | 5 |\n| New Delhi | 4 |\n| Bengaluru | 4 |\n| Ahmedabad | 3 |\n| Beijing | 2 |\n| Changsha | 2 |\n| Kuala Lampur | 2 |\n| Kwun Tong | 2 |\n| Shenzhen | 2 |\n| Singapore | 2 |\n| West Perth | 2 |\n\n15",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "af594834db715d6642322a7625f00be779cab207ac120a09ac5e8576aef9a12c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 584,
+    "seconds": 52.76
+  }
+}

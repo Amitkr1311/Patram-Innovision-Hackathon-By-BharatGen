@@ -1,0 +1,637 @@
+[
+ {
+  "id": "L1",
+  "type": "lookup",
+  "question": "From what date do SEBI's March 2026 relaxations in reporting requirements for stock brokers come into force?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sebi-circular-2026-03-23",
+     "page_num": 3
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "April 17, 2026",
+    "17 April 2026",
+    "17th April 2026"
+   ]
+  ]
+ },
+ {
+  "id": "L2",
+  "type": "lookup",
+  "question": "Which NISM certification must people distributing Specialized Investment Fund (SIF) products now hold?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sebi-circular-2026-07-21",
+     "page_num": 2
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "V-D",
+    "Series VD"
+   ]
+  ]
+ },
+ {
+  "id": "L3",
+  "type": "lookup",
+  "question": "What percentage of the ₹2000 banknotes in circulation when their withdrawal was announced had been returned by March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "rbi-ar-2025-26-currency",
+     "page_num": 2
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "98.45"
+   ]
+  ]
+ },
+ {
+  "id": "L4",
+  "type": "lookup",
+  "question": "What was the value of e₹ (digital rupee) in circulation as on March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "rbi-ar-2025-26-currency",
+     "page_num": 3
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "771.7"
+   ]
+  ]
+ },
+ {
+  "id": "L5",
+  "type": "lookup",
+  "question": "Under the November 2024 KYC amendment, within how many days must a regulated entity send updated customer information to CKYCR?",
+  "evidence": [
+   [
+    {
+     "doc_id": "rbi-kyc-amendment-2024-11",
+     "page_num": 2
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "seven",
+    "7"
+   ]
+  ]
+ },
+ {
+  "id": "L6",
+  "type": "lookup",
+  "question": "What dividend per share did State Bank of India declare for the year ended March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 12
+    },
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 17
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "17.35"
+   ]
+  ]
+ },
+ {
+  "id": "L7",
+  "type": "lookup",
+  "question": "What was SBI's Provision Coverage Ratio (PCR), without AUCA, as on March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 6
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "74.36"
+   ]
+  ]
+ },
+ {
+  "id": "L8",
+  "type": "lookup",
+  "question": "In its standalone results, how much profit did SBI book on the sale of part of its Yes Bank stake in September 2025?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 6
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "4593.22"
+   ]
+  ]
+ },
+ {
+  "id": "T1",
+  "type": "table",
+  "question": "What was SBI's standalone total income for the quarter ended March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 2
+    },
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 3
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "140411.77"
+   ]
+  ]
+ },
+ {
+  "id": "T2",
+  "type": "table",
+  "question": "What was SBI's standalone employee cost for the full year ended March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 2
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "65723.78"
+   ]
+  ]
+ },
+ {
+  "id": "T3",
+  "type": "table",
+  "question": "What were SBI's consolidated deposits as on March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 4
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "6043097.12"
+   ]
+  ]
+ },
+ {
+  "id": "T4",
+  "type": "table",
+  "question": "In SBI's standalone segment reporting, what were the segment assets of Digital Banking on March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 3
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "31791.06"
+   ]
+  ]
+ },
+ {
+  "id": "T5",
+  "type": "table",
+  "question": "How many ₹500 banknotes (in lakh pieces) were in circulation at the end of March 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "rbi-ar-2025-26-currency",
+     "page_num": 2
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "705482"
+   ]
+  ]
+ },
+ {
+  "id": "T6",
+  "type": "table",
+  "question": "What was the volume of UPI transactions in 2025-26, in lakh?",
+  "evidence": [
+   [
+    {
+     "doc_id": "rbi-ar-2025-26-payments",
+     "page_num": 2
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "2416169"
+   ]
+  ]
+ },
+ {
+  "id": "T7",
+  "type": "table",
+  "question": "How much is budgeted for interest payments by the central government in 2026-27?",
+  "evidence": [
+   [
+    {
+     "doc_id": "budget-glance-2026-27",
+     "page_num": 5
+    },
+    {
+     "doc_id": "budget-glance-2026-27",
+     "page_num": 12
+    },
+    {
+     "doc_id": "budget-glance-2026-27",
+     "page_num": 15
+    },
+    {
+     "doc_id": "frbm-statements-2026-27",
+     "page_num": 12
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "1403972",
+    "14.04 lakh crore"
+   ]
+  ]
+ },
+ {
+  "id": "T8",
+  "type": "table",
+  "question": "How much did the financial services sector raise through public and rights issues in 2025-26?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sebi-ar-2025-26-primary-markets",
+     "page_num": 7
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "67241"
+   ]
+  ]
+ },
+ {
+  "id": "T9",
+  "type": "table",
+  "question": "What was the total income of NSE Administration and Supervision Limited for the year ended March 31, 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "nse-admin-financials-fy26",
+     "page_num": 2
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "702.47"
+   ]
+  ]
+ },
+ {
+  "id": "T10",
+  "type": "table",
+  "question": "What were the trade receivables of NAL Academy Limited as at March 31, 2025?",
+  "evidence": [
+   [
+    {
+     "doc_id": "nal-academy-financials-fy26",
+     "page_num": 12
+    },
+    {
+     "doc_id": "nal-academy-financials-fy26",
+     "page_num": 37
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "1719.34"
+   ]
+  ]
+ },
+ {
+  "id": "X1",
+  "type": "cross_doc",
+  "question": "How did the mutual fund industry's assets under management change between the end of January 2026 and the end of February 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sebi-bulletin-2026-02",
+     "page_num": 12
+    }
+   ],
+   [
+    {
+     "doc_id": "sebi-bulletin-2026-03",
+     "page_num": 11
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "81.01"
+   ],
+   [
+    "82.02"
+   ]
+  ]
+ },
+ {
+  "id": "X2",
+  "type": "cross_doc",
+  "question": "How many IPOs were there in January 2026 and how many in February 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sebi-bulletin-2026-02",
+     "page_num": 4
+    },
+    {
+     "doc_id": "sebi-bulletin-2026-02",
+     "page_num": 15
+    }
+   ],
+   [
+    {
+     "doc_id": "sebi-bulletin-2026-03",
+     "page_num": 4
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "18"
+   ],
+   [
+    "17"
+   ]
+  ]
+ },
+ {
+  "id": "X3",
+  "type": "cross_doc",
+  "question": "Which had the higher total income in the year ended March 31, 2026: NSE Administration and Supervision Limited or NAL Academy Limited? Give both figures.",
+  "evidence": [
+   [
+    {
+     "doc_id": "nse-admin-financials-fy26",
+     "page_num": 2
+    }
+   ],
+   [
+    {
+     "doc_id": "nal-academy-financials-fy26",
+     "page_num": 14
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "702.47"
+   ],
+   [
+    "1293.64"
+   ]
+  ]
+ },
+ {
+  "id": "X4",
+  "type": "cross_doc",
+  "question": "Compare the Reserve Bank of India's balance sheet size with SBI's standalone total assets as on March 31, 2026.",
+  "evidence": [
+   [
+    {
+     "doc_id": "rbi-ar-2025-26-accounts",
+     "page_num": 1
+    },
+    {
+     "doc_id": "rbi-ar-2025-26-accounts",
+     "page_num": 4
+    }
+   ],
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 3
+    },
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 4
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "9197121.08",
+    "91.97 lakh crore"
+   ],
+   [
+    "7623012.01",
+    "76.23 lakh crore"
+   ]
+  ]
+ },
+ {
+  "id": "X5",
+  "type": "cross_doc",
+  "question": "What is the central government's budgeted fiscal deficit for 2026-27 in rupees, and what surplus did the RBI transfer to the central government for 2025-26?",
+  "evidence": [
+   [
+    {
+     "doc_id": "budget-glance-2026-27",
+     "page_num": 5
+    },
+    {
+     "doc_id": "budget-glance-2026-27",
+     "page_num": 8
+    },
+    {
+     "doc_id": "frbm-statements-2026-27",
+     "page_num": 11
+    }
+   ],
+   [
+    {
+     "doc_id": "rbi-ar-2025-26-accounts",
+     "page_num": 1
+    },
+    {
+     "doc_id": "rbi-ar-2025-26-accounts",
+     "page_num": 5
+    },
+    {
+     "doc_id": "rbi-ar-2025-26-accounts",
+     "page_num": 6
+    },
+    {
+     "doc_id": "rbi-ar-2025-26-accounts",
+     "page_num": 18
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "1695768",
+    "16.96 lakh crore"
+   ],
+   [
+    "286588.46",
+    "286588",
+    "2.87 lakh crore"
+   ]
+  ]
+ },
+ {
+  "id": "X6",
+  "type": "cross_doc",
+  "question": "What was the total number of demat accounts at the end of January 2026 and at the end of February 2026?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sebi-bulletin-2026-02",
+     "page_num": 10
+    }
+   ],
+   [
+    {
+     "doc_id": "sebi-bulletin-2026-03",
+     "page_num": 9
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "22.0 crore",
+    "22 crore"
+   ],
+   [
+    "22.2 crore"
+   ]
+  ]
+ },
+ {
+  "id": "U1",
+  "type": "unanswerable",
+  "question": "What was HDFC Bank's net profit for the year ended March 31, 2026?",
+  "evidence": [],
+  "answer": []
+ },
+ {
+  "id": "U2",
+  "type": "unanswerable",
+  "question": "What repo rate did the RBI's Monetary Policy Committee set at its December 2026 meeting?",
+  "evidence": [],
+  "answer": []
+ },
+ {
+  "id": "U3",
+  "type": "unanswerable",
+  "question": "What was SBI's gross NPA ratio as on June 30, 2026?",
+  "evidence": [],
+  "answer": []
+ },
+ {
+  "id": "U4",
+  "type": "unanswerable",
+  "question": "How many ₹1,000 banknotes were in circulation at the end of March 2026?",
+  "evidence": [],
+  "answer": []
+ },
+ {
+  "id": "U5",
+  "type": "unanswerable",
+  "question": "What was the value of UPI transactions in 2022-23?",
+  "evidence": [],
+  "answer": []
+ },
+ {
+  "id": "U6",
+  "type": "unanswerable",
+  "question": "How much penalty did SEBI impose on NAL Academy Limited in 2025-26?",
+  "evidence": [],
+  "answer": []
+ },
+ {
+  "id": "H1",
+  "type": "hindi",
+  "question": "31 मार्च 2026 को प्रचलन में ई-रुपये (e₹) का मूल्य कितना था?",
+  "evidence": [
+   [
+    {
+     "doc_id": "rbi-ar-2025-26-currency",
+     "page_num": 3
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "771.7"
+   ]
+  ]
+ },
+ {
+  "id": "H2",
+  "type": "hindi",
+  "question": "भारतीय स्टेट बैंक ने 31 मार्च 2026 को समाप्त वर्ष के लिए प्रति शेयर कितना लाभांश घोषित किया?",
+  "evidence": [
+   [
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 12
+    },
+    {
+     "doc_id": "sbi-results-q4-fy26",
+     "page_num": 17
+    }
+   ]
+  ],
+  "answer": [
+   [
+    "17.35"
+   ]
+  ]
+ }
+]

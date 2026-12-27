@@ -1,0 +1,24 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+# Re-creatable from data/manifest.json
+**/data/pdfs/
+**/data/pages/
+# data/extracted, data/text_layer.jsonl and data/index are committed on purpose:
+# they let anyone re-run the evaluation without a GPU or the PDFs.
+kaggle_upload.zip
+kaggle_financebench.zip
+financebench.zip
+extracted.zip
+half1.zip
+half2.zip
+answers.zip
+**/eval/results.json
+# Downloaded Kaggle runs
+/*.ipynb
+web/out/
+web/next-env.d.ts
+*.tsbuildinfo

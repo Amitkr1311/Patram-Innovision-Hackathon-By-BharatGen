@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 23,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\n29 Capital and other commitments\nThere are no capital or other commitments.\n\n30 Contingent liability\nThere are no contingent liability as on balance sheet date.\n\n31 Expenditure in foreign currency\nThere are no expenditure incurred in foreign currency.\n\n32 Earnings in foreign exchange\nNo income has been earned in foreign currency.\n\n33 Details of dues to micro and small, medium enterprises as defined under the MSMED Act, 2006.\na) As on the Balance Sheet date, the amounts due to Small-Scale Industrial undertaking are not outstanding for more than 30 days.\nb) There are no Micro, Small and Medium Enterprises, to whom the Company owes dues, which are outstanding for more than 45 days at the Balance Sheet date, computed on unit wise basis.\n\n34 Corporate Social Responsibility (CSR) expenditure\nSection 135 of the Companies Act 2013 is not applicable to the Company.\n\n35 Additional regulatory information required by Schedule III\n(i) Wilful defaulter\nThe Company has not been declared wilful defaulter by any bank or financial institutions or government or any government authority.\n(ii) Relationship with struck off Companies\nThe Company has no transactions with the companies struck off under the Companies Act, 2013.\n(iii) Details of benami property held\nNo proceedings have been initiated on or are pending against the Company for holding benami property under the Benami Transactions (Prohibition) Act, 1988 (45 of 1988) and Rules made thereunder.\n(iv) Compliance with number of layers of companies\nThe Company has complied with the number of layers prescribed under the Companies Act, 2013.\n(v) Compliance with approved scheme(s) of arrangements\nThe Company has not entered into any scheme of arrangement which has an accounting impact on current period.\n(vi) Utilisation of borrowed funds and share premium\nNo funds have been advanced or loaned or invested (either from borrowed funds or share premium or any other sources or kind of funds by the Company to or in any other person or entity, including foreign entities (\"Intermediaries\") with the understanding, whether recorded in writing or otherwise, that the Intermediary shall lend or invest in party identified by or on behalf of the Company (Ultimate Beneficiaries). The Company has not received any fund from any party (Funding Party) with the understanding that the Company shall whether, directly or indirectly lend or invest in other persons or entities identified by or on behalf of the Company (\"Ultimate Beneficiaries\") or provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries.\n(vii) Undisclosed income\nThere is no income surrendered or disclosed as income during the period in the tax assessments under the Income Tax Act, 1961, that has not been recorded in the books of account.\n(viii) Details of crypto currency or virtual currency\nThe Company has not traded or invested in crypto currency or virtual currency during the current period.\n(ix) Valuation of PP&E, Intangible Asset and Investment Property\nNot applicable as the Company does not own any PP&E, Intangible Asset and Investment Property during the current period.\n(x) Registration of charges or satisfaction with Registrar of Companies\nThere are no charges or satisfaction which are yet to be registered with the Registrar of Companies beyond the statutory period.\n\n[Stamp: GOKHALE & SATHE MUMBAI FIRM No. 103264W CHARTERED ACCOUNTANTS]\n\n[Stamp: NSE Administration And Supervision Limited Mumbai]",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0023.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "b2dc190ffbf130a86871a038abc48dc1683da94414e90a1e7eb0d484f69b5127",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 757,
+    "seconds": 68.19
+  }
+}

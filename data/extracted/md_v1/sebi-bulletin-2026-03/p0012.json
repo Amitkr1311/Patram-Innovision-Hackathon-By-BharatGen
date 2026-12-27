@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 12,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n- During Feb-26, positive trend continued from the last month with income/debt oriented schemes experiencing inflows to the tune of ₹42,455 crore, with the highest inflows from liquid funds. Further, all other categories also saw net inflows. Equity-oriented schemes received net investment of ₹25,965 crore, followed by hybrid schemes at ₹11,983 crore and solution oriented schemes at ₹247 crore, while other schemes received net inflows of ₹13,879 crore. This resulted in total net inflows of ₹94,530 crore in mutual funds. Silver and Gold ETFs combined added a net of 27.8 lakh folios (15.7 lakh for silver and 12.1 lakh for gold), accounting for roughly 55 per cent of the net folio additions of 50.6 lakh during the month. On the other hand, equity schemes added only 10.6 lakh folios.\n- As of Feb-26, for the last 22 months mutual funds have been reducing their exposure to debt instruments and are driving capital into equity market. In Feb-26, mutual funds invested ₹11,422 crore into equity market while taking out ₹96,458 crore from debt market.\n\nChart 12: Trends in Net Purchase/Sales of Mutual Funds Transactions in Secondary Market (₹crore)\n\n| Mar-25 | Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 | Feb-26 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Total | Equity | Debt | | | | | | | | | |\n| in ₹ crore | | | | | | | | | | | |\n\nSource: SEBI\n\n12",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "dfe584d6045a1565064293dbe54184b9ce751ef9bb07715a29e88717de2f18c2",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 397,
+    "seconds": 36.9
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-circular-2026-07-21",
+  "page_num": 1,
+  "markdown_text": "# CIRCULAR\n\nHO/24/13/17(1)2026-IMD-POD-1/I/16895/2026\n\nJuly 21, 2026\n\nTo,\n\nAll Mutual Funds (MFs)\n\nAll Asset Management Companies (AMCs)\n\nAll Trustee Companies\n\nAll Registrar to an Issue and Share Transfer Agents (RTAs)\n\nAssociation of Mutual Funds in India (AMFI)\n\nSir/Madam,\n\n**Subject: Certification Requirements for Distribution of Specialized Investment Funds (SIFs)**\n\n1. SEBI, *vide* Circular No. SEBI/HO/IMD/IMD-I POD-1/P/CIR/2025/26 dated February 27, 2025, issued the regulatory framework for Specialized Investment Funds ('SIFs'). The provisions of the aforementioned circular have since been incorporated under Chapter 21 of the SEBI Master Circular for Mutual Funds dated March 20, 2026 ('MF Master Circular').\n\n2. Paragraph 21.10 of the MF Master Circular, *inter alia*, provides the certification requirements for entities engaged in the sale and/or distribution of SIF.\n\n3. Based on representations received from industry participants and pursuant to discussions with the National Institute of Securities Markets ('NISM'), the certification requirement for SIFs was reviewed. Pursuant to review, it has been decided to modify paragraph 21.10 of the MF Master Circular, as under:\n\n**21.10. Distribution of Specialized Investment Funds**\n\n21.10.1. Any persons employed or engaged or to be employed or engaged in the\n\nPage 1 of 3",
+  "image_path": "data/pages/sebi-circular-2026-07-21/p0001.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "0a27862402be6c17178e2e76ace232d0b6e9880e44aa5cf5af72236d74d1556a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 334,
+    "seconds": 32.11
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 41,
+  "markdown_text": "19 Trade Payable\n\n| | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Trade Payable | 33.89 | 684.12 |\n| Trade Payable to MSME | - | 0.20 |\n| Total | 33.89 | 684.32 |\n\nTrade Payable Ageing as at March 31, 2026\n(Includes Continuing and discontinuing operations)\n\n(Rs. in Lakhs)\n\n| Particulars | Unbilled trade payables* | Less than 1 years | 1-2 years |\n|---|---|---|---|\n| MSME | 31.79 | - | - |\n| Others | 544.77 | - | 1.79 |\n| Disputed dues - MSME | - | - | - |\n| Disputed dues - Others | - | - | - |\n| Total | 576.56 | - | 1.79 |\n\n* Provision for Expenses\n\nTrade Payable Ageing as at March 31, 2026\n(Includes Continuing and discontinuing operations)\n\n(Rs. in Lakhs)\n\n| Particulars | 2-3 years | More than 3 years | Total |\n|---|---|---|---|\n| MSME | - | - | 31.79 |\n| Others | - | - | 546.56 |\n| Disputed dues - MSME | - | - | - |\n| Disputed dues - Others | - | - | - |\n| Total | - | - | 578.35 |\n\nTrade Payable Ageing as at March 31, 2025\n\n(Rs. in Lakhs)\n\n| Particulars | Unbilled trade payables* | Less than 1 years | 1-2 years |\n|---|---|---|---|\n| MSME | 0.20 | - | - |\n| Others | 482.08 | 202.03 | - |\n| Disputed dues - MSME | - | - | - |\n| Disputed dues - Others | - | - | - |\n| Total | 482.28 | 202.03 | - |\n\n* Provision for Expenses\n\nTrade Payable Ageing as at March 31, 2025\n\n(Rs. in Lakhs)\n\n| Particulars | 2-3 years | More than 3 years | Total |\n|---|---|---|---|\n| MSME | - | - | 0.20 |\n| Others | - | - | 684.12 |\n| Disputed dues - MSME | - | - | - |\n| Disputed dues - Others | - | - | - |\n| Total | - | - | 684.32 |\n\n20 Other Financial Liabilities\n\n| | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Dividend payable on Preference Shares (OCPs) | 6,555.12 | 5,160.72 |\n| Dividend payable on Preference Shares (CCPS) | 294.84 | - |\n| Total | 6,849.96 | 5,160.72 |\n| Payable to Related Party (Refer note 31) | | |\n| NSE Investments Limited | 6,849.96 | 5,160.72 |\n| | 6,849.96 | 5,160.72 |\n\n21 Current liabilities\n\nProvisions\n\n| | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Employee benefits obligation | | |\n| Provision for gratuity | - | 9.50 |\n| Provision for leave encashment | - | 153.69 |\n| Provision for Variable pay & other allowance | - | 195.17 |\n| | - | 358.36 |\n\nOther Current liabilities\n\n| | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Statutory Dues Payable | 57.42 | 37.77 |\n| Income Received in advance | - | 205.61 |\n| Advance from Customers | - | 92.99 |\n| Total | 57.42 | 336.37 |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0041.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "32542b4275b12930962822b5c8e711752fd67a1dfe307b1e8514ee31f1aac924",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 974,
+    "seconds": 87.18
+  }
+}

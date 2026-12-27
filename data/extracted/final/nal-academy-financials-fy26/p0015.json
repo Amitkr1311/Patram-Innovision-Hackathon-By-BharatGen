@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 15,
+  "markdown_text": "NAL ACADEMY LIMITED (Formerly known as NSE Academy Limited)\n(U67190MH2016PLC274239)\nSTANDALONE STATEMENT OF CASH FLOW FOR THE YEAR ENDED MARCH 31, 2026\n\n(Rs. in Lakhs)\n\n| Particulars | For the year ended 31.03.2026 | For the year ended 31.03.2025 |\n|---|---|---|\n| A) CASH FLOW FROM OPERATING ACTIVITIES | | |\n| NET PROFIT / (LOSS) BEFORE TAX - Continuing Operations | 953.80 | (1,340.61) |\n| NET PROFIT / (LOSS) BEFORE TAX -Discontinuing Operations | (5.32) | (311.35) |\n| Profit/ (loss) for the year | 948.48 | (1,651.97) |\n| Add : Adjustments for : | | |\n| Depreciation & Amortization Expenses | 95.96 | 62.02 |\n| Finance Cost (Dividend on 7% Cumulative Optionally Convertible Redeemable Preference Shares) | 1,394.40 | 1,394.40 |\n| Stamp Duty, Registration fees & Transaction cost | 14.25 | 15.34 |\n| Net gain on financial assets mandatorily measured at fair value through profit or loss | (846.87) | (76.69) |\n| Interest Income | (446.77) | (129.97) |\n| Interest - Lease | 4.49 | 4.61 |\n| Finance Cost (EIR 7% CCPS) | 149.36 | 86.19 |\n| Expense on deposit IND AS 109 | 0.74 | 0.40 |\n| Intangible (Assets Under Dev) W/OFF | - | 2.82 |\n| Provision for bad and doubtful debts | (189.30) | 91.20 |\n| Bad Debts Written Off | 237.68 | 2.18 |\n| Interest Income on IND AS | (0.76) | (0.37) |\n| Profit on sale of Subsidiary | (1,486.75) | - |\n| Gain on sale of Investments | - | (22.33) |\n| Excess Provision Written Back | (172.57) | - |\n| OPERATING PROFIT BEFORE WORKING CAPITAL CHANGES | (297.66) | (222.18) |\n| Adjustments for : | | |\n| Trade Receivables | 554.68 | (708.17) |\n| Trade Payables | 66.61 | 324.27 |\n| Non-Current Assets | 19.35 | (8.49) |\n| Current Liabilities & Provisions | (217.83) | 142.50 |\n| Other current assets | (256.47) | 36.25 |\n| Non-Current Liabilities & Provisions | 71.41 | 29.58 |\n| CASH GENERATED FROM OPERATIONS | (59.92) | (406.26) |\n| Direct Taxes paid (Net of Refunds) | (616.21) | 30.01 |\n| NET CASH FROM (USED IN) OPERATING ACTIVITIES - Total (A) | (676.13) | (376.25) |\n| B) CASHFLOW FROM INVESTING ACTIVITIES | | |\n| Purchase of Property, plant and equipment & intangibles | (66.32) | (10.70) |\n| Purchase of Mutual Funds | (13,700.00) | (1,745.00) |\n| Investment in Subsidiary | - | (4,211.33) |\n| Proceeds from Sale of investment in Subsidiary (net of transaction cost) | 21,046.08 | - |\n| Receipts against Loan given to Subsidiary Company | 600.00 | 1,050.00 |\n| (Investment) in / Redemption of Fixed Deposits | (3,039.45) | (1.06) |\n| Sale of Mutual Funds | - | 1,409.87 |\n| Interest Income | 361.33 | 137.37 |\n| NET CASH FROM (USED IN) INVESTING ACTIVITIES - Total (B) | 5,201.64 | (3,370.86) |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "49601e7bf55dbb0b075060cc910a367db4059b87e67f5e76ed6f92691dc1825e",
+    "max_new_tokens": 8192,
+    "input_tokens": 6295,
+    "output_tokens": 975,
+    "seconds": 89.3
+  }
+}

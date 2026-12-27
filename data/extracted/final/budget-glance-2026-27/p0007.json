@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 7,
+  "markdown_text": "3\n\n# रुपया कहां जाता है Rupee Goes To\n## (बजट Budget 2026-27)\n\n### बजट Budget (2025-26)\n\n| Value | Unit |\n|---|---|\n| 22 | [पै. p.] |\n| 8 | [पै. p.] |\n| 2 | [पै. p.] |\n| 16 | [पै. p.] |\n| 6 | [पै. p.] |\n| 10 | [पै. p.] |\n| 20 | [पै. p.] |\n| 8 | [पै. p.] |\n| 8 | [पै. p.] |\n\n### बजट Budget (2026-27)\n\n| Value | Unit |\n|---|---|\n| States Share of Taxes | 22 [पै. p.] |\n| Finance Commission & Other transfers | 7 [पै. p.] |\n| Centrally Sponsored Scheme | 8 [पै. p.] |\n| Interest Payment | 20 [पै. p.] |\n| Defence | 11 [पै. p.] |\n| Major Subsidies | 6 [पै. p.] |\n| Central Sector Scheme* | 17 [पै. p.] |\n| Civil Pension | 2 [पै. p.] |\n| Other Expenditures | 7 [पै. p.] |\n\n* Excluding capital outlay on defence and major subsidies.\n* रक्षा और प्रमुख सब्सिडी पर पूंजीगत परियय को छोड़कर\n\nटिप्पणियाँ:-\n1. कुल व्यय में करों और शुल्कों में राज्यों का हिस्सा शामिल है, जिन्हें पृष्ठ 1 पर सारणी में प्रासियों में से घटा दिया गया है।\n2. आंकड़ों को पूर्णांकित किया गया है।\n\nNotes :-\n1. Total expenditure is inclusive of States' share of taxes and duties which have been netted against receipts in the table on page 1.\n2. Figures have been rounded off.",
+  "image_path": "data/pages/budget-glance-2026-27/p0007.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "c355ad62ab5b774a649d92064b25941b97899fb02c93f554c6b4a86ebb233f50",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 617,
+    "seconds": 0.04
+  }
+}

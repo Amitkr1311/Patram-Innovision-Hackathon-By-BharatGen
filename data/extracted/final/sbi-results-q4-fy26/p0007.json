@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 7,
+  "markdown_text": "SBI\nThe bank to every Indian\n\n12. Pursuant to regulatory approval obtained from the Reserve Bank of India and the Insurance Regulatory and Development Authority of India (IRDAI), the Bank acquired an additional 4.925% equity stake in SBI General Insurance Company Ltd. on 19th August 2025. Consequent to this acquisition, the Bank's shareholding in SBI General Insurance Company Limited increased to 73.87% as at 31st March 2026.\n\n13. The Bank has revalued its freehold immovable properties on 1st April 2025 (earlier revalued in financial year 2022-2023) based on valuation reports obtained from empanelled independent valuers. The net revaluation surplus amounting to ₹7,288.48 Crore has been credited to Revaluation Reserve.\n\n14. Disclosure under resolution framework for COVID-19 related Stress in respect of eligible corporate exposure and personal loans, while classifying such exposures as Standard is as under:\n\n(₹ in Crore)\n\n| Type of borrower | (A) Exposure to accounts classified as Standard consequent to implementation of resolution plan – Position as at the end of the previous half-year | (B) Of (A), aggregate debt that slipped into NPA during the half-year | (C) Of (A) amount written off during the half-year | (D) Of (A) amount paid by the borrowers during the half year | (E) Exposure to accounts classified as Standard consequent to implementation of resolution plan – Position as at the end of this half-year |\n|---|---|---|---|---|---|\n| Personal Loans | 8,105.53 | 92.08 | - | 604.46 | 7,408.99 |\n| Corporate persons of which, MSMEs | 3,173.29 | 56.98 | - | 525.38 | 2,590.93 |\n| | 2,780.91 | 56.98 | - | 405.71 | 2,318.22 |\n| Others | - | - | - | - | - |\n| Total | 11,278.82 | 149.06 | - | 1,129.84 | 9,999.92 |\n\n(Includes restructuring implemented during the half year ended September 2021 under the Resolution Framework 1.0)\n\n15. Details of loan transferred/acquired during the year ended 31st March 2026 in terms of RBI's Directions on \"Transfer and Distribution of Credit Risk\" issued vide Circular no. RBI/DOR/2025-26/159 DOR.STR.REC.No.78/21.04.048/2025-26 dated 28th November 2025 are given below.\n\n**Sale of Loans (Domestic):**\n\na. The Bank has not transferred any Special Mention Account (SMA) and loans which are not in default.\n\nb. Details of non-performing assets (NPAs) transferred by domestic branches on assignment basis are as follows:\n\n| Particulars (All amounts in ₹ Crore) | To Asset Reconstruction Companies (ARCs) | To permitted transferees | To other transferees |\n|---|---|---|---|\n| Number of accounts | 232 | 123 | - |\n| Aggregate principal outstanding of loans transferred | 4,699.22 | 505.73 | - |\n| Weighted average residual tenor of the loans transferred (Years) | - | - | - |\n| Net book value of loans transferred (at the time of transfer) | 675.28 | 4.42 | - |\n| Aggregate consideration | 1,815.40 | 255.76 | - |\n| Additional consideration realized in respect of accounts transferred in earlier years | 266.93 | - | - |\n\nc. The quantum of excess provision reversed to the Profit and Loss Account is respect of above NPAs sold is NIL.",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0007.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d72b06a4a82f34c95c34564280e8fe9c79ead3577862c3c71de68360d2d79efd",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 827,
+    "seconds": 0.06
+  }
+}

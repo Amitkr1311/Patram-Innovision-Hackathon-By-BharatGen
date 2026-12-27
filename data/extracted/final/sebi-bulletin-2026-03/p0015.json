@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 15,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n- **Moderation in Global IPO Activity:** In February 2026, Global IPO activity moderated compared to the elevated levels observed in previous months, with **both deal volume and fund mobilization declining** significantly.\n- **China continues to lead global issuance**, accounting for four of the top five global listings. With 17 issues raising over USD 7 billion, China remains the primary liquidity magnet in the Asian region. While the US saw a slightly lower volume (14 issues), it led in deal-size sophistication, exemplified by the month's largest individual listing, *Forgent Power Solutions Inc.*, which anchored a total capital raise of approximately USD 4.8 billion. India ranked third, with 17 issues raising about USD 514 Million, reflecting relatively smaller average deal size.\n- Global IPO activity remained geographically concentrated, with Asia emerging as the primary driver led by China, supported by India and other Asian markets, reflecting stronger pipeline depth and sustained issuance momentum.\n- On the other hand, USA had larger deal sizes reflecting its mature market. In contrast, Europe remained relatively subdued with limited contribution to overall fundraising, indicating weaker issuance momentum and a more cautious investor environment amid prevailing macroeconomic uncertainties.\n\nChart 15: Global IPO amount raised, Volume and top Domicile cities of the IPO Firms\n\na) Amount raised\n\n| Country | Percentage |\n|---|---|\n| China | 52% |\n| USA | 36% |\n| India | 4% |\n| Rest Of The World | 5% |\n| Brazil | 2% |\n| Belgium | 1% |\n\nb) Number of IPOs\n\n| Country | Number of IPOs |\n|---|---|\n| China | 17 |\n| India | 17 |\n| USA | 14 |\n| Malaysia | 4 |\n| Japan | 3 |\n| Turkey | 3 |\n| Hong Kong | 3 |\n| Australia | 3 |\n| Others | 17 |\n\nc) Domicile Cities of IPO Firms\n\n| Domicile City | Count |\n|---|---|\n| Shenzhen | 4 |\n| Mumbai | 3 |\n| Tokyo | 3 |\n| Vancouver | 2 |\n| New Delhi | 2 |\n| New York | 2 |\n| Noida | 2 |\n| Taipei | 2 |\n\nSource: Bloomberg\n\n- The sectoral composition of global IPOs in February 2026 indicates a balanced yet strategic fundraising scenario. Capital-intensive sectors such as **Machinery** (construction and industrials) led funds mobilization, reflecting continued emphasis on infrastructure. Essential consumption linked sectors- **Agriculture & Beverages**, recorded strong activity, underscoring stable demand conditions.\n\n15",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "bf9a92c1d506c0d781a03d42c42993efd58b3dddee9ade54cae7c981e0321d61",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 565,
+    "seconds": 0.04
+  }
+}

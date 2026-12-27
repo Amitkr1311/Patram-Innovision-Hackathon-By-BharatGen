@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 15,
+  "markdown_text": "Annual Report 2025-26\n\nTable 3.13: Exemption applications under Regulation 11 of Takeover Regulations\n\n| Status | 2024-25 | 2025-26 |\n|---|---|---|\n| Application pending at the beginning of year | 15 | 13 |\n| Applications received during the year | 43 | 47 |\n| Total applications | 58 | 60 |\n| Applications disposed during the year | 45 | 47 |\n| of which | | |\n| Exemption granted | 19 | 33 |\n| Exemption not granted | – | – |\n| Returned/Withdrawn/Not maintainable (without passing order) | 26 | 14 |\n| Applications in process at the end of the year | 13 | 13 |\n\nexemption as compared to 43 during 2024-25. Among the outstanding 60 applications, 33 applications were granted exemption from making open offer vis-à-vis 19 during 2024-25, 14 applications were returned/withdrawn/not maintainable (disposed without passing an order) and 13 applications were under process as on March 31, 2026 (Table 3.13).\n\nB. Schemes of arrangement: Listed entities undertaking a scheme of arrangement (merger, amalgamation, reduction of capital) are required to file draft documents with stock exchanges for an observation/no-objection letter, according to SEBI LODR Regulation 37, before filing with any Court or Tribunal. SEBI receives draft documents from stock exchanges and issues observations. During 2025-26, SEBI issued observations on 92 draft scheme documents, compared to 65 in 2024-25 (Table 3.14).\n\n### 3.3.4 Defaulters companies listed at exchanges and penal action\n\nSEBI issued a SOP outlining the punitive measures to be taken by stock exchanges in case listed entities are non-compliant with the provisions of SEBI (LODR) Regulations, 2015. The SOP encourages better compliance culture by outlining a well-defined procedure for stock exchanges to follow while levying penalties and taking subsequent actions. During 2025-26, the demat account of promoter(s) of 626 companies were frozen, 31 companies were suspended and fines aggregating ₹64 crore were levied for non-compliance with the SOP (Table 3.15).\n\nTable 3.14: Schemes of Arrangement\n\n| Year | Observations Issued |\n|---|---|\n| 2024-25 | 65 |\n| 2025-26 | 92 |\n\nTable 3.15: Actions Taken by Exchanges for Non-compliance\n\n| Actions Taken | 2024-25 BSE | 2024-25 NSE | 2024-25 MSEI | 2025-26 BSE | 2025-26 NSE | 2025-26 MSEI |\n|---|---|---|---|---|---|---|\n| Fines Levied* (₹crore) | 34.5 | 29.8 | 2.9 | 32.1* | 29.5* | 2.3* |\n| No. of Companies in which Demat Account of Promoter(s) were Frozen | 457 | 73 | 36 | 486 | 99 | 41 |\n| No. of Companies Suspended (Non-Compliance with SOP) | 32 | 9# | 0 | 22 | 8# | 1 |\n\nNotes: i. * Data for 2025-26 is provisional.\nii. The fine is not levied for the quarter ended March 31, 2026 as on date.\niii. # Suspended under SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 issued on July 11, 2023 and last updated on January 30, 2026.\n\n40",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d13bc6cbe02e27c1b63315acd5fe045412ba2a6781ce4661f994170d62fead07",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 834,
+    "seconds": 0.04
+  }
+}

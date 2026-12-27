@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 14,
+  "markdown_text": "Chapter 3 ► Primary Markets\n\nTable 3.10: Trends in Open Offers\n\n| Year | Change in Control No. of Offers | Change in Control Amount (₹crore) | Consolidation of Holdings No. of Offers | Consolidation of Holdings Amount (₹crore) | Substantial Acquisition No. of Offers | Substantial Acquisition Amount (₹crore) | Total No. of Offers | Total Amount (₹crore) |\n|---|---|---|---|---|---|---|---|---|\n| 2024-25 | 70 | 15,451 | 1 | 6 | - | - | 71 | 15,457 |\n| 2025-26 | 118 | 35,135 | 2 | 31 | 2 | 19 | 122 | 35,185 |\n\nof ₹15,457 crore during 2024-25. Out of the 122 open offers closed during the year, 118 open offers with offer size of ₹35,135 crore were made with the objective of change in control and two open offers of size ₹31 crore were made with the objective of consolidation of holdings (Table 3.10).\n\nB. Buy-Back: Buyback is the process by which a company repurchases its own shares from the marketplace. During 2025-26, the total buyback offer size surged to ₹19,238 crore, marking 143.6 percent increase over the ₹7,897 crore in 2024-25. The average utilization reached 99.9 percent of the total offer size, up from 98.8 percent in the preceding year. All 17 buyback offers during 2025-26 were conducted through the tender offer route, compared to 36 tender offers in 2024-25 (Table 3.11). This shift aligned with the regulatory phase-out of open market buybacks, which took full effect on April 1, 2025.\n\n### 3.3.3 Issuance of observations on offer documents\n\nA. Observations on offer documents: During 2025-26, 156 draft letters of offer were processed, comprising 113 letters of offer received during the year and 43 that had been carried over from the previous year. SEBI issued observations for 125 filings, while no filings were withdrawn. As of March 31, 2026, 31 draft letters of offer remained pending with SEBI for the issuance of observation letters (Table 3.12).\n\nRegulation 11 of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, provides a formal mechanism for acquirers to seek an exemption from the mandatory open offer obligations. During 2025-26, 47 applications were filed with SEBI seeking\n\nTable 3.12: Status of Draft Letters of Offers for Open Offers\n\n| Status | 2024-25 | 2025-26 |\n|---|---|---|\n| Pending draft letters of offer at the beginning of the year | 23 | 43 |\n| Draft letters of offer received during the period | 107 | 113 |\n| Total | 130 | 156 |\n| Observations issued by SEBI during the year | 86 | 125 |\n| Offers withdrawn | 1 | 0 |\n| Draft letter of offers in process at the end of the year | 43 | 31 |\n\nTable 3.11: Buy-back through Tender Offer\n\n| Particulars | 2024-25 No. of Cases | 2024-25 Buy-back Size (₹crore) | 2024-25 Actual Amount Utilized for Buy-back (₹crore) | 2025-26 No. of Cases | 2025-26 Buy-back Size (₹crore) | 2025-26 Actual Amount Utilized for Buy-back (₹crore) |\n|---|---|---|---|---|---|---|\n| Cases Received and Closed | 36 | 7,897 | 7,800 | 16 | 19,216 | 19,212 |\n| Cases Received but not Closed | - | - | - | 1 | 22 | - |\n\n39",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "871daadc62b73d06d7edf33fe867bb47c9f2fb836b18dd7985efb6d4f26a7648",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 889,
+    "seconds": 0.04
+  }
+}

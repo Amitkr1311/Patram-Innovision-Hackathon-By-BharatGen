@@ -1,0 +1,775 @@
+[
+ {
+  "id": "FB03029",
+  "type": "read",
+  "question": "What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.",
+  "evidence": [
+   [
+    {
+     "doc_id": "3m-2018-10k",
+     "page_num": 60
+    }
+   ]
+  ],
+  "official_answer": "$1577.00",
+  "answer": [
+   [
+    "1577"
+   ]
+  ],
+  "inputs": [
+   [
+    "1577"
+   ]
+  ]
+ },
+ {
+  "id": "FB04672",
+  "type": "read",
+  "question": "Assume that you are a public equities analyst. Answer the following question by primarily using information that is shown in the balance sheet: what is the year end FY2018 net PPNE for 3M? Answer in USD billions.",
+  "evidence": [
+   [
+    {
+     "doc_id": "3m-2018-10k",
+     "page_num": 58
+    }
+   ]
+  ],
+  "official_answer": "$8.70",
+  "answer": [
+   [
+    "8.7",
+    "8.70",
+    "8.74",
+    "8.738",
+    "8738 million",
+    "8738m"
+   ]
+  ],
+  "inputs": [
+   [
+    "8738"
+   ]
+  ]
+ },
+ {
+  "id": "FB08286",
+  "type": "read",
+  "question": "By drawing conclusions from the information stated only in the income statement, what is Amazon's FY2019 net income attributable to shareholders (in USD millions)?",
+  "evidence": [
+   [
+    {
+     "doc_id": "amazon-2019-10k",
+     "page_num": 38
+    }
+   ]
+  ],
+  "official_answer": "$11588.00",
+  "answer": [
+   [
+    "11588"
+   ]
+  ],
+  "inputs": [
+   [
+    "11588"
+   ]
+  ]
+ },
+ {
+  "id": "FB03882",
+  "type": "read",
+  "question": "What is Amcor's year end FY2020 net AR (in USD millions)? Address the question by adopting the perspective of a financial analyst who can only use the details shown within the balance sheet.",
+  "evidence": [
+   [
+    {
+     "doc_id": "amcor-2020-10k",
+     "page_num": 50
+    }
+   ]
+  ],
+  "official_answer": "$1616.00",
+  "answer": [
+   [
+    "1616",
+    "1615.9"
+   ]
+  ],
+  "inputs": [
+   [
+    "1615.9"
+   ]
+  ]
+ },
+ {
+  "id": "FB05718",
+  "type": "read",
+  "question": "How much (in USD billions) did American Water Works pay out in cash dividends for FY2020? Compute or extract the answer by primarily using the details outlined in the statement of cash flows.",
+  "evidence": [
+   [
+    {
+     "doc_id": "americanwaterworks-2020-10k",
+     "page_num": 86
+    }
+   ]
+  ],
+  "official_answer": "$0.40",
+  "answer": [
+   [
+    "0.4",
+    "0.40",
+    "0.39",
+    "0.389",
+    "389 million",
+    "389m"
+   ]
+  ],
+  "inputs": [
+   [
+    "389"
+   ]
+  ]
+ },
+ {
+  "id": "FB04417",
+  "type": "read",
+  "question": "What is the year end FY2019 total amount of inventories for Best Buy? Answer in USD millions. Base your judgments on the information provided primarily in the balance sheet.",
+  "evidence": [
+   [
+    {
+     "doc_id": "bestbuy-2019-10k",
+     "page_num": 52
+    }
+   ]
+  ],
+  "official_answer": "$5409.00",
+  "answer": [
+   [
+    "5409"
+   ]
+  ],
+  "inputs": [
+   [
+    "5409"
+   ]
+  ]
+ },
+ {
+  "id": "FB07661",
+  "type": "read",
+  "question": "Using the cash flow statement, answer the following question to the best of your abilities: how much did Block (formerly known as Square) generate in cash flow from operating activities in FY2020? Answer in USD millions.",
+  "evidence": [
+   [
+    {
+     "doc_id": "block-2020-10k",
+     "page_num": 90
+    }
+   ]
+  ],
+  "official_answer": "$382.00",
+  "answer": [
+   [
+    "382",
+    "381.6",
+    "381.60",
+    "381.603",
+    "381603 thousand",
+    "381603000"
+   ]
+  ],
+  "inputs": [
+   [
+    "381603"
+   ]
+  ]
+ },
+ {
+  "id": "FB10285",
+  "type": "read",
+  "question": "We need to calculate a financial metric by using information only provided within the balance sheet. Please answer the following question: what is Boeing's year end FY2018 net property, plant, and equipment (in USD millions)?",
+  "evidence": [
+   [
+    {
+     "doc_id": "boeing-2018-10k",
+     "page_num": 52
+    }
+   ]
+  ],
+  "official_answer": "$12645.00",
+  "answer": [
+   [
+    "12645"
+   ]
+  ],
+  "inputs": [
+   [
+    "12645"
+   ]
+  ]
+ },
+ {
+  "id": "FB04209",
+  "type": "read",
+  "question": "Using only the information within the balance sheet, how much total assets did Costco have at the end of FY2021? Answer in USD millions.",
+  "evidence": [
+   [
+    {
+     "doc_id": "costco-2021-10k",
+     "page_num": 38
+    }
+   ]
+  ],
+  "official_answer": "$59268.00",
+  "answer": [
+   [
+    "59268"
+   ]
+  ],
+  "inputs": [
+   [
+    "59268"
+   ]
+  ]
+ },
+ {
+  "id": "FB04171",
+  "type": "read",
+  "question": "Basing your judgments off of the balance sheet, what is the year end FY2018 amount of accounts payable for MGM Resorts? Answer in USD millions.",
+  "evidence": [
+   [
+    {
+     "doc_id": "mgmresorts-2018-10k",
+     "page_num": 57
+    }
+   ]
+  ],
+  "official_answer": "$303.00",
+  "answer": [
+   [
+    "303",
+    "302.6",
+    "302.58",
+    "302.578",
+    "302578 thousand",
+    "302578000"
+   ]
+  ],
+  "inputs": [
+   [
+    "302578"
+   ]
+  ]
+ },
+ {
+  "id": "FB04700",
+  "type": "read",
+  "question": "What is the FY2016 COGS for Microsoft? Please state answer in USD millions. Provide a response to the question by primarily using the statement of income.",
+  "evidence": [
+   [
+    {
+     "doc_id": "microsoft-2016-10k",
+     "page_num": 52
+    }
+   ]
+  ],
+  "official_answer": "$32780.00",
+  "answer": [
+   [
+    "32780"
+   ]
+  ],
+  "inputs": [
+   [
+    "32780"
+   ]
+  ]
+ },
+ {
+  "id": "FB03282",
+  "type": "read",
+  "question": "What is Netflix's year end FY2017 total current liabilities (in USD millions)? Base your judgments on the information provided primarily in the balance sheet.",
+  "evidence": [
+   [
+    {
+     "doc_id": "netflix-2017-10k",
+     "page_num": 45
+    }
+   ]
+  ],
+  "official_answer": "$5466.00",
+  "answer": [
+   [
+    "5466",
+    "5466.3",
+    "5466.31",
+    "5466.312",
+    "5466312 thousand",
+    "5466312000"
+   ]
+  ],
+  "inputs": [
+   [
+    "5466312"
+   ]
+  ]
+ },
+ {
+  "id": "FB03531",
+  "type": "read",
+  "question": "According to the details clearly outlined within the balance sheet, how much total current assets did Nike have at the end of FY2019? Answer in USD millions.",
+  "evidence": [
+   [
+    {
+     "doc_id": "nike-2019-10k",
+     "page_num": 54
+    }
+   ]
+  ],
+  "official_answer": "$16525.00",
+  "answer": [
+   [
+    "16525"
+   ]
+  ],
+  "inputs": [
+   [
+    "16525"
+   ]
+  ]
+ },
+ {
+  "id": "FB04980",
+  "type": "read",
+  "question": "What is the FY2021 capital expenditure amount (in USD billions) for PepsiCo? Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the statement of cash flows.",
+  "evidence": [
+   [
+    {
+     "doc_id": "pepsico-2021-10k",
+     "page_num": 63
+    }
+   ]
+  ],
+  "official_answer": "$4.60",
+  "answer": [
+   [
+    "4.6",
+    "4.60",
+    "4.63",
+    "4.625",
+    "4625 million",
+    "4625m"
+   ]
+  ],
+  "inputs": [
+   [
+    "4625"
+   ]
+  ]
+ },
+ {
+  "id": "FB07507",
+  "type": "calculate",
+  "question": "What is Adobe's year-over-year change in unadjusted operating income from FY2015 to FY2016 (in units of percents and round to one decimal place)? Give a solution to the question by using the income statement.",
+  "evidence": [
+   [
+    {
+     "doc_id": "adobe-2016-10k",
+     "page_num": 62
+    }
+   ]
+  ],
+  "official_answer": "65.4%",
+  "answer": [
+   [
+    "65.4",
+    "65.39"
+   ]
+  ],
+  "inputs": [
+   [
+    "1493602"
+   ],
+   [
+    "903095"
+   ]
+  ]
+ },
+ {
+  "id": "FB08135",
+  "type": "calculate",
+  "question": "What is Amazon's year-over-year change in revenue from FY2016 to FY2017 (in units of percents and round to one decimal place)? Calculate what was asked by utilizing the line items clearly shown in the statement of income.",
+  "evidence": [
+   [
+    {
+     "doc_id": "amazon-2017-10k",
+     "page_num": 38
+    }
+   ]
+  ],
+  "official_answer": "30.8%",
+  "answer": [
+   [
+    "30.8",
+    "30.80"
+   ]
+  ],
+  "inputs": [
+   [
+    "177866"
+   ],
+   [
+    "135987"
+   ]
+  ]
+ },
+ {
+  "id": "FB02608",
+  "type": "calculate",
+  "question": "In agreement with the information outlined in the income statement, what is the FY2015 - FY2017 3 year average net profit margin (as a %) for Best Buy? Answer in units of percents and round to one decimal place.",
+  "evidence": [
+   [
+    {
+     "doc_id": "bestbuy-2017-10k",
+     "page_num": 56
+    }
+   ]
+  ],
+  "official_answer": "2.8%",
+  "answer": [
+   [
+    "2.8",
+    "2.81"
+   ]
+  ],
+  "inputs": [
+   [
+    "1228"
+   ],
+   [
+    "897"
+   ],
+   [
+    "1233"
+   ],
+   [
+    "39403"
+   ],
+   [
+    "39528"
+   ],
+   [
+    "40339"
+   ]
+  ]
+ },
+ {
+  "id": "FB04660",
+  "type": "calculate",
+  "question": "Considering the data in the balance sheet, what is Block's (formerly known as Square) FY2016 working capital ratio? Define working capital ratio as total current assets divided by total current liabilities. Round your answer to two decimal places.",
+  "evidence": [
+   [
+    {
+     "doc_id": "block-2016-10k",
+     "page_num": 68
+    }
+   ]
+  ],
+  "official_answer": "1.73",
+  "answer": [
+   [
+    "1.73",
+    "1.734"
+   ]
+  ],
+  "inputs": [
+   [
+    "1001425"
+   ],
+   [
+    "577464"
+   ]
+  ]
+ },
+ {
+  "id": "FB03838",
+  "type": "calculate",
+  "question": "What is the FY2019 - FY2020 total revenue growth rate for Block (formerly known as Square)? Answer in units of percents and round to one decimal place. Approach the question asked by assuming the standpoint of an investment banking analyst who only has access to the statement of income.",
+  "evidence": [
+   [
+    {
+     "doc_id": "block-2020-10k",
+     "page_num": 86
+    }
+   ]
+  ],
+  "official_answer": "101.5%",
+  "answer": [
+   [
+    "101.5",
+    "101.50"
+   ]
+  ],
+  "inputs": [
+   [
+    "9497578"
+   ],
+   [
+    "4713500"
+   ]
+  ]
+ },
+ {
+  "id": "FB09724",
+  "type": "calculate",
+  "question": "What is Coca Cola's FY2021 COGS % margin? Calculate what was asked by utilizing the line items clearly shown in the income statement.",
+  "evidence": [
+   [
+    {
+     "doc_id": "cocacola-2021-10k",
+     "page_num": 62
+    }
+   ]
+  ],
+  "official_answer": "39.7%",
+  "answer": [
+   [
+    "39.7",
+    "39.73"
+   ]
+  ],
+  "inputs": [
+   [
+    "15357"
+   ],
+   [
+    "38655"
+   ]
+  ]
+ },
+ {
+  "id": "FB02981",
+  "type": "calculate",
+  "question": "Taking into account the information outlined in the income statement, what is the FY2019 - FY2021 3 year average unadjusted operating income % margin for Corning? Answer in units of percents and round to one decimal place.",
+  "evidence": [
+   [
+    {
+     "doc_id": "corning-2021-10k",
+     "page_num": 65
+    }
+   ]
+  ],
+  "official_answer": "10.3%",
+  "answer": [
+   [
+    "10.3",
+    "10.28"
+   ]
+  ],
+  "inputs": [
+   [
+    "2112"
+   ],
+   [
+    "509"
+   ],
+   [
+    "1306"
+   ],
+   [
+    "14082"
+   ],
+   [
+    "11303"
+   ],
+   [
+    "11503"
+   ]
+  ]
+ },
+ {
+  "id": "FB03471",
+  "type": "calculate",
+  "question": "By drawing conclusions from the information stated only in the statement of financial position, what is General Mills's FY2020 working capital ratio? Define working capital ratio as total current assets divided by total current liabilities. Round your answer to two decimal places.",
+  "evidence": [
+   [
+    {
+     "doc_id": "generalmills-2020-10k",
+     "page_num": 50
+    }
+   ]
+  ],
+  "official_answer": "0.68",
+  "answer": [
+   [
+    "0.68",
+    "0.684"
+   ]
+  ],
+  "inputs": [
+   [
+    "5121.3"
+   ],
+   [
+    "7491.5"
+   ]
+  ]
+ },
+ {
+  "id": "FB04854",
+  "type": "calculate",
+  "question": "According to the information provided in the statement of cash flows, what is the FY2020 free cash flow (FCF) for General Mills? FCF here is defined as: (cash from operations - capex). Answer in USD millions.",
+  "evidence": [
+   [
+    {
+     "doc_id": "generalmills-2020-10k",
+     "page_num": 52
+    }
+   ]
+  ],
+  "official_answer": "$3215.00",
+  "answer": [
+   [
+    "3215",
+    "3215.4"
+   ]
+  ],
+  "inputs": [
+   [
+    "3676.2"
+   ],
+   [
+    "460.8"
+   ]
+  ]
+ },
+ {
+  "id": "FB03031",
+  "type": "calculate",
+  "question": "What is Lockheed Martin's FY2021 net working capital? Define net working capital as total current assets less total current liabilities. Answer in USD millions. Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the balance sheet.",
+  "evidence": [
+   [
+    {
+     "doc_id": "lockheedmartin-2021-10k",
+     "page_num": 68
+    }
+   ]
+  ],
+  "official_answer": "$5818.00",
+  "answer": [
+   [
+    "5818",
+    "5818.0"
+   ]
+  ],
+  "inputs": [
+   [
+    "19815"
+   ],
+   [
+    "13997"
+   ]
+  ]
+ },
+ {
+  "id": "FB03718",
+  "type": "calculate",
+  "question": "What is Lockheed Martin's 2 year total revenue CAGR from FY2020 to FY2022 (in units of percents and round to one decimal place)? Provide a response to the question by primarily using the statement of income.",
+  "evidence": [
+   [
+    {
+     "doc_id": "lockheedmartin-2022-10k",
+     "page_num": 63
+    }
+   ]
+  ],
+  "official_answer": "0.4%",
+  "answer": [
+   [
+    "0.4",
+    "0.45"
+   ]
+  ],
+  "inputs": [
+   [
+    "65984"
+   ],
+   [
+    "65398"
+   ]
+  ]
+ },
+ {
+  "id": "FB04302",
+  "type": "calculate",
+  "question": "We need to calculate a reasonable approximation (or exact number if possible) of a financial metric. Basing your judgment by information plainly provided in the statement of income, what is Nike's three year average of cost of goods sold as a % of revenue from FY2016 to FY2018? Answer in units of percents and round to one decimal place.",
+  "evidence": [
+   [
+    {
+     "doc_id": "nike-2018-10k",
+     "page_num": 46
+    }
+   ]
+  ],
+  "official_answer": "55.1%",
+  "answer": [
+   [
+    "55.1",
+    "55.11"
+   ]
+  ],
+  "inputs": [
+   [
+    "20441"
+   ],
+   [
+    "19038"
+   ],
+   [
+    "17405"
+   ],
+   [
+    "36397"
+   ],
+   [
+    "34350"
+   ],
+   [
+    "32376"
+   ]
+  ]
+ },
+ {
+  "id": "FB04784",
+  "type": "calculate",
+  "question": "Based on the information provided primarily in the statement of income, what is the FY2018 - FY2019 change in unadjusted operating income % margin for Walmart? Answer in units of percents and round to one decimal place.",
+  "evidence": [
+   [
+    {
+     "doc_id": "walmart-2019-10k",
+     "page_num": 48
+    }
+   ]
+  ],
+  "official_answer": "0.2%",
+  "answer": [
+   [
+    "0.2",
+    "0.18"
+   ]
+  ],
+  "inputs": [
+   [
+    "21957"
+   ],
+   [
+    "20437"
+   ],
+   [
+    "514405"
+   ],
+   [
+    "500343"
+   ]
+  ]
+ }
+]

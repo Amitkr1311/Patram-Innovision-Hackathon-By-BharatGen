@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 4,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nSTATEMENT OF CHANGES IN EQUITY AS AT MARCH 31, 2026\n\n(A) Equity Share Capital\n\n(Rs. In lakhs)\n\n| Equity Share Capital | Amount |\n|---|---|\n| Balance as at January 09, 2024 | - |\n| Changes in equity share capital during the period | 100.00 |\n| Balance as at March 31, 2025 | 100.00 |\n| Balance as at April 01, 2025 | 100.00 |\n| Changes in equity share capital during the period | - |\n| Balance as at March 31, 2026 | 100.00 |\n\n(B) Other Equity\n\n(Rs. In lakhs)\n\n| Retained Earnings | Amount |\n|---|---|\n| Balance as at January 09, 2024 | - |\n| Profit/(Loss) for the period | (652.60) |\n| Other Comprehensive Income | (16.67) |\n| Balance as at March 31, 2025 | (669.26) |\n| Balance as at April 01, 2025 | (669.26) |\n| Profit/(Loss) for the period | 151.60 |\n| Other Comprehensive Income | (22.47) |\n| Balance as at March 31, 2026 | (540.14) |\n\nThe above statement of changes in equity should be read in conjunction with the accompanying notes.\n\nThis is the statement of changes in equity referred to our report of even date attached\n\nFor GOKHALE & SATHE\nChartered Accountants\nFirm Reg. No : 103264W\n\nAtul Kale\nPartner\nMembership Number: 109947\n\nPlace: Mumbai\nDate: April 27, 2026\n\nFor and on behalf of the Board of Directors\n\nSonali Karnik\nManaging Director & CEO\nDIN: 11327554\n\nAnkit Sharma\nDirector\nDIN: 10496270\n\nPlace: Mumbai\nDate: April 27, 2026\n\nPlace: Mumbai\nDate: April 27, 2026\n\nNSE Administration And Supervision Limited\nMumbai",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0004.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "3aad25919de65daee52b5d123e4ed33e2bb1d7c3eea3e42dda795e580c531e41",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 469,
+    "seconds": 43.22
+  }
+}

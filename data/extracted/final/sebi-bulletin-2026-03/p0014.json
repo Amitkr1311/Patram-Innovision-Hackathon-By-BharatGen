@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 14,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n## PERFORMANCE REVIEW: INDIA AND GLOBAL MARKETS\n\n- **Structural Recalibration of India's National Accounts:** Ministry of Statistics and Programme Implementation (MoSPI) released a pivotal update regarding India's economic framework by transitioning to a **new base year (2022–23)** for National Accounts Estimates, replacing the decade old 2011–12 series.\n- This shift from the 2011–12 series ensures that National Accounts reflect a \"post-pandemic normal,\" utilizing enriched datasets and refined deflator practices, while addressing concerns flagged by the IMF and thereby enhancing credibility. Moreover, it is expected to improve estimation of unorganized sectors, by aligning production and expenditure data to provide a more realistic and holistic view of the domestic economic activity.\n- India continues to outpace expectations, with Q3FY26 GDP growth reaching 7.8 per cent YoY, significantly exceeding the earlier estimates. This growth is underpinned by broad-based strength in manufacturing, services, and domestic investment.\n- While the new series has sharply lowered FY24 real GDP growth to 7.2 per cent, the outlook for FY25 and FY26 has been revised up to 7.1 per cent and 7.6 per cent, respectively. Nominal GDP for FY26 is now estimated at ₹345 lakh crore, 3.3 per cent lower than the old series.\n\n### Chart 14: Annual GDP Estimates (in ₹ lakh crore) along with YoY Growth rates in Constant Prices\n\n| | 2022-23 | 2023-24 | 2024-25 (FRE) | 2025-26 (SAE) |\n|---|---|---|---|---|\n| ₹ 400 | | | | |\n| ₹ 300 | | | | |\n| ₹ 200 | | | | |\n| ₹ 100 | | | | |\n| ₹ 0 | | | | |\n\nSource: MosPI; FRE: First Revised Estimate; SAE: Second Advance Estimate\n\n14",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "012963aaeb42ea94d57db016f30d06622b21f3f17219be0be25fed1c94e7645c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 427,
+    "seconds": 0.04
+  }
+}

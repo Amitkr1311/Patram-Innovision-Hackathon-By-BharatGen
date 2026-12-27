@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 1,
+  "markdown_text": "# CHAPTER\n# 3\n# PRIMARY MARKETS\n\nPrimary market is built on a foundation of public trust, providing a transparent and regulated environment for companies to raise capital and for investors to grow their wealth. It ensures that the entire process of capital formation is rooted in the core values of investor protection, informed decision-making and fair disclosures. By effectively bridging the gap between idle savings and productive investments in equity and debt, a well-functioning primary market serves as a catalyst for national growth. Reflecting this robustness, the total resource mobilization from primary markets stood at ₹13.6 lakh crore in 2025-26. Although this represents a 4.4 per cent moderation from the preceding year, the underlying activity underscores the continued depth and maturity of India's primary markets (Chart 3.1).\n\nThe following sections provide various policy measures taken by SEBI during 2025-26 to further refine the primary market landscape, alongside a review of market trends that highlight its robustness.\n\n## 3.1 EQUITY MARKET\n\nIn a year marked by global headwinds and domestic volatility, India's primary equity markets demonstrated remarkable resilience, scaling a new peak in capital mobilisation. Total fundraising through IPOs, FPOs, and rights issues reached ₹2.3 lakh crore, a 11.7 per cent increase over the preceding year. This momentum was fuelled by strong macroeconomic fundamentals and deepening retail participation, which effectively cushioned the impact of geopolitical shifts and FPI outflows. To support this momentum, SEBI streamlined capital raising processes and introduced measures to further bolster market trust. The following section outlines the key developmental and regulatory policies implemented by SEBI to foster the primary equity markets during 2025-26:\n\n### 3.1.1 Policy Developments\n\nA. **Special measures to facilitate voluntary delisting:** SEBI has eased voluntary delisting norms for Public Sector Undertakings (PSUs) where the government and/or other PSUs hold 90 per cent or more of the shares (Box 3.1).\n\nB. **Startup IPO and reverse flipping reforms:** To facilitate the reverse flipping of startups relocating back to India, IPO norms regarding holding periods, promoter contributions, and employee stock options has been relaxed. The one-year pre-IPO holding period exemption for OFS was extended to equity shares derived from compulsorily convertible securities (CCS) acquired via approved restructuring schemes. Additionally, entities such as AIFs, FVCIs, scheduled commercial banks, and insurance companies, were permitted to contribute toward the minimum promoter contribution using\n\nChart 3.1: Trends in Fund Mobilisation through Equity and Debt (₹crore)\n\n| Funds Raised (₹crore) | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|---|---|\n| Equity-Public | 1,000,000 | 1,000,000 | 1,000,000 | 1,000,000 | 1,000,000 |\n| Equity- Private | 1,000,000 | 1,000,000 | 1,000,000 | 1,000,000 | 1,000,000 |\n| Debt-Private | 7,000,000 | 7,000,000 | 7,000,000 | 7,000,000 | 7,000,000 |\n| Debt-Public | 1,000,000 | 1,000,000 | 1,000,000 | 1,000,000 | 1,000,000 |\n\nNote: Note: Equity-Public includes IPO, FPO and Rights issue.\nSource: BSE and NSE\n\n26",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0001.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "ed07fde0bfeba8e3cfe6909821b4fdfc19307a433593a377a967d97d250d85b5",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 787,
+    "seconds": 70.24
+  }
+}

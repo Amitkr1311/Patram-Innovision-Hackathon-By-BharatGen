@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 45,
+  "markdown_text": "28 # Earning per Share\nBasic earnings per share are computed by dividing profit or loss attributable to equity shareholders of the Company by the weighted average number of equity shares outstanding during the year. The Company did not have any potentially dilutive securities in any of the periods presented. Consequently, the basic and diluted earning per share of the company remain the same.\n\n## Earning per Share\n\n| Particulars | For the year ended 31.03.2026 | For the year ended 31.03.2025 |\n|---|---|---|\n| Profit/ (Loss) for the year ended (Rs. in Lakhs) | 314.23 | (1,398.44) |\n| Weighted average number of equity shares used as the denominator in calculating basic earnings per share | 5,21,20,000 | 3,30,79,452 |\n| Earnings per equity share (Basic) | 0.60 | (4.23) |\n| Earnings per equity share (Diluted) | 0.60 | (4.23) |\n| Profit/ (Loss) for the year ended (Rs. in Lakhs) | (3.98) | (232.99) |\n| Weighted average number of equity shares used as the denominator in calculating basic earnings per share | 5,21,20,000 | 3,30,79,452 |\n| Earnings per equity share (Basic) | (0.01) | (0.70) |\n| Earnings per equity share (Diluted) | (0.01) | (0.70) |\n| Profit/ (Loss) for the year ended (Rs. in Lakhs) | 310.25 | (1,631.43) |\n| Weighted average number of equity shares used as the denominator in calculating basic earnings per share | 5,21,20,000 | 3,30,79,452 |\n| Earnings per equity share (Basic) | 0.60 | (4.93) |\n| Earnings per equity share (Diluted) | 0.60 | (4.93) |\n\nOn September 13, 2024, the Company had issued 4,21,20,000 Compulsorily Convertible Preference Shares (CCPS) of Rs. 10 each at Rs. 10 per share for a consideration of Rs. 4212.00 lakhs. The said CCPS are convertible into equity in the ratio of 1:1. Since these are mandatorily convertible instrument is included in the calculation of basic & diluted Earning Per Share from the date of allotment of these CCPS.\n\n29 Disclosure under Indian Accounting Standard 19 (Ind As 19) on Employee Benefit as notified under Rule 3 of the Companies (Indian Accounting Standards) Rules, 2015 and Companies (Indian Accounting Standards) Amendment Rules, 2016.\n\n## i) Defined Benefit Plan :\n\na) Provident Fund: Company has contributed Rs. 37.41 lakhs towards Provident Fund during the year ended March 31, 2026 to Employee Provident Fund Organisation. (March 31, 2025 : Rs. 35.63 lakhs)\nb) National Pension Scheme: Company has contributed Rs. 4.41 lakhs towards National Pension Scheme Fund during the year ended March 31, 2026 to National Pension System Trust. (March 31, 2025 : Rs. 3.90 lakhs)\nc) Gratuity: The company provides for gratuity for employees as per Payment of Gratuity Act, 1972. Employees who are in continuous service for a period of 5 years are eligible for gratuity, The amount of Gratuity is payable on retirement/termination of the employee's last drawn basic salary per month multiplied for the number of years of service. The gratuity plan is a non funded plan and the company makes provision on the basis of Actuarial Valuation.",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0045.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "69f6ddc751c49f680fe0514dc3fbe7c8e1962946da500537a68c8dad7131001a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 829,
+    "seconds": 74.48
+  }
+}

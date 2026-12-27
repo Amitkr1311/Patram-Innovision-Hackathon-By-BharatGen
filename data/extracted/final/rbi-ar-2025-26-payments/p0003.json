@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 3,
+  "markdown_text": "PAYMENT AND SETTLEMENT SYSTEMS AND\nINFORMATION TECHNOLOGY\n\n*Digital Payments*\n\nIX.6 During 2025-26, transactions processed through the Real Time Gross Settlement (RTGS) system increased by 15.7 per cent in volume terms and 12.9 per cent in value terms. Retail payment transactions recorded an increase of 26.8 per cent in volume terms and 14 per cent in value terms during the year (Table IX.1).\n\nIX.7 UPI continued to account for the largest share in retail payments, contributing nearly 86 per cent of total retail payment transactions during the year. UPI transactions increased by 30 per cent in volume terms and 20.6 per cent in value terms.\n\n*Authorisation of Payment Systems*\n\nIX.8 During the year, the Reserve Bank accorded authorisation to 23 non-bank Payment Aggregators (PAs), four non-bank prepaid payment instrument (PPI) issuers, and one Interoperable Mobile and Net Banking operator (Table IX.2).\n\n## Agenda for 2025-26\n\nIX.9 For 2025-26, the Department had outlined the following objectives:\n\n- To assess evolving trends, adoption patterns and user preferences in India's digital payments ecosystem through a nationwide 'Survey on Usage of Digital Payments' with a view to supporting evidence-based policy making (Paragraph IX.10);\n- To strengthen safeguards against digital payment frauds by establishing a Digital Payment Intelligence Platform (DPIP), leveraging advanced technologies for real-time identification of suspicious transactions (Paragraph IX.11);\n\n### Table IX.2: Authorisation of Payment System Operators (PSOs) [end-March]\n\n| Entity | 2025 | 2026 |\n|---|---|---|\n| 1 | 2 | 3 |\n| **A. Non-Banks - Authorised** | | |\n| PPI Issuers§ | 48 | 50 |\n| Payment Aggregators^#§ | 51 | 68 |\n| WLA Operators | 5 | 5 |\n| Instant Money Transfer Service Provider | 1 | 1 |\n| BBPCU | 1 | 1 |\n| BBPOUs | 10 | 10 |\n| TReDS Platform Operators | 5 | 5 |\n| MTSS Operators | 7 | 7 |\n| Card Networks | 5 | 5 |\n| ATM Networks | 2 | 2 |\n| Financial Market Infrastructure | 1 | 1 |\n| Central Counterparties | 1 | 1 |\n| Retail Payments Organisation | 1 | 1 |\n| Interoperable Mobile and Net Banking | - | 1 |\n| **B. Banks - Approved** | | |\n| PPI Issuers | 63 | 63 |\n| BBPOUs | 46 | 46 |\n| ATM Networks | 3 | 3 |\n\n§: One entity surrendered its certificate of authorisation and one entity is under process of voluntary surrender of its certificate of authorisation during the period.\n^: One entity surrendered its certificate of authorisation during the period.\n#: The categories of PAs- Online, PAs- Cross-Border and PAs- Physical have been shown cumulatively as PAs as defined in Master Direction on Regulation of Payment Aggregator dated September 15, 2025.\n**Note:** PSOs comprise PPI issuers, Payment Aggregators (PA)- cross-border, Money Transfer (in-bound only) Service Schemes (MTSS), White Label ATM (WLA) operators, Trade Receivables Discounting System (TReDS) platforms, Automated Teller Machine (ATM) networks, Instant Money Transfer Service Providers, Card Networks, *Bharat Bill Payment Central Unit* (BBPCU), *Bharat Bill Payment Operating Units* (BBPOUs), Central Counterparty (CCP) and Interoperable Mobile and Net Banking operator, besides the CCIL (The Clearing Corporation of India limited) and the National Payments Corporation of India (NPCI).\n**Source:** RBI.\n\n- To frame Payments Vision 2028, building on the achievements of earlier vision documents and providing further impetus to the digital payments' ecosystem (Paragraph IX.12); and\n\n129",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0003.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "6fe5e7dec94c3ebb634429203cbe0bd6ca23b1dd40bc6e65cbfe909f0bfa169e",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 876,
+    "seconds": 0.04
+  }
+}

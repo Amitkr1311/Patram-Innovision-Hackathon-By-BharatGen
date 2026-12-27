@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 10,
+  "markdown_text": "Chapter 3 » Primary Markets\n\nF. Reporting timelines for NCS Issuers: The reporting framework for issuers of NCS was streamlined to ensure debenture trustees received timely information for protecting investor interests and monitoring security cover. Issuers were required to submit security cover certificates, pledged security values, and debt service reserve account values quarterly within 60 days, or 75 days for the final quarter. Personal guarantors' net worth certificates were mandated half-yearly within 60 days, while corporate guarantors' audited financials or valuations were due annually within 60 days of the financial year's end. Furthermore, asset valuations and title search reports for immovable or movable assets had to be submitted every three years within 60 days from the end of the financial year.\n\nG. Periodic disclosure requirements for Securitised Debt Instruments: To enhance transparency and provide investors with periodic, granular data regarding the quality and performance of underlying assets, trustees of Special Purpose Distinct Entities (SPDEs) were mandated to submit specific disclosures on a half-yearly basis to both the Board and designated stock exchanges. This regulatory shift aligned disclosure norms with banking standards, forcing originators to deliver audited quarterly data to trustees and necessitating annual credit rating reviews to strictly protect investor interests through heightened asset oversight.\n\n### 3.2.2 Market Activity and Trends Observed\n\nA. Corporate Bonds: Despite a consistent upward trend since 2021-22, the total funds mobilized through debt issuances declined by 8.4 per cent to ₹9,11,078 crore during 2025-26 (Chart 3.6 and Table 3.7). The market remained skewed toward private placements, which accounted for 98.8 per cent of the total funds mobilized. While resource mobilization through public issuances increased by 39.2 per cent to ₹11,343 crore.\n\nDuring 2025-26, ₹11,343 crore was raised through 43 public issues, comprising 40 issues from the financial sector and three from the\n\nChart 3.6: Resource Mobilisation through Debt Issues\n\n| Category | 2024-25 No. of Issues | 2024-25 Amount (₹crore) | 2025-26 No. of Issues | 2025-26 Amount (₹crore) |\n|---|---|---|---|---|\n| Public Issues# | 43 | 8,149 | 43 | 11,343 |\n| Private Placement*, of which | 1,659 | 9,86,735 | 1,924 | 8,99,736 |\n| EBP Issues | 1,347 | 9,52,521 | 1,602 | 8,60,614 |\n| Total | 1,702 | 9,94,884 | 1,967 | 9,11,078 |\n\nNotes: i. #Data for public debt issues has been taken on the basis of final post issuance reports received.\nii. *Listed issues; EBP - Electronic Book Provider issues included in the total.\nSource: BSE and NSE.\n\nTable 3.7: Resource Mobilization through Debt Issues\n\n| Category | 2024-25 No. of Issues | 2024-25 Amount (₹crore) | 2025-26 No. of Issues | 2025-26 Amount (₹crore) |\n|---|---|---|---|---|\n| Public Issues# | 43 | 8,149 | 43 | 11,343 |\n| Private Placement*, of which | 1,659 | 9,86,735 | 1,924 | 8,99,736 |\n| EBP Issues | 1,347 | 9,52,521 | 1,602 | 8,60,614 |\n| Total | 1,702 | 9,94,884 | 1,967 | 9,11,078 |\n\nNotes: i. #Data for public debt issues has been taken on the basis of final post issuance reports received.\nii. *Listed issues; EBP - Electronic Book Provider issues included in the total.\nSource: BSE and NSE.\n\n35",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "1d9124a56e2b8eefe9ca9d38ae89c9191ec44c12e7e925495b382a9989b3c9ab",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 885,
+    "seconds": 79.3
+  }
+}

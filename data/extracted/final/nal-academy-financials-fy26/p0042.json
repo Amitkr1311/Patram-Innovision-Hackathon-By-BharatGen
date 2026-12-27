@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 42,
+  "markdown_text": "23 a) Income taxes\n\n| Particulars | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Income tax expense | | |\n| Current Tax | | |\n| Current tax expense continuing Operation | 305.14 | 82.06 |\n| Short /(Excess) provision for previous years | 0.43 | 3.96 |\n| Current tax expense Discontinuing Operation | (1.34) | (78.36) |\n| Total | 304.23 | 7.66 |\n| Deferred Tax | | |\n| Decrease / (increase) in deferred tax assets | 111.43 | (49.69) |\n| (Decrease) / increase in deferred tax liabilities | 222.57 | 21.49 |\n| Total deferred tax expense/ (benefit) | 334.00 | (28.20) |\n| Total Income tax expenses | 638.23 | (20.54) |\n\n| OCI section | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Related to items recognised in OCI during the year: | | |\n| Re-measurement of the defined benefit (liability)/assets | - | 1.73 |\n| Income Tax charged to other comprehensive income | - | 1.73 |\n\nb) Reconciliation of tax expense and the accounting profit multiplied by India's tax rate:\n\n| Particulars | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Profit from Continuing Operation before income tax expense | 953.80 | (1,340.61) |\n| Profit from Discontinuing Operation before income tax expense | (5.32) | (311.35) |\n| | 948.48 | (1,651.96) |\n| Tax rate (%) | 25.168% | 25.168% |\n| Tax at the Indian Tax Rate | 238.71 | (415.77) |\n| Tax effect of amounts which are not deductible (taxable) in calculating taxable income | | |\n| Stamp Duty & Registration fees | 3.59 | 3.92 |\n| (Profit) / Loss on sale of investments taxed at other than Statutory rate | - | 6.14 |\n| Tax for earlier year | 0.43 | 3.96 |\n| Finance cost - dividend on Prefrence shares | 350.94 | 350.94 |\n| Finance Cost (EIR 7% CCPS) | 37.59 | 21.69 |\n| Lower Capital Gain Tax on sale of Subsidiary | (161.58) | - |\n| Expenditure disallowance under Income Tax | 54.90 | 0.36 |\n| Impact on Employees Related Provision | 112.35 | - |\n| Others | 1.30 | 8.21 |\n| Income Tax Expense | 638.23 | (20.54) |\n| c) Deferred tax liabilities (net) | | |\n| The balance comprises temporary differences attributable to: | | |\n| Particulars | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n| Provision for doubtful debt | 5.92 | 53.56 |\n| Provision for leave encashment and Gratuity | - | 70.56 |\n| Others | 0.63 | (6.14) |\n| Total deferred tax assets (a) | 6.55 | 117.98 |\n| Deferred income tax liabilities | | |\n| Property, plant and equipment | (0.27) | (9.70) |\n| Financial Assets at Fair Value through profit and Loss | 241.37 | 28.23 |\n| Others | - | - |\n| Total deferred tax liabilities (b) | 241.10 | 18.53 |\n| Net Deferred Tax Assets / (Liabilities) (a)-(b) | (234.55) | 99.46 |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0042.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "53e27433ea4fce5ef05fd72aa93d51a5a69c92c2590437922b0098979704f1e4",
+    "max_new_tokens": 8192,
+    "input_tokens": 6305,
+    "output_tokens": 970,
+    "seconds": 89.0
+  }
+}

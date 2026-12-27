@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 9,
+  "markdown_text": "Annual Report 2025-26\n\nKey policy initiatives implemented by SEBI during 2025-26 to foster and develop the corporate debt market are detailed below:\n\n## 3.2.1 Policy Developments\n\n**A. Streamlining Cash Flow Disclosure:** The Request for Quote platform (RFQ) framework was reviewed and the yield-to-price computation for non-convertible securities (NCS) was streamlined by using scheduled due dates instead of actual payment dates. Further, issuers were mandated to submit a detailed interest/dividend/redemption cash flow schedule to the centralised database upon ISIN activation.\n\n**B. Enhancing utility of EBP Platform:** To enhance the efficacy and utility of private debt placements, the provisions related to the Electronic Book Provider (EBP) platform were revised as follows:\n\ni. Mandatory EBP threshold was reduced from ₹50 crore to ₹20 crore.\nii. Private placements of securitised debt instruments, REITs, SM REITs and InvITs were permitted on the EBP platform.\niii. Anchor investor portion was enhanced based on credit rating of the instrument.\niv. Submission timelines for placement memoranda was reduced for first-time issuers.\nv. Disclosure requirements were strengthened related to green shoe option.\nvi. Disclosures by EBP on their website upon completion of the issue were enhanced.\nvii. Allotment on pro-rata basis was permitted, where two or more bids were received at the same cut-off coupon/price/spread.\n\n**C. Permitting debt issuers to offer incentives in public issues:** To encourage broader participation of certain categories of investors and provide a significant fillip to public issuances in the debt market, issuers were permitted to provide incentives such as additional interest or price discounts to specific retail investor categories, including senior citizens, women, and defence personnel, to boost participation in the corporate debt market. These financial benefits are restricted to initial allottees and cease upon any transfer or transmission of the securities.\n\n**D. Framework for independent review of green debt securities:** Green debt securities framework was revised by aligning third-party reviewer requirements with broader ESG debt instrument norms to prevent greenwashing. The updated mandate required issuers to appoint independent external reviewers, including SEBI-registered ESG rating providers, to certify that all issuances met regulatory definitions, project eligibility criteria, and disclosure standards. To ensure impartiality, these expert reviewers operated completely independent of the issuer's management and under conflict-free remuneration structures, while issuers disclosed the exact scope of this certification within their official offer documents.\n\n**E. Transfer of unclaimed amount to the IEPF:** SEBI (LODR) Regulations were amended, to align the timelines for transferring unclaimed interest and principal on listed NCS with Section 125 of the Companies Act and the Investor Education and Protection Fund (IEPF) Rules. Earlier, the Companies Act mandated transfers seven years after maturity, while LODR regulations required transfers seven years after the funds entered an escrow account. The amendment resolved this discrepancy by synchronizing both frameworks, mandating all listed entities to transfer unclaimed amounts to the IEPF only after seven years from the actual date of maturity of the security.\n\n34",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "2fe4d03fdbe54e3c8d8d0fd1d956f0cf5ec299892066d8a125501d0777697ece",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 651,
+    "seconds": 58.49
+  }
+}

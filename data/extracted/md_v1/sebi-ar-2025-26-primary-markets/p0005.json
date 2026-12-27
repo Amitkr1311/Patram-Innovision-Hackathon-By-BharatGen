@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 5,
+  "markdown_text": "Annual Report 2025-26\n\nTable 3.1: Resource Mobilisation through Public and Rights Issues\n\n| Particulars | 2024-25 No. | 2024-25 Amount (₹ crore) | 2025-26 No. | 2025-26 Amount (₹ crore) | Percentage Share in Total Amount Raised 2024-25 | Percentage Share in Total Amount Raised 2025-26 |\n|---|---|---|---|---|---|---|\n| 1) Public Issues, of which | 322 | 1,90,478 | 367 | 1,88,704 | 90.6 | 80.3 |\n| A) IPOs of which | 320 | 1,72,328 | 366 | 1,88,616 | 82.0 | 80.3 |\n| a) Only OFS Issue | 15 | 58,994 | 19 | 50,849 | 28.1 | 21.6 |\n| b) Only Fresh Issue | 215 | 22,108 | 214 | 21,866 | 10.5 | 9.3 |\n| c) Both (OFS + Fresh Issue) | 90 | 91,226 | 133 | 1,15,901 | 43.4 | 49.3 |\n| Breakup of Both (OFS + Fresh Issue) | | | | | | |\n| OFS component | - | 46,630 | - | 57,735 | 22.2 | 24.6 |\n| Fresh capital component | - | 44,596 | - | 58,166 | 21.2 | 24.8 |\n| B) FPOs | 2 | 18,150 | 1 | 88 | 8.6 | 0.04 |\n| 2) Rights Issues | 142 | 19,712 | 139 | 46,168 | 9.4 | 19.7 |\n| Total (1+2) | 464 | 2,10,190 | 506 | 2,34,872 | 100 | 100 |\n\nNote: The data is inclusive of amount raised on the SME platform.\nSource: BSE and NSE\n\n2011 and December 2025, highlighting trends in fresh capital raising and OFS (Box 3.2).\n\ni. Sector-wise resource mobilisation: During 2025-26, of the 506 issues that accessed\n\n## Box 3.2: IPO: Trends in Fresh Issue/OFS\n\n### Background\n\nOver the past decade, India's IPO market has matured into a vibrant ecosystem that enables companies to finance growth through fresh capital, and offers a transparent avenue for orderly shareholder exits via OFS.\n\nAn analysis of the IPO activity of the companies listed on Indian stock exchanges between April 2011 and December 2025, captured the trends of fresh capital raising and OFS across 543 mainboard IPOs and 1,391 SME IPOs. These IPOs mobilized ₹7.9 lakh crore during the said period, out of which ₹2.9 lakh crore (37 per cent of the total) were fresh proceeds while ₹5 lakh crore (63 per cent) went to selling shareholders (OFS).\n\nFurther, the analysis also covered utilization of net IPO proceeds (as disclosed in the offer documents) for 1,620 IPOs during the period, revealing the trends in intended deployment of the capital mobilized.\n\n### Trends of Fresh Issue/OFS in IPOs\n\ni. For Mainboard IPOs, proportion of OFS rose from sub-50 per cent levels (2011-2015) to consistently above 60 per cent from 2016 onwards. OFS reached peak of 87 per cent in 2020 and remained very high during 2018-2022. Recent years show a relative decline in OFS share, indicating a partial shift towards fresh capital raising.\n\nii. Across almost all years, larger IPOs consistently exhibit higher OFS proportions. The ₹1000+ crore segment shows persistently high OFS, generally in the 60-90 per cent range from 2016 onwards.\n\niii. The share of 'OFS-Dominant' main board IPOs (having OFS proportion above 70 per cent) has declined significantly from over a half during 2017-2021 to about one-fourth in recent years, indicating a shift towards more balanced, capital formation oriented IPO structures.\n\niv. SME IPOs remained predominantly fresh-issue, with OFS generally remaining in the range of 0 to 27 per cent.\n\n### India consistently exhibits the higher OFS proportion\n\nAcross almost all years since 2013, India's OFS share dominated other markets, often exceeding 50 per cent of total IPO size. In contrast, as per the data available in Bloomberg, IPOs of China and Hong Kong showed negligible OFS share (0-4 per cent), while US (ranging from 6-29 per cent) and South Korea (7-49 per cent) issues recorded moderate and cyclical OFS usage.\n\n30",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e4b2341c577ad007b1b7e7922ccf77a4e46bea119bb97b311a63c9059c6024ae",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1078,
+    "seconds": 95.73
+  }
+}

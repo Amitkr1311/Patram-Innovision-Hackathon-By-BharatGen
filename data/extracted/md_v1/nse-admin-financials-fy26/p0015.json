@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 15,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\n8 Cash and cash equivalents\nBalances with banks : in current account\nTotal\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | 230.60 | 78.26 |\n| | 230.60 | 78.26 |\n\n9 Other financial assets ( Non Current)\nBank deposits with more than 12 months maturity\n- with original maturity of less than 12 months\n- with original maturity of more than 12 months\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | - | 29.22 |\n| | 29.22 | 29.22 |\n\nOthers\nInterest accrued on bank deposits\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | 3.33 | 1.56 |\n| | 32.55 | 30.78 |\n\n10 Equity share capital\nAuthorised\n1,50,00,000 Equity Shares of ₹ 10 each.\nTotal\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | 1,500.00 | 1,500.00 |\n| | 1,500.00 | 1,500.00 |\n\nIssued, Subscribed and Fully Paid-up\n10,00,000 Equity Shares of ₹ 10 each.\nTotal\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | 100.00 | 100.00 |\n| | 100.00 | 100.00 |\n\nTerms and rights attached to equity shares\nThe Company has only one class of equity shares having a par value of Rs. 10 per share. They entitle the holder to participate in dividends. In the event of liquidation of the Company, the holders of equity shares will be entitled to receive remaining assets of the Company, after distribution of all preferential amounts. The distribution will be in proportion to the number of equity shares held by the shareholders.\n\nReconciliation of number of shares\n\n| Particulars | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | Number of Shares | Number of Shares |\n| At the beginning of the year/period (Face value Rs.10/- each) | 10,00,000 | - |\n| Changes in equity share capital during the year | - | 10,00,000 |\n| At the end of the year | 10,00,000 | 10,00,000 |",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "902ef3b2d6de01b3d5eea1ea13d977dd7c7915ae987464c49c33da5cc079ba9d",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 639,
+    "seconds": 58.04
+  }
+}

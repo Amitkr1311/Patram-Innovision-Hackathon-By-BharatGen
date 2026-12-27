@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 11,
+  "markdown_text": "PAYMENT AND SETTLEMENT SYSTEMS AND\nINFORMATION TECHNOLOGY\n\nfrauds, it is planned to have an exclusive internet domain, viz., ‘.fin.in’ for other non-bank entities in the financial sector. This initiative will further enhance the resilience and trust of digital financial services offered by entities across the broader financial sector.\n\n## Reserve Bank Information Technology Private Ltd. (ReBIT)\n\nIX.37 ReBIT expanded its institutional strength to over 1,200 professionals, enhancing its enterprise-scale capability to deliver secure, resilient and future ready applications for the Reserve Bank. In September 2025, it also published three global standards and best practices handbooks covering enterprise architecture, AI/ML and cybersecurity.\n\n### RBI Enterprise Platform\n\nIX.38 ReBIT played a pivotal role in designing, developing and deploying the enterprise platform at the Reserve Bank’s data centres, delivering mission-critical applications for diverse stakeholders. Major projects undertaken during the year include upgradations to PRAVAAH⁶, Samanvay (a meeting management solution under the lead bank scheme), and DICGC’s⁷ website with an AI-enabled FAQ⁸ chatbot.\n\n### Cybersecurity\n\nIX.39 In cybersecurity, ReBIT strengthened the security posture by deploying advanced threat-hunting platforms at the Reserve Bank’s security operations centre and ensuring adherence to secure software development lifecycle practices for all applications under development.\n\n### System Audit\n\nIX.40 ReBIT continued to support the Reserve Bank in conducting IT and cybersecurity examinations of regulated entities, facilitating IT and thematic examinations, quick cybersecurity spot assessments, compliance evaluations and system audit assessments.\n\n### Agenda for 2026-27\n\nIX.41 As part of the next year’s agenda, ReBIT will support DIT in operationalising the next-generation core banking solution (e-Kuber 3.0), rolling out additional applications on the enterprise platform and advancing new computerisation initiatives pertaining to various departments of the Reserve Bank. These initiatives will enhance scalability, operational efficiency and technological resilience, aligning with the Reserve Bank’s strategic roadmap for consolidation and modernising IT infrastructure.\n\n## Indian Financial Technology and Allied Services (IFTAS)\n\nIX.42 IFTAS continued to play a pivotal role in driving digital transformation across India’s financial infrastructure. Through strategic initiatives and technological modernisation, IFTAS strengthened core payment systems, ensured uninterrupted and secure financial services and laid the foundation for a secure, scalable, and future-ready financial ecosystem.\n\n⁶ Platform for Regulatory Application, Validation And AuthHorisation (a centralised web-based portal for submission of applications to the Reserve Bank for seeking authorisation, licenses or regulatory approvals).\n\n⁷ Deposit Insurance and Credit Guarantee Corporation.\n\n⁸ Frequently Asked Questions.\n\n137",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0011.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "57ed40ee984454a82c91f1d022507a2bf15212f5f8f01af6b3dcc985df067bbf",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 544,
+    "seconds": 0.04
+  }
+}

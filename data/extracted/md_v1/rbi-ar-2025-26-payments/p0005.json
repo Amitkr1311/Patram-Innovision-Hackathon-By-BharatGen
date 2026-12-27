@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 5,
+  "markdown_text": "PAYMENT AND SETTLEMENT SYSTEMS AND\nINFORMATION TECHNOLOGY\n\nfrom the public were examined, and circular was issued on April 9, 2026.\n\n## Major Developments\n\n*Due Diligence of AePS Touchpoint Operators*\n\nIX.14 To enhance the robustness of AePS, directions were issued for streamlining the process for onboarding of AePS touchpoint operators (ATO) and strengthening risk management by the acquiring bank.\n\n*Master Direction on Regulation of Payment Aggregator (PA)*\n\nIX.15 The Master Direction on regulation of payment aggregators rationalised the categorisation of payment aggregators and prescribed enhanced due diligence norms for merchants. With this direction, all payment aggregation activities - online, physical, and cross-border - were brought under the regulatory ambit.\n\n*Directions on Framework on Authentication Mechanism for Digital Payment Transactions*\n\nIX.16 The directions were issued to encourage adoption of new authentication factors based on technological advancements. The directions also mandate validation of additional factor authentication (AFA) by card issuers in cross-border card-not-present transactions, whenever requested by overseas merchants or acquirers.\n\n*Continuous Clearing and Settlement on Realisation in Cheque Truncation System (CTS)*\n\nIX.17 Continuous clearing and settlement on realisation were implemented in CTS with Phase 1 going live on October 4, 2025. The initiative aims to expedite cheque clearing and reduce settlement risks by enabling continuous processing and faster credit to customer accounts. Under this, cheques are scanned, presented, and passed on a continuous basis during the presentation and confirmation sessions, instead of the batch processing approach followed earlier. Cheques that are positively confirmed or deemed approved are included for settlement, while negatively confirmed (dishonoured) cheques are not. Banks are required to credit customer accounts within one hour of settlement.\n\n*Formation of Payment Regulatory Board (PRB)*\n\nIX.18 Amendments to Section 3 of the Payment and Settlement Systems Act, 2007 (PSS Act, 2007) carried out *vide* the Finance Act, 2017, came into effect from May 9, 2025, with issuance of Gazette notification dated May 6, 2025, by Department of Financial Services (DFS), Government of India. Consequently, the erstwhile Board for Regulation and Supervision of Payment and Settlement Systems (BPSS), a committee of the Central Board of the Reserve Bank of India, has been replaced with the Payments Regulatory Board (PRB) from May 9, 2025.\n\nIX.19 The first meeting of PRB was held on January 5, 2026 in Mumbai under the Chairmanship of Shri Sanjay Malhotra, Governor, with members of the Board, *viz.*, Shri S. Krishnan, Secretary, Ministry of Electronics and Information Technology, Shri Nagaraju Maddirala, Secretary, Department of Financial Services, Smt. Aruna Sundararajan, IAS (retired), Shri T. Rabi Sankar, Deputy Governor, and Shri Vivek Deep, Executive Director, attending the meeting.\n\n131",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d273a53081ca81ebc4d9d0f203f754f0e34e92719acb94e48dd6826b81986784",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 636,
+    "seconds": 57.18
+  }
+}

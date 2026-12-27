@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 5,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n# RESERVE BANK OF INDIA\n## INCOME STATEMENT FOR THE YEAR ENDED MARCH 31, 2026\n\n(Amount in ₹ crore)\n\n| INCOME | Schedule | 2024-25 | 2025-26 |\n|---|---|---|---|\n| Interest | 13 | 2,10,687.64 | 2,35,579.79 |\n| Other Income | 14 | 1,27,620.45 | 1,92,104.36 |\n| Total | | 3,38,308.09 | 4,27,684.15 |\n| EXPENDITURE | | | |\n| Printing of Notes | | 6,372.82 | 4,875.20 |\n| Expenditure on Remittance of Currency | | 151.02 | 170.82 |\n| Agency Charges | 15 | 3,669.56 | 4,880.05 |\n| Employee Cost | | 9,146.71 | 10,136.31 |\n| Interest | | 2.44 | 2.71 |\n| Postage and Telecommunication Charges | | 106.43 | 120.41 |\n| Printing and Stationery | | 24.24 | 23.40 |\n| Rent, Taxes, Insurance, Lighting, etc. | | 274.65 | 300.13 |\n| Repairs and Maintenance | | 177.55 | 191.55 |\n| Directors' and Local Board Members' Fees and Expenses | | 4.80 | 5.85 |\n| Auditors' Fees and Expenses | | 7.24 | 8.42 |\n| Law Charges | | 17.67 | 24.04 |\n| Depreciation | | 623.63 | 779.20 |\n| Miscellaneous Expenses | | 4,273.56 | 10,193.96 |\n| Provisions | | 44,861.70 | 1,09,379.64 |\n| Total | | 69,714.02 | 1,41,091.69 |\n| Available Balance | | 2,68,594.07 | 2,86,592.46 |\n| Less: | | | |\n| (a) Contribution to: | | | |\n| (i) National Industrial Credit (Long Term Operations) Fund | | 1.00 | 1.00 |\n| (ii) National Housing Credit (Long Term Operations) Fund | | 1.00 | 1.00 |\n| (b) Transferable to NABARD: | | | |\n| (i) National Rural Credit (Long Term Operations) Fund¹ | | 1.00 | 1.00 |\n| (ii) National Rural Credit (Stabilisation) Fund¹ | | 1.00 | 1.00 |\n| (c) Others | | 0.00 | 0.00 |\n| Surplus payable to the Central Government | | 2,68,590.07 | 2,86,588.46 |\n\n1. These funds are maintained by the National Bank for Agriculture and Rural Development (NABARD).\n\nSangeeta Lalwani\nChief General Manager-In-Charge\n\nRohit Jain\nDeputy Governor\n\nShirish Chandra Murmu\nDeputy Governor\n\nPoonam Gupta\nDeputy Governor\n\nSwaminathan J\nDeputy Governor\n\nSanjay Malhotra\nGovernor\n\n174",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e2d5acb3234be9b8e7b4fde8f313dd88733963720327997b4e6dcdea6d83bf21",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 741,
+    "seconds": 66.2
+  }
+}

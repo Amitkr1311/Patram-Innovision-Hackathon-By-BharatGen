@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-currency",
+  "page_num": 1,
+  "markdown_text": "# VIII CURRENCY MANAGEMENT\n\n*During 2025-26, the Reserve Bank continued with its efforts towards upgradation of the currency management infrastructure in the country while remaining focused on ensuring adequate supply of clean banknotes in circulation. Efforts were started towards research and development for bringing about innovation in various facets of currency management and indigenisation of security features.*\n\nVIII.1 In pursuance of its Clean Note Policy, the Reserve Bank remained committed to ensuring supply of clean banknotes and coins to meet the cash demand of the economy. The Reserve Bank took forward the plan to modernise the currency management infrastructure in the country. The Reserve Bank also conducted a survey on assessing the payment behaviour of the households for collecting inputs for policy fine-tuning.\n\nVIII.2 Against this backdrop, the rest of the chapter is organised into five sections. Section 2 covers the implementation status of the agenda for 2025-26, followed by section 3 covering important developments in currency in circulation along with other initiatives undertaken during the year. The developments with regard to Bharatiya Reserve Bank Note Mudran Private Ltd. (BRBNMPL), a wholly owned subsidiary of the Reserve Bank, are given in section 4. The Department of Currency Management's agenda for 2026-27 is provided in section 5 with concluding observations in section 6.\n\n## 2. Agenda for 2025-26\n\nVIII.3 The Department had set out the following goals for 2025-26:\n\n- Carrying forward the project on modernisation of the currency management infrastructure (Paragraph VIII.4);\n- Strengthening the integrity of Indian banknotes through introduction of new/ upgraded security features (Paragraph VIII.5);\n- Installation and commencement of operation of new Shredding and Briquetting Systems (SBS) [Paragraph VIII.6];\n- Capacity augmentation for processing of banknotes (Paragraph VIII.7); and\n- Understanding the payment behaviour of the public through survey (Paragraph VIII.8).\n\n### Implementation Status\n\nVIII.4 The Reserve Bank held stakeholder engagements to carve out the appropriate architecture for currency management infrastructure of the country.\n\nVIII.5 Substantial progress was made in the process of rolling out of new security features in the banknotes. A phased roll out of banknotes with new/ upgraded security features is expected to start from the middle of 2026.\n\nVIII.6 The upgradation of banknote processing infrastructure at Reserve Bank's Issue offices continued with installation of new SBS machines.\n\n121",
+  "image_path": "data/pages/rbi-ar-2025-26-currency/p0001.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "556f65f2f1c9b8356cd2f521d6bed0d312573aaaf359ec4d79bb52397fd95d3f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 513,
+    "seconds": 46.71
+  }
+}

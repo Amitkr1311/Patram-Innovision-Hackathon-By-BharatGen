@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 6,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n- The peak issuance phase occurred between August and October 2025, when P/E remained elevated and volatility was subdued, with October 2025 recording the highest mainboard fund mobilization of FY26 so far. Towards the end of December 2025, early signs of valuation moderation, alongside intermittent volatility, pointed to a more cautious market environment. This shift was followed by a sharp decline in IPO activity in January 2026.\n- Hence it may be said that the moderation in primary market activity in January 2026 could be a phase of valuation normalization following a strong issuance cycle, rather than indicating any structural weakening in primary market fundamentals.\n\n## Chart 2: Historical PE and VIX, Nifty 50\n\n| Nifty PE (LHS) | PE_avg (Apr 23 to Jan 26) (LHS) |\n|---|---|\n| Nifty VIX (RHS) | VIX_avg (Apr 23 to Jan 26) (RHS) |\n\nSource: NSE;\nNifty 50 has been selected as the primary benchmark for the Indian equity market because it is widely tracked and encompasses approximately 55 per cent free-float market capitalization of the NSE Universe as on June 25. In addition, unlike other broad-based indices, its VIX (Volatility Index) is available.\n\n## II. Trends in Secondary Market (Annexure Tables 1, 15 to 17, 30, 31, 37 to 39, 47, 61 to 66)\n\n- **Broad Market Indices:** During January 2026, the Indian equity markets experienced a notable downturn, driven primarily by renewed global trade tensions and persistent FPI selling. The benchmark indices Nifty and Sensex declined by 3.1per cent and 3.5 per cent respectively during the month. The correction was broad-based with Nifty Midcap 50 and Smallcap 100 indices declining by 3.3 per cent and 4.7 per cent respectively during the month.\n- **Sectoral Indices:** Nifty Metal index (at 5.9 per cent) continued to be the top performer, reflecting strong earnings expectations amid firm global metal prices. Nifty PSU Bank followed with 5.7 per cent returns (M-o-M). Nifty IT registered marginal gains while rest of the sectors under consideration lagged during the month.\n\n6",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "a7e115302c49a100e1ca3536312c8eacdeaa981b0a9ccbd4237f19d9d6caa41a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 503,
+    "seconds": 0.04
+  }
+}

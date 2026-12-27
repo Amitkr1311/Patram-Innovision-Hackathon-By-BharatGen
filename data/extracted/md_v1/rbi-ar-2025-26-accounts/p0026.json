@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 26,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n## EXPENDITURE\n\nXII.18 The Reserve Bank incurs expenditure in the course of performing its statutory functions by way of agency charges/ commission, printing of notes, expenditure on remittance of currency, besides employee related and other expenses. Total expenditure of the Reserve Bank increased by 102.4 per cent from ₹69,714.02 crore in the year 2024-25 to ₹1,41,091.69 crore in the year 2025-26 (Table XII.10).\n\n### i) Interest\n\nDuring the year 2025-26, an amount of ₹2.71 crore was paid as interest to Dr. B.R. Ambedkar Birth Centenary Year Fund and RBI Employees' Benevolent Fund, which was ₹27 lakh higher than interest payment of ₹2.44 crore for the year 2024-25. This increase in interest payment was due to increase in Fund balances.\n\n### ii) Employee Cost\n\nThe total employee cost increased by 10.8 per cent from ₹9,146.71 crore in the year 2024-25 to ₹10,136.31 crore in the year 2025-26 mainly on account of higher contribution to various Staff Superannuation Funds in the current year, due to pension revision.\n\n### iii) Agency Charges/ Commission\n\n#### a. Agency Commission on Government Transactions\n\nThe Reserve Bank discharges the function of banker to governments through agency banks. The Reserve Bank pays commission to agency banks at prescribed rates for undertaking government's receipts and payments. Net agency commission payment increased by 30.4 per cent from ₹3,531.76 crore in the year 2024-25 to ₹4,605.81 crore in the year 2025-26, due to increase in agency commission rates, w.e.f. April 1, 2025.\n\n#### b. Underwriting Commission paid to Primary Dealers\n\nThe expenditure on account of underwriting commission paid to Primary Dealers (PDs) increased from ₹15.78 crore in the year 2024-25 to ₹86.34 crore in the year 2025-26. The increase in underwriting commission during the current year may be attributed to the prevailing market conditions amidst intensification of geopolitical risks.\n\nTable XII.10: Expenditure\n\n(₹ crore)\n\n| Item | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 | 6 |\n| i. Interest | 1.77 | 1.92 | 2.19 | 2.44 | 2.71 |\n| ii. Employee Cost | 3,869.43 | 6,003.93 | 7,890.11 | 9,146.71 | 10,136.31 |\n| iii. Agency Charges/Commission | 4,400.62 | 4,068.62 | 3,976.31 | 3,669.56 | 4,880.05 |\n| iv. Printing of Notes | 4,984.80 | 4,682.80 | 5,101.40 | 6,372.82 | 4,875.20 |\n| v. Provisions | 1,14,667.01 | 1,30,875.75 | 42,819.91 | 44,861.70 | 1,09,379.64 |\n| vi. Others | 1,877.05 | 2,404.02 | 4,904.41 | 5,660.79 | 11,817.78 |\n| Total (i+ii+iii+iv+v+vi) | 1,29,800.68 | 1,48,037.04 | 64,694.33 | 69,714.02 | 1,41,091.69 |\n\n195",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0026.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "17d7077943cfc2f3fb0b6a8601740ecf48052842633eeedfe8b30adc29d42450",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 854,
+    "seconds": 76.62
+  }
+}

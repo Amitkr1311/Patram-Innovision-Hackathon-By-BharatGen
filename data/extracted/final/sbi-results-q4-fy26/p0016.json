@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 16,
+  "markdown_text": "SBI\nThe banker to every Indian\n\n14. Pursuant to Gazette Notification No. CG-DL-E-07042025-262329 dated 5th April 2025, the following Regional Rural Banks (RRBs) sponsored by the State Bank of India and RRBs sponsored by other banks have been amalgamated from 1st May 2025.\n\na) The details of amalgamation of RRBs, where the transferee RRBs are not sponsored by SBI are as below:\n\n| Sr. No. | Name of transferor RRBs | Sponsor Bank of transferor RRBs | New Name after Amalgamation of RRBs | Sponsor Bank of transferee RRBs |\n|---|---|---|---|---|\n| 1 | Andhra Pradesh Grameena Vikas Bank | State Bank of India | Andhra Pradesh Grameena Bank | Union Bank of India |\n| | Chaitanya Godavari Grameena Bank | Union Bank of India | | |\n| | Andhra Pragathi Grameena Bank | Canara Bank | | |\n| | Saptagiri Grameena Bank | Indian Bank | | |\n| 2 | Saurashtra Gramin Bank | State Bank of India | Gujarat Gramin Bank | Bank of Baroda |\n| | Baroda Gujarat Gramin Bank | Bank of Baroda | | |\n| 3 | Ellaquai Dehati Bank | State Bank of India | Jammu and Kashmir Grameen Bank | The Jammu and Kashmir Bank Ltd. |\n| | J & K Grameen Bank | The Jammu and Kashmir Bank Ltd. | | |\n| 4 | Madhyanchal Gramin Bank | State Bank of India | Madhya Pradesh Gramin Bank | Bank of India |\n| | Madhya Pradesh Gramin Bank | Bank of India | | |\n| 5 | Utkal Grameen Bank | State Bank of India | Odisha Grameen Bank | Indian Overseas Bank |\n| | Odisha Gramya Bank | Indian Overseas Bank | | |\n\nBy virtue of above notification, the transfer of stake of Sponsor Banks has taken place at face value of the shares. Accordingly, in consolidated profit and loss account, SBI has debited ₹669.50 Crore (net) towards reversal of difference between the carrying value of investment (net of provision) and face value of investment in these five RRBs.\n\nb) The details of amalgamation of RRBs, where the transferee RRB is sponsored by SBI are as below:\n\n| Sr. No. | Name of transferor RRBs | Sponsor Bank of transferor RRBs | New Name after Amalgamation of RRBs | Sponsor Bank of transferee RRBs |\n|---|---|---|---|---|\n| 1 | Rajasthan Marudhara Gramin Bank | State Bank of India | Rajasthan Gramin Bank | State Bank of India |\n| | Baroda Rajasthan Kshetriya Gramin Bank | Bank of Baroda | | |\n\nThe carrying value of investment for newly formed RRB is included as per equity method given in Accounting Standards 23 – ‘Accounting for Investments in Associates in Consolidated Financial Statements’.\n\n15. On 21st November 2025, Government of India notified four Labour Codes viz. collectively referred to as “the Labour Codes” by subsuming 29 legislations relating thereto. The Rules relating to said Labour Codes are yet to be notified. Based on the broad assessment carried by the management, the Bank continues to comply with the major provisions and any consequential impact arising therefrom will be assessed and appropriately accounted upon such notification.",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0016.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "cdf76820462f4174973694c646760e96e36be58c1ba800e6c2549f8ff33def5d",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 758,
+    "seconds": 0.05
+  }
+}

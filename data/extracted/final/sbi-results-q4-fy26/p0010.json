@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 10,
+  "markdown_text": "SBI\nThe bank to every Indian\n\n## Purchase of Loans (Overseas):\n\na. Loans not in default acquired by overseas branches during the year ended on 31st March 2026 are as follows:\n\n| Particulars<br>(All amounts in ₹ Crore) | Acquired through assignment | | Acquired through novation | | Acquired through Loan participation | |\n|---|---|---|---|---|---|---|\n| | From SCBs, RRBs, UCBs, SICBs, DCCBs, AIFIs, SFBs and NBFCs including Housing Finance Companies (HFCs) | | | | | |\n| | Secured Loan | Unsecured Loan | Secured Loan | Unsecured Loan | Secured Loan | Unsecured Loan |\n| Aggregate amount of loans acquired | 5,453.36 | 10,046.14 | - | 426.76 | - | 426.76 |\n| Aggregate consideration paid | 5,520.90 | 4,258.68 | - | 423.7 | - | 426.76 |\n| Weighted average residual tenor of the loans acquired (years) | 5.93 | 11.14 | - | - | - | - |\n| Weighted average holding period by the originator (years) | - | 4.75 | - | - | - | - |\n| Retention of the beneficial economic interest by the originator (%) | - | 72.89% | - | - | - | - |\n| Tangible Security Coverage (%) | 162.80% | - | - | - | - | - |\n\nb. Rating wise distribution of loans acquired in overseas markets.\n\n(₹ in Crore)\n\n| Rating | Aggregate principal outstanding of loans acquired | Outstanding as on 31st March 2026 |\n|---|---|---|\n| A | 853.51 | 853.52 |\n| A3 | 703.50 | 703.50 |\n| BBB | 2508.92 | 1176.84 |\n| BB+ | 474.18 | 430.93 |\n| BB | 5414.36 | 5239.20 |\n| B | 1232.86 | 1232.86 |\n| Ba2 | 2284.16 | 2124.55 |\n| Ba3 | 195.29 | 195.29 |\n| B3 | 375.56 | 375.56 |\n| Unrated | 1978.77 | 1978.77 |",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "3893ba4df739dc7d08a38b8f241815f74d5efd7879aebd47b14031abbc2a4ea3",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 544,
+    "seconds": 0.04
+  }
+}

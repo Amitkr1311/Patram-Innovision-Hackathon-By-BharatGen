@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 10,
+  "markdown_text": "6\n\n# प्राप्तियां Receipts\n\n(₹ करोड़) (In ₹ crore)\n\n| | 2024-2025<br>वास्तविक<br>Actuals | 2025-2026<br>बजट<br>अनुमान<br>Budget<br>Estimates | 2025-2026<br>संशोधित<br>अनुमान<br>Revised<br>Estimates | 2026-2027<br>बजट<br>अनुमान<br>Budget<br>Estimates |\n|---|---|---|---|---|\n| राजस्व प्राप्तियां | REVENUE RECEIPTS | | | |\n| 1. कर राजस्व | 1. Tax Revenue | | | |\n| सकल कर राजस्व | Gross Tax Revenue | 3796382 | 4270233 | 4077772 | 4404086 |\n| क. निगम कर | a. Corporation Tax | 986767 | 1082000 | 1109000 | 1231000 |\n| ख. आय पर कर | b. Taxes on Income | 1235171 | 1438000 | 1312000 | 1466000 |\n| ग. सीमा शुल्क | c. Customs | 233201 | 240000 | 258290 | 271200 |\n| घ. केंद्रीय सीमा शुल्क | d. Union Excise Duties | 300253 | 317000 | 336550 | 388910 |\n| ड. जीएसटी | e. GST | 1027041 | 1178000 | 1046480 | 1019020 |\n| - केंद्रीय जीएसटी | - CGST | 908954 | 1010890 | 958480 | 1019020 |\n| - आइजीएसटी | - IGST | -32483 | .. | .. | .. |\n| - जीएसटी शक्तिपूर्ति उपकर | - GST Compensation Cess | 150570 | 167110 | 88000 | .. |\n| च. संघ राज्य क्षेत्रों पर कर | f. Taxes of Union Territories | 9527 | 10133 | 9622 | 10256 |\n| छ. अन्य कर | g. Other Taxes | 4422 | 5100 | 5830 | 17700 |\n| घटाईए - राष्ट्रीय आपदा आकस्मिकता निधि/राष्ट्रीय आपदा अनुक्रिया निधि को अंतरित एनसीडीडी | Less - NCCD transferred to the NCCF/NDRF | 9458 | 10380 | 10140 | 10910 |\n| घटाईए - राज्यों का हिस्सा | Less - State's share | 1286885 | 1422444 | 1392971 | 1526255 |\n| 1 क केंद्र का निवल कर राजस्व | 1a Centre's Net Tax Revenue | 2500039 | 2837409 | 2674661 | 2866922 |\n| 2. कर-भिन्न राजस्व | 2. Non-Tax Revenue | 536580 | 583000 | 667662 | 666228 |\n| ब्याज प्राप्तियां | Interest receipts | 40435 | 47738 | 40165 | 41763 |\n| लाभांश और लाभ | Dividends and Profits | 308424 | 325000 | 375590 | 391000 |\n| विदेशी अनुदान | External Grants | 687 | 1175 | 1639 | 2327 |\n| अन्य कर-भिन्न राजस्व | Other Non Tax Revenue | 184206 | 205668 | 248461 | 229373 |\n| संघ राज्य क्षेत्रों की प्राप्तियां | Receipts of Union Territories | 2828 | 3419 | 1807 | 1765 |\n| कुल राजस्व प्राप्तियां (1क+2) | Total- Revenue Receipts (1a + 2) | 3036619 | 3420409 | 3342323 | 3533150 |\n| 3. पूंजी प्राप्तियां | 3. CAPITAL RECEIPTS | | | |\n| क. ऋण-भिन्न प्राप्तियां | A. Non-debt Receipts@ | 41818 | 76000 | 64027 | 118397 |\n| ख. ऋण प्राप्तियां* | B. Debt Receipts*# | 1573823 | 1566452 | 1512770 | 1663066 |\n| जोड़ पूंजीगत प्राप्तियां (क + ख) | Total Capital Receipts (A+B) | 1615641 | 1642452 | 1576797 | 1781463 |\n| 4. नकदी शेष का कम आहरण | 4. Draw-Down of Cash Balance | 608 | 2484 | 45722 | 32702 |\n| जोड़ प्राप्तियां (1क+2+3+4) | Total Receipts (1a+2+3+4) | 4652867 | 5065345 | 4964842 | 5347315 |\n\n@ इसमें अल्पवाधिक ऋण एवं अग्रिम की वसूली शामिल नहीं है।\n* प्राप्तियां भुगतान घटाकर हैं।\n# बाजार उधारी और आहरण में प्रतिभूतियों की पुनः खरीद और परिवर्तन शामिल हैं।\n@ Excludes recoveries of short-term loans and advances.\n* The receipts are net of payment.\n# Market borrowings and draw down include buy back and switching of securities.",
+  "image_path": "data/pages/budget-glance-2026-27/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "9bee547bbc2f314efa0e5951dd8e2945c696f31b06692871128f5b4cdf723f1a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1716,
+    "seconds": 154.53
+  }
+}

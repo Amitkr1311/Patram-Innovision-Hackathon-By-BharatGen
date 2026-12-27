@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 16,
+  "markdown_text": "Chapter 3 » Primary Markets\n\n## 3.4 INTERMEDIARIES ASSOCIATED\n\nMarket intermediaries occupy a pivotal position within the securities ecosystem, serving as critical conduits between issuers and investors to facilitate efficient market operations. To maintain high standards of market integrity and safeguard investor interests, SEBI regulates these entities through comprehensive frameworks while implementing measures to enhance the ease of doing business. The subsequent sections provide the major policy developments and the market trends related to intermediaries associated with primary market.\n\n### 3.4.1 Policy Developments\n\n**A. SEBI (Merchant Bankers) Regulations, 1992:**\nMerchant Bankers regulations were amended to permit registered entities to undertake non-SEBI regulated, fee-based financial services through a strictly segregated separate business unit protected by a Chinese wall. This regulatory framework ring-fenced a merchant banker's net worth from unregulated activities and mandated explicit client disclosures stating that SEBI's investor protection mechanisms did not apply to such services. Further, the amendments restructured merchant bankers into a two-tier system, designating Category 1 firms with a minimum net worth of ₹50 crore for all permitted activities and Category 2 firms with a minimum net worth of ₹10 crore for all functions except the management of Main Board equity issues. Additionally, the updated rules required these professionals to maintain 25 percent of their net worth in liquid assets, meet specific three-year cumulative revenue targets, and ensure that all compliance officers held professional legal or secretarial qualifications.\n\n**B. Strengthening the role of Debenture Trustees:**\nTo strengthen the position of debenture trustees (DTs) and enhance their supervisory powers, structural independence, and operational efficiency during issuer defaults, the SEBI (DT), Regulations, 1993 were amended to introduce the following:\n\ni. **Expanded supervisory powers:** DTs are now explicitly authorized to inspect corporate records and access books of accounts directly, replacing passive inspection clauses with the power to demand information from issuers and intermediaries.\n\nii. **Structural ring-fencing:** Trustees must segregate non-SEBI regulated activities into separate business units protected by Chinese walls, ensuring operational independence through distinct staff and records while disclosing that SEBI protections do not apply to unregulated services.\n\niii. **Streamlined expense recovery:** The framework now permits DTs to utilize the recovery expense fund for predefined legal and recovery costs without prior investor consent, enabling swifter action to protect stakeholder interests during defaults.\n\n### 3.4.2 Market Activity and Trends Observed\n\n**A. Registered intermediaries associated with the primary market:** During 2025-26, new registrations were granted to 17 merchant bankers, seven registrars to issue and share transfer agent and one banker to an issue (Table 3.16).\n\nAs on March 31, 2026, there were 240 merchant bankers, 80 registrar to issue and share transfer agents, 60 bankers to an issue and 25 debenture trustees registered with SEBI (Table 3.17).\n\n41",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0016.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "fb4fd7056104b2d9de26074f9fd455cfc367c478282800c22e83524798b36a30",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 618,
+    "seconds": 0.05
+  }
+}

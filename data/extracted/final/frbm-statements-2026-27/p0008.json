@@ -1,0 +1,24 @@
+{
+  "doc_id": "frbm-statements-2026-27",
+  "page_num": 8,
+  "markdown_text": "2\n\nnet FDI flows, after adjusting for repatriations and outbound FDI from India, totalled USD 6.2 billion, compared to USD 3.3 billion in the corresponding period last year. A net portfolio investment outflow of USD 3.9 billion was recorded from April to December 2025. On a yearly basis, the rupee experienced a depreciation of 4.9 per cent as of 9th January 2026.\n\n9. The current account deficit declined to 0.8 per cent of GDP in H1 FY26 from 1.3 per cent in H1 FY25. Foreign exchange reserves stood at USD 687.2 billion as of 9 January 2025, providing a strong buffer against external shocks, as they cover 92 per cent of India's external debt (outstanding at the end of September 2025) and 11 months of merchandise imports.\n\n## d. Prices and Inflation\n\n10. Inflationary pressures have moderated primarily due to lower food prices, with average retail inflation easing to 1.7 per cent in FY25 (April–December) compared to 4.9 per cent in the corresponding previous period. The Reserve Bank of India projects annual retail inflation at 2 per cent for 2025–26, and at around 4 per cent for H1 FY27, all within the target band.\n\n## e. Financial and Capital Markets\n\n11. Resource mobilisation from primary markets reached ₹7.1 lakh crore in FY26 (April–September 2025). By the end of September 2025, the mutual fund industry's assets under management had expanded by 13 per cent to ₹75.6 lakh crore, and retail investor participation crossed the milestone of 12 crore unique investors. The banking sector remains robust, with declining Non-Performing Asset (NPA) ratios (2.1 per cent), strong capital adequacy of 17.2 per cent, and robust profit and return matrices as of September 2025. Monetary policy has been accommodative, with a cumulative reduction of 125 basis points in the policy rate since February 2025 and with a 'neutral' stance since June 2025. This has resulted in a 69-basis-point reduction in the weighted average lending rate for new loans.\n\n## f. Public Finances\n\n12. The Union Government's fiscal deficit was 54.5 per cent of the budget estimate as of December 2025, in line with annual targets. Revenue and tax collections have increased, though at a moderate pace, and capital expenditure has grown by 15 per cent year-on-year during April–December 2025. The overall fiscal position remains stable. A detailed statement on the Public Finances is included in the later part of this Statement.\n\n## Outlook\n\n13. India's growth outlook remains positive, supported by strong domestic demand, structural reforms, and a stable macroeconomic environment. The country received three sovereign rating upgrades during the year. Inflation outlook remains benign. Continued public investment, deregulation, labour market reforms, human capital investments, tax reforms, digital transformation, and the formalisation of the economy are expected to drive the economy into a higher growth trajectory, as indicated in the Economic Survey. Strong balance sheets in the corporate and financial sectors are also expected to drive a virtuous cycle of growth, fuelled by increased private-sector investment. One risk factor is the persistence of high tariffs on exports to the USA. It also affects investor sentiment, keeps capital inflows into India restrained, and forces Indian businesses to invest in lower-tariff jurisdictions or in the United States itself to cater to the large US domestic market. Weak net capital inflows keep the currency under pressure.\n\n14. One offset is that free trade agreements and trade diversification partially mitigate the impact of high American tariffs. India's economic fundamentals provide a solid foundation for continued progress, but global uncertainties, energy transition challenges, domestic policy certainty and predictability and the private sector's short-term focus are areas to watch or improve upon, as appropriate.",
+  "image_path": "data/pages/frbm-statements-2026-27/p0008.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "9612369f58f5d8637deb962b531f80fa601654c6a2be50200d7a5ddcc2c87c33",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 829,
+    "seconds": 0.04
+  }
+}

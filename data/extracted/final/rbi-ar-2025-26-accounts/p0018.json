@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 18,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\nunder the Act or that are usually provided by bankers, the balance of the profits of the Reserve Bank is required to be paid to the Central Government. Under Section 48 of the RBI Act, 1934, the Reserve Bank is not liable to pay income tax or super tax on any of its income, profits or gains. Accordingly, after adjusting the expenditure including provision for CF and contribution of ₹4 crore to four statutory funds, the surplus payable to the Central Government for the year 2025-26 amounted to ₹2,86,588.46 crore (including ₹114.31 crore as against ₹228.62 crore in the previous year payable towards the difference in interest expenditure borne by the Government, consequent on conversion of special securities into marketable securities).\n\niv. *Bills Payable*\n\nThe Reserve Bank provides remittance facilities for its constituents through issue of Demand Drafts (DDs) and Payment Orders (POs), besides electronic payment mechanism. The balance under this head represents unclaimed DDs/POs. The amount outstanding under this head increased from ₹0.09 crore as on March 31, 2025 to ₹6.80 crore as on March 31, 2026.\n\nv. *Miscellaneous*\n\nThis is a residual head representing items such as interest earned on earmarked securities, amounts payable on account of leave encashment, medical provisions for employees, global provision, etc. The balance under this head decreased from ₹12,099.75 crore as on March 31, 2025 to ₹11,988.74 crore as on March 31, 2026.\n\n## XII.4.8 Liabilities of Issue Department-Notes Issued\n\nLiabilities of Issue Department reflect quantum of currency notes in circulation. Section 34(1) of the RBI Act, 1934 requires that all bank notes issued by the Reserve Bank since April 1, 1935, and currency notes issued by the Government of India before the commencement of operations of the Reserve Bank, be part of the liabilities of the Issue Department.\n\n'Notes Issued'² increased by 11.8 per cent from ₹36,87,827.04 crore as on March 31, 2025, to ₹41,24,766.88 crore as on March 31, 2026. The value of bank notes in circulation in digital form CBDC-R, i.e., e₹-Retail (e₹-R) stood at ₹771.66 crore as on March 31, 2026, as compared to ₹1,016.46 crore as on March 31, 2025.\n\nThe value of bank notes in circulation in digital form CBDC-W, i.e., e₹-wholesale (e₹-W) stood at Nil as on March 31, 2026 and as on March 31, 2025. e₹-W is being used for settling large value transactions among financial institutions. Owing to the auto-redemption feature exercised by the participating banks and non-banks, balances in e₹-W are redeemed back to the underlying current account at the end of the day and, therefore, the balances need not be construed to reflect the transaction volumes and values.\n\nEarlier, an amount of ₹10,719.37 crore, representing the value of Specified Bank Notes (SBNs) not paid was transferred to 'Other Liabilities' as on June 30, 2018. The Reserve Bank has made payments to the extent of ₹5.42 crore towards exchange value of SBNs to eligible tenderers during the year ended March 31, 2026, and the cumulative payment made against the head stands at ₹51.84 crore.\n\n2 Include bank notes in physical and digital form.\n\n187",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0018.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "2d2253500794f97615aa9e3078c5e3b96feac4cde338f62fac82f456955c9515",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 789,
+    "seconds": 0.05
+  }
+}

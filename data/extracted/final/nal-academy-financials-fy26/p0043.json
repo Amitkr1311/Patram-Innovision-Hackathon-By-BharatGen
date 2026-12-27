@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 43,
+  "markdown_text": "d) Deferred tax assets\n\nMovement in deferred tax assets\n\nAs at March 31, 2024\nCharged/(credited)\n- to profit or loss\n- to other comprehensive income\nAs at March 31, 2025\nCharged/(credited)\n- to profit or loss\n- to other comprehensive income\nAs at March 31, 2026\n\n(Rs. in Lakhs)\n\n| Provision for leave encashment and Gratuity | Provision for doubtful debt | Others | Total |\n|---|---|---|---|\n| 35.96 | 30.61 | - | 66.57 |\n| 32.88 | 22.95 | (6.14) | 49.69 |\n| 1.73 | - | - | 1.73 |\n| 70.56 | 53.56 | (6.14) | 117.99 |\n| (70.56) | (47.64) | 6.77 | (111.43) |\n| - | - | - | - |\n| - | 5.92 | 0.63 | 6.55 |\n\ne) Deferred tax liabilities\n\nMovement in deferred tax liabilities\n\nAs at March 31, 2024\nCharged/(credited)\n- to profit or loss\n- to other comprehensive income\nAs at March 31, 2025\nCharged/(credited)\n- to profit or loss\n- to other comprehensive income\nAs at March 31, 2026\n\n(Rs. in Lakhs)\n\n| Property, plant and equipment | Financial Assets at Fair Value Through Profit & Loss | Other | Total |\n|---|---|---|---|\n| (18.24) | 15.28 | - | (2.96) |\n| 8.54 | 12.95 | - | 21.49 |\n| - | - | - | - |\n| (9.70) | 28.23 | - | 18.53 |\n| 9.43 | 213.14 | - | 222.57 |\n| - | - | - | - |\n| (0.27) | 241.37 | - | 241.10 |\n\n24 Current Tax Liabilities (Net)\n\nProvision for Income Tax (Net of advances)\n\n| As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|\n| - | - |\n| - | - |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0043.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "312978b9f66207e7badbe3ca3ec9b4b23e3175c3674f0bc8ed8cbb896d251c8a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 534,
+    "seconds": 0.04
+  }
+}

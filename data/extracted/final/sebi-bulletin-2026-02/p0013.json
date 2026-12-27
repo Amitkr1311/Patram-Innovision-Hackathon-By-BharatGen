@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 13,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n## Chart 13: Trends in Net Purchase/Sales of Mutual Funds Transactions in Secondary Market (₹crore)\n\n| | Total | Equity | Debt |\n|---|---|---|---|\n| Feb-25 | 50,000 | 50,000 | -50,000 |\n| Mar-25 | 10,000 | -50,000 | -80,000 |\n| Apr-25 | 20,000 | -10,000 | -10,000 |\n| May-25 | 60,000 | 60,000 | -80,000 |\n| Jun-25 | 40,000 | -10,000 | -10,000 |\n| Jul-25 | 40,000 | -10,000 | -10,000 |\n| Aug-25 | 70,000 | 70,000 | -70,000 |\n| Sep-25 | 50,000 | -10,000 | -10,000 |\n| Oct-25 | 20,000 | 20,000 | -20,000 |\n| Nov-25 | 40,000 | -10,000 | -70,000 |\n| Dec-25 | 40,000 | -10,000 | -10,000 |\n| Jan-26 | 40,000 | -10,000 | -90,000 |\n\nSource: SEBI\n\n### B. Portfolio Management Services (Annexure Table No 55)\n\n- The total assets under management (AUM) in the portfolio manager industry stood at ₹41.6 lakh crore in December 2025.\n\n## Chart 14: Number of Clients and AUM (₹crore) of Portfolio Managers\n\n| | Discretionary | Non-Discretionary | Co-Investment | Advisory | Total No of clients (RHS) |\n|---|---|---|---|---|---|\n| Jan-25 | 30 | 5 | 0 | 5 | 185 |\n| Feb-25 | 32 | 5 | 0 | 5 | 190 |\n| Mar-25 | 33 | 5 | 0 | 5 | 195 |\n| Apr-25 | 33 | 5 | 0 | 5 | 200 |\n| May-25 | 33 | 5 | 0 | 5 | 205 |\n| Jun-25 | 33 | 5 | 0 | 5 | 210 |\n| Jul-25 | 33 | 5 | 0 | 5 | 205 |\n| Aug-25 | 33 | 5 | 0 | 5 | 210 |\n| Sep-25 | 33 | 5 | 0 | 5 | 215 |\n| Oct-25 | 33 | 5 | 0 | 5 | 215 |\n| Nov-25 | 33 | 5 | 0 | 5 | 215 |\n| Dec-25 | 33 | 5 | 0 | 5 | 215 |\n\nSource: SEBI\n\n13",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0013.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "7df206ea793499b6718766052f922fb3da4fc0098397fc5d55323c73bf854c3e",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 652,
+    "seconds": 0.04
+  }
+}

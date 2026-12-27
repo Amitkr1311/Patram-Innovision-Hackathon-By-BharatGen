@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 10,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n### III. Trends in Depository Accounts (Annexure Tables 56 to 58)\n\n- **Increase in Demat accounts:** In January 2026, 4.6 lakh net demat accounts were added with NSDL, registering an M-o-M growth of 1.1 per cent in total demat accounts. 31.6 lakh net accounts were added with CDSL during the month, registering an increase of 1.8 per cent in total demat accounts over December 2025. At the end of January 2026, overall tally of demat accounts stood at 22.0 crore with 4.4 crore demat accounts at NSDL and 17.6 crore accounts at CDSL.\n\n**Chart 10: Monthly New Demat Accounts Added (lakh)**\n\n| NSDL (LHS) | CDSL (RHS) |\n|---|---|\n| Jan-25 | 30.0 |\n| Feb-25 | 25.0 |\n| Mar-25 | 20.0 |\n| Apr-25 | 20.0 |\n| May-25 | 25.0 |\n| Jun-25 | 30.0 |\n| Jul-25 | 35.0 |\n| Aug-25 | 25.0 |\n| Sep-25 | 25.0 |\n| Oct-25 | 30.0 |\n| Nov-25 | 25.0 |\n| Dec-25 | 30.0 |\n| Jan-26 | 35.0 |\n\nSource: CDSL and NSDL\n\n### IV. Foreign Portfolio Investors¹ (FPIs) (Annexure Table No. 49)\n\n- The persistent selling trend by FPIs, observed throughout CY2025 extended into the beginning of CY2026. In January 2026, foreign investors offloaded a net ₹29,240 crore from the Indian market across asset classes, reflecting continued cautious sentiment towards emerging markets.\n- The equity segment witnessed significant pressure, reregistering its highest monthly FPI outflow in the past five months (since August 2025), with withdrawals of ₹35,962 crore in January 2026. The sustained selling was majorly driven by a confluence of headwinds, including tepid corporate earnings, a weakening rupee and heightened global trade tensions surrounding potential U.S. tariff measures.\n- In contrast, the debt segment attracted positive investor interest. FPIs turned net buyers in January 2026, with total net inflows of ₹6,013 crore. This positive momentum was driven\n\n¹ FPIs' net investment included investments in mutual funds starting from September 2024.\n\n10",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "16e4e52934cedcaace7499791d224cdedfa01a3d7b541dc9e462b13f5fff4f62",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 563,
+    "seconds": 0.04
+  }
+}

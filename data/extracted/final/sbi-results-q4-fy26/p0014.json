@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 14,
+  "markdown_text": "SBI\nThe bank to every Indian\n\n## Notes on Consolidated Financial Results\n\n1. The above consolidated financial results for the quarter and year ended 31st March 2026 have been drawn from Consolidated Financial Statements prepared in accordance with the relevant provisions of the Banking Regulation Act 1949, the circulars, guidelines and directions issued by the Reserve Bank of India (RBI), Insurance Regulatory and Development Authority of India (IRDAI), Pension Fund Regulatory and Development Authority (PFRDA), SEBI (Mutual Funds) Regulations, 1996 from time to time and Accounting Standards notified under the Companies (Accounting Standards) Rules, 2021 and as per the requirements of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended).\n\n2. The above consolidated financial results for the quarter and year ended 31st March 2026 have been reviewed by the Audit Committee of the Board at its meeting held on 7th May 2026 and approved by the Board of Directors at its meeting held on 8th May 2026.\n\n3. The figures for Q4FY2025-26 are the balancing figures between the figures as per audited financial statements for FY2025-26 and published figures for the nine months ended 31st December 2025. The figures for corresponding previous quarter i.e. Q4FY2024-25 are the balancing figures between the figures as per audited financial statements for FY2024-25 and published figures for the nine months ended 31st December 2024.\n\n4. The above consolidated financial results for the quarter and year ended 31st March 2026 have been arrived at after considering necessary provisions for Non-Performing Assets (NPAs), Standard Assets, Standard Derivative Exposures, Restructured Assets, Non-Performing Investments, Contingencies, Employee Benefits, Direct Taxes (after adjustment for Deferred Tax) and other assets / items (based on estimates).\n\n5. Other income of SBI Group includes commission from non-fund based activities, fee income, earnings from foreign exchange and derivative transactions, profit or loss on sale / revaluation of investments, insurance premium income and recoveries made in written-off accounts.\n\n6. The Group has continued to follow the significant accounting policies and practices in preparation of the consolidated financial results for the quarter and year ended 31st March 2026, as followed in the previous financial year ended 31st March 2025.\n\n7. The above consolidated financial results of State Bank of India ('SBI' or 'the Bank') include the results of SBI and its 27 Subsidiaries, 8 Joint Ventures and 17 Associates (including 14 Regional Rural Banks) from/upto respective date of their amalgamation / exit during the period, referred to as the \"Group\".\n\n8. Pursuant to regulatory approval obtained from the Reserve Bank of India, SBI has divested its entire 14.96% stake comprising 7,90,80,000 equity shares in Jio Payments Bank Ltd to its joint venture partner, Jio Financial Services Ltd. (JFSL), on 18th June 2025. Following this disinvestment, Jio Payments Bank Ltd. is no longer a group company of SBI and is considered as jointly controlled entity only up to 17th June 2025 in Consolidated Financial Statements of SBI.",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "28f8b8ce030a420af41a9edf569c300db6d9e771d090f47ae0f317bf5b69bee4",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 701,
+    "seconds": 0.05
+  }
+}

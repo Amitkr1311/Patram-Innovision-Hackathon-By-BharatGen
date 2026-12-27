@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 16,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n## Table XII.2: Balances in Capital, Reserve Fund and Risk Provisions\n[Available Realised Equity (ARE)]\n\n(₹ crore)\n\n| As on | Capital | Reserve Fund | Balance in CF | Balance in ADF | ARE | ARE as a per cent of balance sheet |\n|---|---|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 | 6 = (2+3+4+5) | 7 |\n| March 31, 2022 | 5.00 | 6,500.00 | 3,10,986.94@ | 22,974.68$ | 3,40,466.62 | 5.5 |\n| March 31, 2023 | 5.00 | 6,500.00 | 3,51,205.69$$ | 22,974.68 | 3,80,685.37 | 6.0 |\n| March 31, 2024 | 5.00 | 6,500.00 | 4,28,621.03* | 22,974.68 | 4,58,100.71 | 6.5 |\n| March 31, 2025 | 5.00 | 6,500.00 | 5,42,426.96^ | 22,974.68 | 5,71,906.64 | 7.5 |\n| March 31, 2026 | 5.00 | 6,500.00 | 5,68,333.19^^ | 22,974.68 | 5,97,812.87 | 6.5 |\n\n@ : Increase in CF is the net impact of provision of ₹1,14,567.01 crore and charging of the debit balance in IRA-FS amounting to ₹94,249.54 crore.\n$ : Increase in ADF is due to provision of ₹100 crore on account of investment in RBIH.\n$$ : Increase in CF is the net impact of provision of ₹1,30,875.75 crore and charging of debit balances of ₹1,65,488.93 crore and ₹19,417.61 crore, in IRA-FS and IRA-RS, respectively.\n* : Increase in CF is the net impact of provision of ₹42,819.91 crore and charging of debit balances of ₹1,43,220.82 crore and ₹7,090.29 crore, in IRA-FS and IRA-RS, respectively.\n^ : Increase in CF is the net impact of provision of ₹44,861.70 crore and charging of debit balance of ₹81,366.87 crore in IRA-FS.\n^^ : Increase in CF is the net impact of provision of ₹1,09,379.64 crore and charging of debit balance of ₹90,833.07 crore, ₹43,403.23 crore and ₹30,603.99 crore in IRA-FS, FCVA and IRA-RS, respectively.\n\nvaries with the size of the asset base, its valuation and movement in the exchange rate and price of gold. CGRA provides a buffer against exchange rate/ gold price fluctuations. It can come under pressure if there is an appreciation of rupee vis-à-vis major currencies or a fall in price of gold. When CGRA is not sufficient to fully meet exchange losses or gold price losses, it is replenished from CF. The balance in CGRA increased from ₹13,02,964.89 crore as on March 31, 2025 to ₹21,68,530.23 crore as on March 31, 2026 mainly due to depreciation of rupee against major currencies and increase in price of gold.\n\nb. Investment Revaluation Account-Foreign securities (IRA-FS)\n\nForeign dated securities are marked-to-market on a daily basis and unrealised gains/losses therefrom are accounted for in IRA-FS. The balance in IRA-FS decreased from ₹(-)81,366.87 crore as on March 31, 2025 to ₹(-)90,833.07 crore as on March 31, 2026 due to hardening of yields across the yield curve in major jurisdictions. As per the extant policy, debit balance of ₹90,833.07 crore in IRA-FS was adjusted against the CF on March 31, 2026 which was reversed on the first working day of the following accounting year. Accordingly, balance in IRA-FS as on March 31, 2026 was Nil.\n\nc. Investment Revaluation Account-Rupee Securities (IRA-RS)\n\nRupee Securities and Oil Bonds (with exception as mentioned under Significant Accounting Policies) are marked-to-market as on the last business day of each week ending Friday and the last business day of each month and the unrealised gains/losses arising therefrom are accounted for in IRA-RS. The balance in IRA-RS decreased from ₹16,843.35 crore as on March 31, 2025, to ₹(-) 30,603.99 crore as on March 31, 2026 due to hardening of yields across the curve.\n\n185",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0016.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "836198f79643566137d190ef94c9b69e605efa4dfb7b00f7ff3172e6cf63d603",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1103,
+    "seconds": 98.6
+  }
+}

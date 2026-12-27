@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 17,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\nAs per the extant policy, debit balance of ₹30,603.99 crore in IRA-RS was adjusted against the CF on March 31, 2026 which was reversed on the first working day of the following accounting year. Accordingly, balance in IRA-RS as on March 31, 2026 was Nil.\n\nd. *Foreign Exchange Forward Contracts Valuation Account (FCVA)*\n\nMarking to Market of outstanding forward contracts as on March 31, 2026 resulted in net unrealised loss of ₹43,403.23 crore, which was debited to FCVA with contra credit to Provision for Forward Contracts Valuation Account (PFCVA) as compared to net unrealised gain of ₹6,985.19 crore as on March 31, 2025. As per the extant policy, the debit balance of ₹43,403.23 crore in FCVA was adjusted against the CF on March 31, 2026 which was reversed on the first working day of the following year. Accordingly, balance in FCVA as on March 31, 2026 was Nil.\n\n## XII.4.7 Other Liabilities\n\n'Other Liabilities' increased by 21.1 per cent from ₹3,21,248.79 crore as on March 31, 2025 to ₹3,89,074.99 crore as on March 31, 2026, primarily due to increase in Provision for Forward Contracts Valuation Account and surplus payable to the Central Government.\n\ni. *Provision for Forward Contracts Valuation Account (PFCVA)*\n\nMarked-to-market net loss on outstanding forward contracts was credited to PFCVA as explained above. The balance in PFCVA as on March 31, 2026 was ₹43,403.23 crore, as against 'Nil' balance as on March 31, 2025.\n\nBalances in Revaluation Accounts and PFCVA for the last five years are given in Table XII.3.\n\nii. *Provision for Payables*\n\nThis represents year-end provisions made for expenditure incurred but not defrayed and income received in advance/payable, if any. The balance under this head increased by 87.9 per cent from ₹4,088.31 crore as on March 31, 2025 to ₹7,682.46 crore as on March 31, 2026.\n\niii. *Surplus Payable to the Central Government*\n\nUnder Section 47 of the RBI Act, 1934, after making provisions for bad and doubtful debts, depreciation in assets, contribution to staff and superannuation funds and for all matters for which provisions are to be made by or\n\n**Table XII.3: Balances in Currency and Gold Revaluation Account (CGRA), Investment Revaluation Account-Foreign Securities (IRA-FS), Investment Revaluation Account-Rupee Securities (IRA-RS), Foreign Exchange Forward Contracts Valuation Account (FCVA) and Provision for Forward Contracts Valuation Account (PFCVA)**\n\n(₹ crore)\n\n| As on | CGRA | IRA-FS | IRA-RS | FCVA | PFCVA |\n|---|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 | 6 |\n| March 31, 2022 | 9,13,389.29 | 0.00 | 18,577.81 | 2,576.90 | 0.00 |\n| March 31, 2023 | 11,24,733.16 | 0.00 | 0.00 | 1,354.96 | 0.00 |\n| March 31, 2024 | 11,30,793.34 | 0.00 | 0.00 | 170.37 | 0.00 |\n| March 31, 2025 | 13,02,964.89 | 0.00 | 16,843.35 | 6,985.19 | 0.00 |\n| March 31, 2026 | 21,68,530.23 | 0.00 | 0.00 | 0.00 | 43,403.23 |\n\n186",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0017.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "9769cdf40587abb0330a4794bb5ad70b9b939e58ae590176895c342fcd4f07f5",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 894,
+    "seconds": 79.49
+  }
+}

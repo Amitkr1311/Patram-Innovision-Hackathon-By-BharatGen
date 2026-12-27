@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 44,
+  "markdown_text": "| | | (Rs. in Lakhs) |\n|---|---|---|\n| 25 | Other Income | |\n| | Interest on intercompany loan | 1.80 | 128.83 |\n| | Interest income from financial assets at amortised cost | 444.98 | 1.14 |\n| | Net Gain/ Loss on financial asset madatorily measured at fair value through profit or loss | 846.87 | 76.69 |\n| | Net gain on sale of investments mandatorily measured at Fair Value through Profit or Loss | - | 22.33 |\n| | Total | 1,293.64 | 228.99 |\n| 26 | Finance cost | |\n| | Dividend on 7% Cumulative Optionally Convertible Redeemable Preference Shares | 1,394.40 | 1,394.40 |\n| | Transaction Cost | 14.25 | 15.34 |\n| | Finance Cost (EIR 7% CCPS) | 149.36 | 86.19 |\n| | Interest on GST | 15.83 | - |\n| | Total | 1,573.85 | 1,495.93 |\n| 27 | Other expenses | |\n| | Professional fees | 160.17 | 43.30 |\n| | Director Sitting Fees | 13.00 | 16.00 |\n| | Stamp Duty & Registration fees | 0.00 | 0.25 |\n| | Payment to Auditor ( Refer Note Below) | 39.63 | 14.02 |\n| | Other Expenses | 39.95 | 0.10 |\n| | Total | 252.74 | 73.68 |\n| Note : | | |\n| Payment to Auditor | | |\n| Audit Fees | | 5.50 | 4.50 |\n| Quarterly Audit Fees | | 18.00 | - |\n| Limited Review | | 2.00 | 2.40 |\n| Tax Audit Fees | | 1.93 | 1.93 |\n| In other Capacity | | |\n| Certification Matters | | 2.38 | 0.78 |\n| Taxation Matters -Appeals | 0.83 | 4.05 |\n| Others | 8.00 | - |\n| Out of Pocket Expenses | 1.00 | 0.37 |\n| Total | 39.63 | 14.02 |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0044.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 0.938,
+    "image_sha256": "ed22ec68796325cc83e81e182b8ad5f08e77fddfa2c447cee33c7daa0be84cdf",
+    "max_new_tokens": 8192,
+    "input_tokens": 6277,
+    "output_tokens": 529,
+    "seconds": 52.01
+  }
+}

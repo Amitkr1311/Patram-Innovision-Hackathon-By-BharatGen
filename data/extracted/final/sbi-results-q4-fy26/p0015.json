@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 15,
+  "markdown_text": "9. Pursuant to exercise of options under the approved Employee Stock Option Plan (ESOP), following group entities have issued equity shares to their eligible employees: -\n\nI. SBI Cards and Payment Services Limited has allotted 2,43,297 equity shares of ₹10 each during the year ended 31st March 2026. Consequently, the stake of SBI in SBI Cards and Payment Services Limited has reduced from 68.60% to 68.58%.\n\nII. SBI Life Insurance Company Limited has allotted 9,57,038 equity shares of ₹10 each during the year ended 31st March 2026. Consequently, the stake of SBI in SBI Life Insurance Company Limited has reduced from 55.38% to 55.33%.\n\nIII. SBI Funds Management Limited has allotted 21,23,601 equity shares of ₹1 each during the year ended 31st March 2026. Consequently, the stake of SBI in SBI Funds Management Limited has reduced from 61.98% to 61.86% and the stake of SBI Group in SBI Funds Management (International) Private Limited & SBI Funds International (IFSC) Limited has reduced from 61.98% to 61.86% and stake of SBI Group in SBI Pension Funds Private Limited has reduced from 92.40% to 92.37%.\n\nIV. SBI General Insurance Company Limited has allotted 1,31,432 equity shares of ₹10 each during the year ended 31st March 2026.\n\nV. Yes Bank Limited has allotted 2,56,41,735 equity shares of ₹2 each during the year ended 31st March 2026.\n\n10. Pursuant to regulatory approval obtained from the Reserve Bank of India and the Insurance Regulatory and Development Authority of India (IRDAI), SBI acquired an additional 4.925% equity stake in SBI General Insurance Company Ltd on 19th August 2025. Consequent to this acquisition and issuance of equity shares under ESOP scheme as mentioned in point no. 9(IV), the stake of SBI in SBI General Insurance Company Limited has increased from 68.99% to 73.87% as on 31st March 2026.\n\n11. Pursuant to regulatory approval obtained from the Reserve Bank of India, SBI divested 13.18% of its equity shareholding in Yes Bank Limited, comprising 4,13,44,04,897 equity shares, on 17th September 2025. The said divestment resulted in a profit of ₹3,026.57 Crore (net of adjustments as per Accounting Standards 23 – ‘Accounting for Investments in Associates in Consolidated Financial Statements’) which has been recognised in the Consolidated Profit and Loss Account as “Exceptional Items”. Consequent to the aforesaid transaction and issuance of equity shares under ESOP scheme as mentioned in point no. 9(V), the stake of SBI in Yes Bank Ltd. has reduced from 23.97% to 10.78% as on 31st March 2026 and continues to be classified as an Associate.\n\n12. The Bank has allotted 30,59,97,552 fully paid-up equity shares to eligible Qualified Institutional Buyers (QIBs) at an Issue Price of ₹817.00 per equity share of face value of ₹1 each (including a premium of ₹816.00 per equity share), aggregating to ₹25,000 Crore, on 21st July 2025. Post allotment, the Paid-up Equity Share Capital of the Bank increased from ₹892.46 Crore to ₹923.06 Crore comprising of 923,06,17,586 equity shares of face value ₹1 each.\n\n13. Pursuant to Gazette Notification No. CG-DL-E-24102025-267093 dated 23rd October 2025, the name of Chhattisgarh Rajya Gramin Bank and Jharkhand Rajya Gramin Bank has been changed to Chhattisgarh Gramin Bank and Jharkhand Gramin Bank respectively, from the date of notification.",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "9f7df15dfb221b5223c6bfcb5cf09a9f76d57c5c4f3df85ea65596c03021915c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 865,
+    "seconds": 0.05
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "frbm-statements-2026-27",
+  "page_num": 9,
+  "markdown_text": "3\n\n# Macroeconomic Framework Statement (Economic Performance at a Glance)\n\n| S.No. | Item | Absolute value April-December 2024-25 | Absolute value April-December 2025-26 | Percentage change April-December 2024-25 | Percentage change April-December 2025-26 |\n|---|---|---|---|---|---|\n| | **Real Sector** | | | | |\n| 1 | **GDP at Market Prices (₹ Crore) @** | | | | |\n| (a) | At current price | 33068145 | 35713886 | 9.8 | 8.0 |\n| (b) | At 2011-12 price | 18796955 | 20189919 | 6.5 | 7.4 |\n| 2 | Index of Industrial Production@@ | 149.3 | 154.2 | 4.2 | 3.3 |\n| 3 | Wholesale Price Index (2011-12=100) | 154.8 | 154.9 | 2.2 | 0.04 |\n| 4 | Consumer Price Index: Combined (2012=100) | 192.6 | 195.9 | 4.9 | 1.7 |\n| 5 | Money Supply (M3) (₹ thousand crore) $ | 26579 | 29801 | 9.0 | 12.1 |\n| 6 | **Imports at current prices \\*** | | | | |\n| (a) | In Crore | 4583543 | 5056012 | 9.4 | 10.3 |\n| (b) | In USD Million | 546363 | 578609 | 7.9 | 5.9 |\n| 7 | **Exports at current prices \\*** | | | | |\n| (a) | In Crore | 2704317 | 2884251 | 3.3 | 6.7 |\n| (b) | In USD Million | 322408 | 330290 | 1.8 | 2.4 |\n| 8 | Trade Balance (USD Million) \\* | -223956 | -248319 | 18.0 | 10.9 |\n| 9 | **Foreign Exchange Reserves** | | | | |\n| (a) | In Crore | 54,42,176 | 61,81,279 | 5.1 | 13.6 |\n| (b) | In USD Million | 6,35,701 | 6,87,734 | 2.1 | 8.2 |\n| 10 | Current Account Balance (USD Billion) # | -25.3 | -15.0 | - | - |\n| | **Government Finances (₹ crore) ##** | | | | |\n| 1 | Revenue Receipts | 2290710 | 2479109 | 12.16 | 8.22 |\n| 2 | Gross tax revenue | 2750428 | 2984267 | 10.79 | 8.50 |\n| 3 | Tax Revenue (net to Centre) | 1843053 | 1939254 | 6.54 | 5.22 |\n| 4 | Non-Tax Revenue | 447657 | 539855 | 43.32 | 20.60 |\n| 5 | Capital Receipts | 941384 | 901889 | -6.97 | -4.20 |\n| | *of which* | | | | |\n| 6 | Recovery of loans | 18301 | 18226 | -6.61 | -0.41 |\n| 7 | Other Receipts | 8994 | 27821 | -10.53 | 209.33 |\n| 8 | Borrowings and other liabilities | 914089 | 855842 | -6.94 | -6.37 |\n| 9 | Total Expenditure | 3232094 | 3380998 | 5.82 | 4.61 |\n| 10 | Revenue Expenditure | 2546757 | 2593063 | 6.98 | 1.82 |\n| 11 | Capital Expenditure | 685337 | 787935 | 1.74 | 14.97 |\n| 12 | Revenue Deficit | 256047 | 113954 | -24.31 | -55.49 |\n| 13 | Fiscal Deficit | 914089 | 855842 | -6.94 | -6.37 |\n| 14 | Primary Deficit | 105776 | -55217 | -54.81 | -152.20 |\n\n@: GDP for 2025-26 is the First Advance estimate and 2024-25 is a Provisional estimate (both for fiscal years).\n@@: April – November\n\\*: On a Customs basis.\n$: Outstanding as of December 31, 2025, and percentage change year-on-year.\n**: at end-December 2025\n#: April – September.\n##: April-December figure for 2024-25 and 2025-26 are Provisional Estimates as reported by the Controller General of Accounts.",
+  "image_path": "data/pages/frbm-statements-2026-27/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "1fb90f879902090839cedc59b6979fc5058e7d18349e501ec0e3b572ea95cd44",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1120,
+    "seconds": 99.39
+  }
+}

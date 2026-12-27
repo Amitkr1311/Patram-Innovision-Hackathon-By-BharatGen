@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 8,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n| | | 2024-25 | 2025-26 |\n|---|---|---|---|\n| **Schedule 12:** | **Other Assets** | | |\n| | (i) Fixed Assets (net of accumulated depreciation) | 2,512.81 | 6,378.96 |\n| | (ii) **Accrued Income (a + b)** | **64,001.01** | **83,380.28** |\n| | a. *on loans to employees* | 479.85 | 550.63 |\n| | b. *on other items* | 63,521.16 | 82,829.65 |\n| | (iii) Swap Amortisation Account (SAA) | 0.00 | 0.00 |\n| | (iv) Revaluation of Forward Contracts Account (RFCA) | 6,985.19 | 0.00 |\n| | (v) Miscellaneous | 4,540.05 | 6,464.72 |\n| | **Total** | **78,039.06** | **96,223.96** |\n| **Schedule 13:** | **Interest** | | |\n| | **(a) Domestic Sources** | | |\n| | (i) Interest on holding of Rupee Securities | 85,524.67 | 1,17,739.57 |\n| | (ii) Net Interest on LAF Operations | -4,739.82 | -8,681.73 |\n| | (iii) Interest on SDF | -5,844.65 | -10,599.55 |\n| | (iv) Interest on MSF Operations | 464.22 | 118.31 |\n| | (v) Interest on Loans and Advances | 1,922.77 | 1,787.94 |\n| | **Sub total** | **77,327.19** | **1,00,364.54** |\n| | **(b) Foreign Sources** | | |\n| | (i) Interest Income from Foreign Securities | 97,006.66 | 1,07,678.67 |\n| | (ii) Net Interest on Repo/ Reverse Repo Transactions | 158.59 | 129.42 |\n| | (iii) Interest on Deposits | 36,195.20 | 27,407.16 |\n| | **Sub total** | **1,33,360.45** | **1,35,215.25** |\n| | **Total** | **2,10,687.64** | **2,35,579.79** |\n| **Schedule 14:** | **Other Income** | | |\n| | **(a) Domestic Sources** | | |\n| | (i) Exchange | 0.00 | 0.00 |\n| | (ii) Discount | 0.00 | 0.00 |\n| | (iii) Commission | 4,131.64 | 4,523.37 |\n| | (iv) Rent Realised | 9.00 | 14.05 |\n| | (v) Profit/ Loss on sale and redemption of Rupee Securities | 1,105.16 | 886.45 |\n| | (vi) Depreciation on Rupee Securities inter-portfolio transfer | -69.50 | -45.49 |\n| | (vii) Amortisation of premium/ discount on Rupee Securities | -2,681.71 | -5,024.58 |\n| | (viii) Profit/ Loss on sale of Bank's Property | 2.16 | 13.32 |\n| | (ix) Provision no longer required and Miscellaneous Income | -353.40 | -703.05 |\n| | **Sub total** | **2,143.35** | **-335.93** |\n| | **(b) Foreign Sources** | | |\n| | (i) Amortisation of premium/ discount on Foreign Securities | 13,686.63 | 16,354.18 |\n| | (ii) Profit/ Loss on sale and redemption of Foreign Securities | 661.64 | 3,503.49 |\n| | (iii) Exchange gain/ loss from Foreign Exchange Transactions | 1,11,143.38 | 1,68,906.37 |\n| | (iv) Miscellaneous Income | -14.55 | 3,676.25 |\n| | **Sub total** | **1,25,477.10** | **1,92,440.29** |\n| | **Total** | **1,27,620.45** | **1,92,104.36** |\n| **Schedule 15:** | **Agency Charges** | | |\n| | (i) Agency Commission on Government Transactions | 3,531.76 | 4,605.81 |\n| | (ii) Underwriting Commission paid to the Primary Dealers | 15.78 | 86.34 |\n| | (iii) Sundries (Handling charges and turnover commission paid to banks for Relief/ Savings Bonds subscriptions; SBIA, etc.) | 6.47 | 11.18 |\n| | (iv) Fees paid to the External Asset Managers, Custodians, Brokers, etc. | 115.55 | 176.72 |\n| | **Total** | **3,669.56** | **4,880.05** |\n\n177",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0008.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "76809b7dbd7fb684d2a7cefef36d4ad5171f8cbece7b5afc2272846d5e951a83",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1161,
+    "seconds": 103.75
+  }
+}

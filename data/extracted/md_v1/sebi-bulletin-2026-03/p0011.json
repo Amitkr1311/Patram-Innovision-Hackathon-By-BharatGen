@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 11,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\nrecord SIP flows, has resulted in a record cumulative net DII inflow of ₹7.1 lakh crore during the first 11 months of FY26.\n\nChart 10: Trends in FPIs' Investments (₹crore)\n\n| | FPI -Equity (+Hybrid) | FPI-Debt (Debt +VRR +FAR) | DII |\n|---|---|---|---|\n| Mar-25 | 0 | 0 | 0 |\n| Apr-25 | 0 | 0 | 0 |\n| May-25 | 0 | 0 | 0 |\n| Jun-25 | 0 | 0 | 0 |\n| Jul-25 | 0 | 0 | 0 |\n| Aug-25 | 0 | 0 | 0 |\n| Sep-25 | 0 | 0 | 0 |\n| Oct-25 | 0 | 0 | 0 |\n| Nov-25 | 0 | 0 | 0 |\n| Dec-25 | 0 | 0 | 0 |\n| Jan-26 | 0 | 0 | 0 |\n| Feb-26 | 0 | 0 | 0 |\n\nSource: NSDL, NSE and BSE\n\nV. Fund Management Activities\n\nA. Mutual Funds (Annexure Tables Nos. 53 to 54)\n\n- As of February 28, 2026, assets under management (AUM) for the Indian mutual fund industry rose to ₹82.02 lakh crore, a 27.1 per cent increase compared to the end of February 2025.\n- During 2025-26 (up to February 2026), gross funds mobilized by mutual funds reached ₹141.9 lakh crore against redemption/repurchase of ₹132.1 lakh crore, resulting in a net inflow of ₹9.8 lakh crore.\n\nChart 11: Scheme-wise Assets Under Management of Mutual Funds (₹lakh crore)\n\n| Mar-25 | Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 | Feb-26 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Income/Debt | 15.4 | 17.8 | 17.8 | 17.8 | 18.9 | 18.0 | 19.7 | 19.6 | 18.3 | 19.1 | 19.6 |\n| Growth/Equity | 29 | 31 | 32 | 34 | 33 | 34 | 35 | 36 | 36 | 35 | 35 |\n| Hybrid | 9 | 9 | 10 | 10 | 10 | 10 | 11 | 11 | 11 | 11 | 11 |\n| Solution | 11 | 12 | 12 | 13 | 12 | 13 | 14 | 14 | 15 | 15 | 15 |\n| Other | 11 | 12 | 12 | 13 | 13 | 13 | 14 | 14 | 15 | 15 | 15 |\n\nSource: SEBI\n\n11",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0011.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "7b92c07dc7f7639647a759c1eb5f3d57f14311db0557c027aa953d4c2edfef06",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 720,
+    "seconds": 64.97
+  }
+}

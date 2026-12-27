@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 6,
+  "markdown_text": "2\n\n# रुपया कहां से आता है Rupee Comes From\n## (बजट Budget 2026-27)\n\n### बजट Budget (2025-26)\n\n| | |\n|---|---|\n| 24 | [पै. p.] |\n| 17 | [पै. p.] |\n| 22 | [पै. p.] |\n| 4 | [पै. p.] |\n| 5 | [पै. p.] |\n| 18 | [पै. p.] |\n| 9 | [पै. p.] |\n| 1 | [पै. p.] |\n\n### बजट Budget (2026-27)\n\n| | |\n|---|---|\n| Borrowings & Other Liabilities, 24 | [पै. p.] |\n| Corporation Tax, 18 | [पै. p.] |\n| Income Tax *, 21 | [पै. p.] |\n| Customs, 4 | [पै. p.] |\n| Union Excise Duties, 6 | [पै. p.] |\n| GST & Other Taxes, 15 | [पै. p.] |\n| Non Tax Revenue, 10 | [पै. p.] |\n| Non Debt Capital Receipts, 2 | [पै. p.] |\n\nटिप्पणियाः-\n1. कुल प्राप्तियों में करों और शुल्कों में राज्यों का हिस्सा शामिल है, जिन्हें पृष्ठ 1 पर सारणी में घटा दिया गया है\n2. अंकड़ों को पूर्णांकित किया गया है।\n* आयकर में प्रतिभूति संव्यवहार कर शामिल है।\n\nNotes:-\n1. Total receipts are inclusive of States' share of taxes and duties which have been netted in the table on page 1.\n2. Figures have been rounded off.\n* Income tax includes Securities Transaction Tax.",
+  "image_path": "data/pages/budget-glance-2026-27/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "8c686189a969d2bbfda4a771a75f09d7803cdf670a25bba51e62b0d82a736740",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 568,
+    "seconds": 0.04
+  }
+}

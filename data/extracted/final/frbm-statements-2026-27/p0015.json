@@ -1,0 +1,24 @@
+{
+  "doc_id": "frbm-statements-2026-27",
+  "page_num": 15,
+  "markdown_text": "9\n\nan automated basis within three working days from the date of application in case of low-risk applicants and applicants for which output tax liability on supplies to registered person will not exceed ₹ 2.5 lakh per month. This measure will reduce the compliance friction in respect of the registration of the taxpayers.\n\nc) The GST regime is progressively stabilising as is seen from the widening and deepening of tax base. In BE 2026-27, CGST receipts are estimated at ₹10.19 lakh crore, registering a growth of 6.3 per cent over RE 2025-26.\n\nd) Customs duty rates have been rationalised in Budget 2025 with the intent to promote domestic value addition while also balancing the concerns of the domestic industry. Review of custom duty exemptions, review of customs duty rates, addressing issues of misclassification are an ongoing exercise and undertaken on continuous basis in consultation with the stakeholders including administrative ministries and trade associations.\n\ne) As a measure of trade facilitation in customs, 31 separate customs duty notifications were merged into a single and comprehensive notification. This consolidation will streamline ease of compliance in customs procedure by offering one reference point and make regulations easier for interpretation and application. This initiative is in sync with the broader agenda of Government for fostering a transparent and business friendly environment and promotes ease of doing business.\n\nf) Other measures taken for facilitation of trade and streamlining compliance measures are sanction of risk-based provisional refund to facilitate refund claims on account of zero-rated supply of goods or services or both, amendment in CGST Act to provide for GST refunds in respect of low value export consignments, simplified GST registration scheme for small and low-risk businesses, encouraging women participation in international trade, enhancing gender inclusivity in logistics etc.\n\n## Expenditure Policy\n\n42. The Union Government continues to leverage technology as a significant tool for public financial management. The Treasury Single Account (TSA), Single Nodal Agency (SNA) and Central Nodal Agency (CNA) guidelines have ensured transparency and helped in better cash management.\n\n43. SNA SPARSH (Single Nodal Agency - System for Payments and Reporting Across Sectors Holistically) aims at enabling \"Just-in-time\" fund flow from the Consolidated Fund of India and Consolidated Funds of States. Pilot rollout had been notified and, as of now, 50 Centrally Sponsored Schemes across States/UTs have been onboarded.\n\n44. The scope of Direct Benefit Transfer (DBT) has been expanding with adoption of new programs and technologies under Digital India Program. It is aimed to achieve (i) \"Just in time\" transfer of funds and (ii) complete tracking of realization of funds from its release to its credit into the bank account of intended beneficiaries. Reforms in expenditure management makes a direct and significant contribution to the Digital India Initiative of Government of India by enabling electronic payment and receipt for Ministries/ Departments in Government of India.\n\n## Government Borrowings, Lending and Investments\n\n45. Union Government's debt management strategy stands on three pillars – reduction in borrowing costs, risk mitigation and market development.\n\n46. In BE 2026-27, Gross and Net Market borrowings by the Government of India (GoI) through dated securities are budgeted at ₹17.20 lakh crore and ₹11.73 lakh crore, respectively, compared to ₹14.82 lakh crore and ₹11.54 lakh crore in BE 2025-26.\n\n47. As on January 27, 2026, gross market borrowings through dated securities during FY 2025-26 stands at 86.0% (₹12.75 lakh crore) as against BE 2025-26. Further, as on January 27, 2026, net market borrowings through dated securities during FY 2025-26 stands at 68.2 percent (₹7.87 lakh crore) as against BE 2025-26. Notwithstanding the impact of global financial conditions on the Indian G-sec market, the market borrowing programme in FY 2025-26 has been conducted in a non-disruptive manner.\n\n48. Further, to improve debt maturity profile and to better manage redemption pressures, an active",
+  "image_path": "data/pages/frbm-statements-2026-27/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "5f93da6d5f7ddf4862d966b120c656d3a4af72676382065bfb499bc6d1487d6d",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 857,
+    "seconds": 0.04
+  }
+}

@@ -1,0 +1,718 @@
+[
+ {
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 2,
+  "rows": [
+   {
+    "label": "Interest earned",
+    "values": [
+     123097.67,
+     122352.35,
+     119509.39,
+     482797.17
+    ]
+   },
+   {
+    "label": "discount on advances",
+    "values": [
+     89369.91,
+     89013.95,
+     85709.69,
+     350004.36
+    ]
+   },
+   {
+    "label": "Income on investments",
+    "values": [
+     28579.05,
+     28427.51,
+     29456.17,
+     113034.49
+    ]
+   },
+   {
+    "label": "Interest on balances",
+    "values": [
+     1265.52,
+     1279.75,
+     1129.09,
+     6086.38
+    ]
+   },
+   {
+    "label": "Others",
+    "values": [
+     3883.19,
+     3631.14,
+     3214.44,
+     13671.94
+    ]
+   },
+   {
+    "label": "Other income",
+    "values": [
+     17314.1,
+     18562.3,
+     24366.67,
+     68850.28
+    ]
+   },
+   {
+    "label": "TOTAL INCOME",
+    "values": [
+     140411.77,
+     140914.65,
+     143876.06,
+     551647.45
+    ]
+   },
+   {
+    "label": "Interest expended",
+    "values": [
+     78717.67,
+     77365.76,
+     76891.55,
+     309676.69
+    ]
+   },
+   {
+    "label": "Operating expenses",
+    "values": [
+     33989.92,
+     30686.5,
+     35698.47,
+     123548.8
+    ]
+   },
+   {
+    "label": "Employee cost",
+    "values": [
+     16215.25,
+     16003.06,
+     18005.2,
+     65723.78
+    ]
+   },
+   {
+    "label": "Insurance Business",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Other operating expenses",
+    "values": [
+     17774.67,
+     14683.44,
+     17693.27,
+     57825.02
+    ]
+   },
+   {
+    "label": "TOTAL EXPENDITURE",
+    "values": [
+     112707.59,
+     108052.26,
+     112590.02,
+     433225.49
+    ]
+   },
+   {
+    "label": "OPERATING PROFIT",
+    "values": [
+     27704.18,
+     32862.39,
+     31286.04,
+     118421.96
+    ]
+   },
+   {
+    "label": "Provisions (other than tax)",
+    "values": [
+     2872.16,
+     4506.92,
+     6441.69,
+     17538.4
+    ]
+   },
+   {
+    "label": "of which provisions",
+    "values": [
+     3140.46,
+     3215.66,
+     3964.23,
+     15422.5
+    ]
+   },
+   {
+    "label": "Exceptional items",
+    "values": [
+     null,
+     null,
+     null,
+     4593.22
+    ]
+   },
+   {
+    "label": "BEFORE TAX",
+    "values": [
+     24832.02,
+     28355.47,
+     24844.35,
+     105476.78
+    ]
+   },
+   {
+    "label": "Tax expense",
+    "values": [
+     5148.27,
+     7327.32,
+     6201.76,
+     25444.77
+    ]
+   },
+   {
+    "label": "AFTER TAX",
+    "values": [
+     19683.75,
+     21028.15,
+     18642.59,
+     80032.01
+    ]
+   },
+   {
+    "label": "Extraordinary items",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "FOR THE PERIOD",
+    "values": [
+     19683.75,
+     21028.15,
+     18642.59,
+     80032.01
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 3,
+  "rows": [
+   {
+    "label": "Segment Revenue",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Treasury operations",
+    "values": [
+     29757.03,
+     35966.04,
+     38777.09,
+     135516.03
+    ]
+   },
+   {
+    "label": "Wholesale Banking",
+    "values": [
+     40019.92,
+     36628.12,
+     39216.18,
+     149102.41
+    ]
+   },
+   {
+    "label": "Retail Banking operations",
+    "values": [
+     69632.94,
+     67551.0,
+     64564.19,
+     264605.9
+    ]
+   },
+   {
+    "label": "Digital Banking",
+    "values": [
+     879.56,
+     958.26,
+     1237.21,
+     4125.43
+    ]
+   },
+   {
+    "label": "Other Retail Banking",
+    "values": [
+     68753.38,
+     66592.74,
+     63326.98,
+     260480.47
+    ]
+   },
+   {
+    "label": "Insurance Business",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Other Banking operations",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Unallocated",
+    "values": [
+     1001.88,
+     769.49,
+     1318.6,
+     2423.11
+    ]
+   },
+   {
+    "label": "Total Segment Revenue",
+    "values": [
+     140411.77,
+     140914.65,
+     143876.06,
+     551647.45
+    ]
+   },
+   {
+    "label": "Inter Segment Revenue",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Net Segment Revenue",
+    "values": [
+     140411.77,
+     140914.65,
+     143876.06,
+     551647.45
+    ]
+   },
+   {
+    "label": "Segment Results",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Treasury operations",
+    "values": [
+     1259.2,
+     6992.55,
+     8891.35,
+     20346.43
+    ]
+   },
+   {
+    "label": "Wholesale Banking",
+    "values": [
+     10106.14,
+     8225.86,
+     8450.65,
+     31262.64
+    ]
+   },
+   {
+    "label": "Retail Banking operations",
+    "values": [
+     15407.06,
+     15404.97,
+     9325.54,
+     59156.7
+    ]
+   },
+   {
+    "label": "Digital Banking",
+    "values": [
+     6268.89,
+     3636.73,
+     4354.08,
+     18250.88
+    ]
+   },
+   {
+    "label": "Other Retail Banking",
+    "values": [
+     9138.17,
+     11768.24,
+     4971.46,
+     40905.82
+    ]
+   },
+   {
+    "label": "Insurance Business",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Other Banking operations",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Unallocated",
+    "values": [
+     -1940.38,
+     -2267.91,
+     -1823.19,
+     -9882.21
+    ]
+   },
+   {
+    "label": "Sub Total",
+    "values": [
+     24832.02,
+     28355.47,
+     24844.35,
+     100883.56
+    ]
+   },
+   {
+    "label": "Exceptional items",
+    "values": [
+     null,
+     null,
+     null,
+     4593.22
+    ]
+   },
+   {
+    "label": "Ordinary Activities before Tax",
+    "values": [
+     24832.02,
+     28355.47,
+     24844.35,
+     105476.78
+    ]
+   },
+   {
+    "label": "Tax expense",
+    "values": [
+     5148.27,
+     7327.32,
+     6201.76,
+     25444.77
+    ]
+   },
+   {
+    "label": "Extraordinary Profit",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "before share in profit",
+    "values": [
+     19683.75,
+     21028.15,
+     18642.59,
+     80032.01
+    ]
+   },
+   {
+    "label": "Share in profit of associates",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Less: Minority Interest",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Net Profit",
+    "values": [
+     19683.75,
+     21028.15,
+     18642.59,
+     80032.01
+    ]
+   },
+   {
+    "label": "Segment Assets",
+    "values": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Treasury operations",
+    "values": [
+     2041663.15,
+     1848247.04,
+     1784577.65,
+     2041663.15
+    ]
+   },
+   {
+    "label": "Wholesale Banking",
+    "values": [
+     2264501.84,
+     2117381.34,
+     1935573.66,
+     2264501.84
+    ]
+   },
+   {
+    "label": "Retail Banking operations",
+    "values": [
+     3242993.66,
+     3137700.22,
+     2877718.8,
+     3242993.66
+    ]
+   },
+   {
+    "label": "Digital Banking",
+    "values": [
+     31791.06,
+     33990.88,
+     43705.21,
+     31791.06
+    ]
+   },
+   {
+    "label": "Other Retail Banking",
+    "values": [
+     3211202.6,
+     3103709.34,
+     2834013.59,
+     3211202.6
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 4,
+  "rows": [
+   {
+    "label": "Capital and Liabilities",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Capital",
+    "values": [
+     923.06,
+     923.06,
+     892.46,
+     923.06,
+     923.06,
+     892.46
+    ]
+   },
+   {
+    "label": "Reserves",
+    "values": [
+     543519.22,
+     539097.16,
+     440269.66,
+     595207.81,
+     591092.84,
+     486144.3
+    ]
+   },
+   {
+    "label": "Minority interest",
+    "values": [
+     null,
+     null,
+     null,
+     18768.28,
+     19206.89,
+     18025.84
+    ]
+   },
+   {
+    "label": "Deposits",
+    "values": [
+     5975642.12,
+     5701308.86,
+     5382189.53,
+     6043097.12,
+     5767170.77,
+     5439898.02
+    ]
+   },
+   {
+    "label": "Borrowings",
+    "values": [
+     731253.8,
+     635706.86,
+     563572.52,
+     777302.15,
+     685387.62,
+     610857.24
+    ]
+   },
+   {
+    "label": "Other liabilities",
+    "values": [
+     371673.81,
+     284938.86,
+     289129.1,
+     886270.15,
+     817288.59,
+     758367.48
+    ]
+   },
+   {
+    "label": "Total",
+    "values": [
+     7623012.01,
+     7161974.8,
+     6676053.27,
+     8321568.57,
+     7881069.77,
+     7314185.34
+    ]
+   },
+   {
+    "label": "Assets",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "label": "Cash and balances",
+    "values": [
+     268445.3,
+     185768.05,
+     227217.5,
+     268681.74,
+     186103.86,
+     227485.16
+    ]
+   },
+   {
+    "label": "Balances with banks",
+    "values": [
+     116114.53,
+     109156.63,
+     113012.19,
+     133161.47,
+     127289.12,
+     130447.78
+    ]
+   },
+   {
+    "label": "Investments",
+    "values": [
+     1801254.08,
+     1733778.97,
+     1690572.75,
+     2359502.17,
+     2317880.93,
+     2205601.11
+    ]
+   },
+   {
+    "label": "Advances",
+    "values": [
+     4877894.83,
+     4627734.06,
+     4163312.1,
+     4978013.21,
+     4723323.85,
+     4250830.74
+    ]
+   },
+   {
+    "label": "Fixed assets",
+    "values": [
+     54790.35,
+     53423.07,
+     44107.55,
+     57152.1,
+     55737.4,
+     46337.69
+    ]
+   },
+   {
+    "label": "Other assets",
+    "values": [
+     504512.92,
+     452114.02,
+     437831.18,
+     525057.88,
+     470734.61,
+     453482.86
+    ]
+   },
+   {
+    "label": "Total",
+    "values": [
+     7623012.01,
+     7161974.8,
+     6676053.27,
+     8321568.57,
+     7881069.77,
+     7314185.34
+    ]
+   }
+  ]
+ }
+]

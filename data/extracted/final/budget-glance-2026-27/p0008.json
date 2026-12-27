@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 8,
+  "markdown_text": "4\n\n# घाटे का सार Deficit Statistics\n\n(₹ करोड़) (In ₹ crore)\n\n| | | 2024-2025<br>वास्तविक<br>Actuals | 2025-2026<br>बजट<br>अनुमान<br>Budget<br>Estimates | 2025-2026<br>संशोधित<br>अनुमान<br>Revised<br>Estimates | 2026-2027<br>बजट<br>अनुमान<br>Budget<br>Estimates |\n|---|---|---|---|---|---|\n| 1. राजकोषीय घाटा | 1. Fiscal Deficit | 1574431 | 1568936 | 1558492 | 1695768 |\n| | | (4.8) | (4.4) | (4.4) | (4.3) |\n| 2. राजस्व घाटा | 2. Revenue Deficit | 564296 | 523846 | 526764 | 592344 |\n| | | (1.7) | (1.5) | (1.5) | (1.5) |\n| 3. प्रभावी राजस्व घाटा | 3. Effective Revenue Deficit | 291640 | 96654 | 218613 | 99642 |\n| | | (0.9) | (0.3) | (0.6) | (0.3) |\n| 4. प्राथमिक घाटा | 4. Primary Deficit | 458856 | 292598 | 284154 | 291796 |\n| | | (1.4) | (0.8) | (0.8) | (0.7) |\n\nकोषक में दिये गए आंकड़े जीडीपी के प्रतिशत के रूप में हैं।\nFigures in parentheses are as a percentage of GDP\n\n## राजकोषीय घाटा वित्तपोषण के स्रोत Sources of Financing Fiscal Deficit\n\n(₹ करोड़) (In ₹ crore)\n\n| | 2024-2025<br>वास्तविक | 2025-2026<br>बजट<br>अनुमान | 2025-2026<br>संशोधित<br>अनुमान | 2026-2027<br>बजट<br>अनुमान |\n|---|---|---|---|---|\n| | | | | |\n| 1. ऋण प्राप्तियां (निवल) | 1. Debt Receipts (Net) | 1573823 | 1566452 | 1512770 | 1663066 |\n| i. बाजार उधार (सरकारी प्रतिभूति) * | i. Market Borrowings (G-sec) * | 1074512 | 1153834 | 1040439 | 1173210 |\n| ii. अल्पकालीन उधार (राजकोषीय हुंडी आदि) | ii. Short term Borrowing (T-Bill etc.) | -160154 | 0 | 0 | 130000 |\n| iii.अल्प बचतों की तुलना में प्रतिभूतियां | iii. Securities against Small Savings | 429502 | 343382 | 372192 | 386772 |\n| iv.राज्य भविष्य निधियां | iv. State Provident Funds | 3999 | 5000 | 3800 | 3500 |\n| v. अन्य प्राप्तियां (आंतरिक ऋण निधि और लोक लेखा) | v. Other Receipts (Internal Debts and Public Account) | 178692 | 40746 | 75877 | (-)45801 |\n| vi.विदेशी ऋण | vi. External Debt | 47271 | 23490 | 20462 | 15385 |\n| 2. नकद शेष में आहरण द्वारा कमी | 2.Draw Down of Cash Balance * | 608 | 2484 | 45722 | 32702 |\n| कुल जोड़ (राजकोषीय घाटा) | Grand Total (Fiscal Deficit) | 1574431 | 1568936 | 1558492 | 1695768 |\n\n* राशि पुनः खरीद और स्विचिंग प्रचालन को हटाकर है।\n* The amounts are net of Buyback and Switching operations.",
+  "image_path": "data/pages/budget-glance-2026-27/p0008.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "29ee619cdd2eee81d0c5820e4321105bc24d00b1b98352f2e1b2f1494cb08349",
+    "max_new_tokens": 8192,
+    "input_tokens": 6366,
+    "output_tokens": 1398,
+    "seconds": 127.07
+  }
+}

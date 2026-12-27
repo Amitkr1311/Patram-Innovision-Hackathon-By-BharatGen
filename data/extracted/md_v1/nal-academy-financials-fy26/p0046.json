@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 46,
+  "markdown_text": "A. Balance Sheet\n\n(i)\nThe amounts recognised in the standalone balance sheet and the movements in the net defined benefit obligation over the year are as follows:\n\n| Particulars | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Liability at the beginning of the Year | 126.68 | 103.59 |\n| Interest cost | 10.58 | 7.45 |\n| Current Service Cost | 29.94 | 19.64 |\n| Past Service Cost | 78.63 | |\n| Liability transferred in/Acquisitions | 1.77 | (10.85) |\n| Liability Transferred Out/Divestments | (18.70) | |\n| Benefits Paid | (10.81) | - |\n| Actuarial (Gains)/Losses on Obligations - Due to Change in Demographic Assumptions | - | - |\n| Actuarial (Gains)/Losses on Obligations - Due to Change in Financial Assumptions | (6.11) | 4.06 |\n| Actuarial (Gains)/Losses on Obligations - Due to Experience | (3.16) | 2.80 |\n| Liability at the end of the year | 208.82 | 126.68 |\n\n(ii)\nThe amounts recognised in the balance sheet and the movements in the fair value of plan assets over the year are as follows:\n\n| Particulars | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Fair Value of plan assets at the beginning of the year | - | - |\n| Interest Income | - | - |\n| Expected return on plan assets | - | - |\n| Contributions | - | - |\n| Transfer from other company | - | - |\n| Benefits paid | - | - |\n| Actuarial (Gains)/Losses on Obligations - Due to Change in Financial Assumptions | - | - |\n| Fair Value of plan assets at the end of the year | - | - |\n\n(iii)\nThe net liability disclosed above relates to funded plans are as follows:\n\n| Particulars | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Fair value of plan assets as at the end of the year | - | - |\n| Liability as at the end of the year | (208.82) | (126.68) |\n| Net (liability) / asset | (208.82) | (126.68) |\n\n(iv)\nBalance Sheet Reconciliation\n\n| Particulars | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Opening Net Liability | 126.68 | 103.59 |\n| Expenses Recognized in Statement of Profit or Loss | 119.15 | 27.08 |\n| Expenses Recognized in OCI | (9.26) | 6.86 |\n| Net (Liability)/Asset Transfer in | 1.77 | (10.85) |\n| Net (Liability)/Asset Transfer out | (18.70) | - |\n| (Benefit Paid Directly by the Employer) | (10.81) | - |\n| Employers Contribution | - | - |\n| Amount recognised in the Balance Sheet | 208.83 | 126.68 |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0046.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "bb49b1daeb3d29fc212f2764287f2fc52bdadd839df266506b31f1425163c9b0",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 736,
+    "seconds": 65.82
+  }
+}

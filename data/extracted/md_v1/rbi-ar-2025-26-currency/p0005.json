@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-currency",
+  "page_num": 5,
+  "markdown_text": "# CURRENCY MANAGEMENT\n\n## Table VIII.7: Number of Counterfeit Notes Detected (April-March)\n\n(Number of pieces)\n\n| Year | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|\n| 1 | 2 | 3 | 4 |\n| Detection at the Reserve Bank | 17,613 | 10,255 | 5,412 |\n| | (7.9) | (4.7) | (2.4) |\n| Detection at other Banks | 2,05,026 | 2,07,141 | 2,24,334 |\n| | (92.1) | (95.3) | (97.6) |\n| Total | 2,22,639 | 2,17,396 | 2,29,746 |\n\nNotes:1. Figures in parentheses represent the percentage share in total.\n2. Does not include counterfeit notes seized by the police and other enforcement agencies.\nSource: RBI.\n\n₹2000 declined during 2025-26, while those in ₹20 and ₹500 denominations increased by 47.4 per cent, and 20.5 per cent, respectively, as compared with the previous year (Table VIII.8).\n\n### Expenditure on Security Printing\n\nVIII.18 The expenditure incurred on security printing during 2025-26 was ₹4,875.2 crore as against ₹6,372.8 crore during the previous\n\n## Table VIII.8: Denomination-wise Counterfeit Notes Detected in the Banking System (April-March)\n\n(Number of pieces)\n\n| Denomination (₹) | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|\n| 1 | 2 | 3 | 4 |\n| 2 and 5 | 1 | 3 | 0 |\n| 10 | 235 | 159 | 133 |\n| 20 | 297 | 253 | 373 |\n| 50 | 15,366 | 12,015 | 10,274 |\n| 100 | 66,310 | 51,069 | 45,621 |\n| 200 | 28,672 | 32,660 | 30,591 |\n| 500 (Specified Banknotes) | 11 | 5 | 15 |\n| 500 | 85,711 | 1,17,722 | 1,41,907 |\n| 1000 (Specified Banknotes) | 1 | 2 | 8 |\n| 2000 | 26,035 | 3,508 | 824 |\n| Total | 2,22,639 | 2,17,396 | 2,29,746 |\n\nSource: RBI.\n\nyear due to reduced indent of banknotes during 2025-26.\n\n## Other Initiatives\n\n### Launch of Indian Currency Microsite\n\nVIII.19 Indian Currency Microsite (https://indiancurrency.rbi.org.in) was launched on September 10, 2025, replacing the earlier ‘Paisa Bolta Hai’ microsite. The microsite provides a platform to access information on banknotes such as details of the design and security features through a 360-degree view, multimedia (video, audio and animation) and interactive games with simple and efficient navigation. The microsite also has a dedicated section for information on exchange of banknotes.\n\n### Revision of Services under Citizen’s Charter\n\nVIII.20 Three services pertaining to exchange of notes received through Postal Covers, Triple Lock Receptacles (TLRs) and notes that cannot withstand normal handling, have now been brought under the ambit of citizen’s charter to ensure efficiency in services to general public.\n\n### Awareness Campaign on Misinformation on Coins, Mobile Aided Note Identifier (MANI) and Exchange Facility for Soiled Banknotes\n\nVIII.21 Sustained awareness campaigns through print, digital and social media to dispel misinformation on coins resulted in substantial increase in acceptance of coins amongst public. Further, media campaigns were also organised for creating awareness on exchange facility for soiled notes.\n\n### Improved safety and hygiene standards of banknotes\n\nVIII.22 Anti-bacterial and anti-microbial treatments developed inhouse by our banknotes\n\n125",
+  "image_path": "data/pages/rbi-ar-2025-26-currency/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "335b74aad20169d9e509e9614492d494827c54cfb517a44bdd56c9defde6880e",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 900,
+    "seconds": 80.03
+  }
+}

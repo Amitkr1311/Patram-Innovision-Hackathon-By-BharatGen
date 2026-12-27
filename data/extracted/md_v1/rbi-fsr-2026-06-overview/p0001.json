@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-fsr-2026-06-overview",
+  "page_num": 1,
+  "markdown_text": "# Overview\n\nThe Financial Stability Report (FSR) is a half-yearly publication, with contributions from all financial sector regulators. It presents the collective assessment of the Sub Committee of the Financial Stability and Development Council on current and emerging risks to the stability of the Indian financial system.¹\n\n## Global Macroeconomic Vulnerabilities\n\nDespite repeated shocks, the global financial system has thus far demonstrated notable resilience, with markets remaining orderly after an initial bout of volatility following the outbreak of the West Asia conflict. Market optimism has been supported by lower-than-anticipated increase in price of oil futures, strong corporate earnings, the AI-driven investment boom, and easy financial conditions.\n\nNevertheless, global financial stability risks remain elevated. Despite the interim peace deal to end the conflict, lingering supply chain uncertainties could tighten financial conditions and worsen inflationary pressures, prompting a reassessment of the monetary policy outlook. At the same time, vulnerabilities arising from elevated public debt, bond market fragilities, high asset valuations, and the growing role of leveraged non-bank financial intermediaries (NBFIs) could amplify future shocks. Consequently, while markets remain resilient, the combination of elevated vulnerabilities and evolving macro-financial risks continue to pose challenges to global financial stability.\n\n## Domestic Macroeconomic Conditions\n\nThough headwinds from the West Asia conflict are receding with the signing of the interim peace deal, the Indian economy and the financial system continue to remain susceptible to geopolitical tensions and associated shocks. Exchange rate volatility may rise if oil prices increase due to the delayed normalisation of supply chain disruptions and additional demand to replenish inventory. A sharp correction in global equity markets, particularly if driven by a reassessment of corporate earnings growth and elevated valuations in AI-related stocks, could spill over to domestic markets.\n\nIndia's macroeconomic fundamentals are stronger compared to many of its peers and in comparison, to previous crisis episodes, which provide important buffers to withstand these shocks. A robust and resilient financial system, underpinned by strong bank and non-bank balance sheets with adequate capital and liquidity buffers, provides a strong foundation. Accordingly, even amid an uncertain global backdrop, the potential for external shocks to generate systemic financial stress and spill over to the real economy remains contained. Moreover, the balance of risks has shifted favourably, supported by the cessation of hostilities in the West Asia conflict and the recent policy measures by the Government and the Reserve Bank aimed at strengthening capital inflows.\n\n## Financial Institutions: Soundness and Resilience\n\nScheduled commercial banks (SCBs) remained resilient, supported by strong capital and liquidity buffers, continued improvement in asset quality with non-performing assets ratios declining to multi-decadal lows, and stable profitability. Credit and deposit growth gained momentum during the second half of 2025-26. Macro stress test results\n\n---\n\n¹ This report reflects information available as of June 10, 2026, unless explicitly specified otherwise.\n\n1",
+  "image_path": "data/pages/rbi-fsr-2026-06-overview/p0001.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "3b9e478b2f6c552bebe9e6c621ebab6c4ca7244b9f5ccaf0bb6368e94e2f0904",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 587,
+    "seconds": 53.02
+  }
+}

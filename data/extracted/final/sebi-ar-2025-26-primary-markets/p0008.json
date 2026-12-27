@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 8,
+  "markdown_text": "Chapter 3 » Primary Markets\n\nTable 3.5: Resource Mobilisation through Preferential Allotments\n\n| Year | Only NSE No. of Issues | Only NSE Amount (₹crore) | Only BSE No. of Issues | Only BSE Amount (₹crore) | Only MSEI No. of Issues | Only MSEI Amount (₹crore) | Common No. of Issues | Common Amount (₹crore) | Total No. of Issues | Total Amount (₹crore) |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 2024-25 | 149 | 4,198 | 478 | 20,194 | 6 | 87 | 355 | 59,604 | 988 | 84,084 |\n| 2025-26 | 203 | 3,679 | 691 | 17,029 | 7 | 71 | 403 | 1,27,441 | 1,304 | 1,48,219 |\n\nSource: BSE, MSEI and NSE\n\nC. **Resource mobilisation through preferential allotments:** Preferential allotment serves as an alternative mode of resource mobilization for listed companies, enabling the issuance of shares or convertible securities to a select group of investors. During 2025-26, the capital raised through preferential issues reached ₹1,48,219 crore, marking a significant increase of 76.3 per cent compared to previous year (Table 3.5).\n\nD. **Resource mobilisation through social stock exchange:** During 2025-26, five non-profit organizations were listed on the SSE of the BSE/NSE. These listings raised ₹21.9 crore, up from ₹14.8 crore mobilized through six issuances in 2024-25 (Chart 3.5).\n\nE. **Regulatory approvals:** During 2025-26, 244 new applications for public issuances were received and 61 applications were carried over from the\n\nTable 3.6: Time Taken for Regulatory Approval of Applications for Public Issues\n\n| Year | Total Applications received | Processed | Pending | Median (Average) Time for Processing of Applications* (Working days) |\n|---|---|---|---|---|\n| 2024-25 | 190 | 164 | 61 | 26 (28) |\n| 2025-26* | 244 | 247 | 58 | 25 (27) |\n\nNotes: i. *Represents the median (average) time taken, excluding the time for which the queries were pending with intermediary or with other regulator.\nii. During 2025-26, the median (average) time taken including the time for which the queries were pending with intermediary or with other regulator is 84 (86) working days.\n\nprevious year, of which, 247 offer documents were processed. The median processing time for these applications (excluding the time for which queries were pending with intermediaries or with other regulator) was 25 working days. By the end of 2025-26, 58 applications remained pending (Table 3.6).\n\n### 3.2 DEBT MARKET AND HYBRIDS\n\nDuring 2025-26, the Indian corporate bond market experienced a contraction for the first time since 2021-22, declining by 8.4 per cent to ₹9.1 lakh crore. Despite the dip in overall fund mobilisation, the market demonstrated resilience as the number of issuances rose to 1,967. To sustain this momentum and counter the drop in volume, SEBI implemented various measures focused on deepening market liquidity, expanding retail investor participation, and leveraging advanced digital technology.\n\nChart 3.5: Fund Mobilisation through SSE (₹crore)\n\n| Year | Amount (₹ Crore) |\n|---|---|\n| 2025-26 | 21.9 |\n| 2024-25 | 14.8 |\n\nSource: BSE and NSE\n\n33",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0008.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "ef42c8a0e1ce2473c3749002c64a78907abe843e4fdbca91a73e03a8681c8474",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 854,
+    "seconds": 0.04
+  }
+}

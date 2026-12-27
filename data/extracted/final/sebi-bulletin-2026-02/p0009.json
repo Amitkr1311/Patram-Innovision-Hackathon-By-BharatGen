@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 9,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n## Chart 6: Trends in Notional Turnover in Currency Derivatives Segment (₹crore)\n\n| | |\n|---|---|\n| 1,20,000 | |\n| 1,00,000 | |\n| 80,000 | |\n| 60,000 | |\n| 40,000 | |\n| 20,000 | |\n| 0 | |\n| Feb-25 | Mar-25 | Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 |\n\nSource: BSE, NSE and MSEI\n\n## Chart 7: Trends in Turnover in Interest Rate Derivatives (₹crore)\n\n| | |\n|---|---|\n| 2,500.00 | |\n| 2,000.00 | |\n| 1,500.00 | |\n| 1,000.00 | |\n| 500.00 | |\n| 0.00 | |\n| Feb-25 | Mar-25 | Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 |\n\nSource: NSE\n\n- **Commodity Derivatives:** In January 2026, the MCX iCOMDEX Composite index gained 12 per cent M-o-M. This growth was fuelled by the Energy and Bullion sub-indices, which rose by 17 per cent and 13 per cent, respectively, while the Metal index saw a more modest uptick of 1.5 per cent.\n- On a year-on-year basis, the composite index, MCX iCOMDEX, surged by 70.8 per cent compared to January 2025 end. This expansion was driven primarily by a stellar 99.2% rally in the Bullion index and a 26% increase in Metals, whereas the Energy index remained largely flat over the same period.\n\n## Chart 8: Movement of Domestic Commodity Derivatives Market Indices\n\n| | |\n|---|---|\n| 200 | |\n| 180 | |\n| 160 | |\n| 140 | |\n| 120 | |\n| 100 | |\n| 80 | |\n| Jan-25 | Mar-25 | May-25 | Jul-25 | Sep-25 | Nov-25 | Jan-26 |\n\nSource: MCX; all indices are normalized to 100 from Sep-24\n\n## Chart 9: Trends in Commodity Derivatives Turnover (₹crore)\n\n| | |\n|---|---|\n| 35 | 25,000 |\n| 30 | 20,000 |\n| 25 | 15,000 |\n| 20 | 10,000 |\n| 15 | 5,000 |\n| 10 | |\n| 5 | |\n| Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 |\n\nSource: MCX and NCDEX\n\n9",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "bddf1efbb2ab8e69562d49bc7413953949e0663bb753ed5d82566a954c86ac11",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 681,
+    "seconds": 0.04
+  }
+}

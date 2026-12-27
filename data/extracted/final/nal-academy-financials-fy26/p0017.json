@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 17,
+  "markdown_text": "NAL ACADEMY LIMITED (Formerly known as NSE Academy Limited)\n(U67190MH2016PLC274239)\nSTANDALONE STATEMENT OF CHANGES IN EQUITY FOR THE YEAR ENDED MARCH 31, 2026\n\n(A) Equity Share Capital\n\n(Rs. in Lakhs)\n\n| | |\n|---|---|\n| Balance as at April 01, 2024 | 1,000.00 |\n| Changes in equity share capital during the year | - |\n| Balance as at March 31, 2025 | 1,000.00 |\n| | |\n| Balance as at April 01, 2025 | 1,000.00 |\n| Changes in equity share capital during the year | - |\n| Balance as at March 31, 2026 | 1,000.00 |\n\n(B) Other Equity\n\n(Rs. in Lakhs)\n\n| Particulars | Retained Earnings | Equity Component of Compound financial Instrument | Total |\n|---|---|---|---|\n| Balance as at April 01, 2024 | (3,300.64) | - | (3,300.64) |\n| Profit / (loss) for the year | (1,631.43) | - | (1,631.43) |\n| Other Comprehensive Income year | (5.13) | - | (5.13) |\n| 7% CCPS issued during the year | - | 2,639.05 | 2,639.05 |\n| Balance as at March 31, 2025 | (4,937.21) | 2,639.05 | (2,298.16) |\n| | | | |\n| Balance as at April 01, 2025 | (4,937.20) | 2,639.05 | (2,298.15) |\n| Profit / (loss) for the year | 310.25 | - | 310.25 |\n| Other Comprehensive Income year | 9.26 | - | 9.26 |\n| Balance as at March 31, 2026 | (4,617.69) | 2,639.05 | (1,978.64) |\n\nThe accompanying notes are an integral part of the standalone financial statements.\n\nAs per our report of even date attached\n\nFor KHANDELWAL JAIN & CO.\nChartered Accountants\nFirm's Registration no: 105049W\n\nDIPESH MEWADA\nPartner\nMembership No.: 188189\n\nPlace : Mumbai\nDate : April 15, 2026\n\nFor and on behalf of the Board of Directors\n\nIan Desouza\nDirector\nDIN : 10721685\n\nShharad Dhakate\nDirector\nDIN : 10076550\n\nAbhilash Misra\nMD & CEO\nDIN : 08955311\n\nSohan Mandlik\nChief Financial Officer\n\nPenaaz Dastoor\nCompany Secretary",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0017.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "b7d720915111d074cf5657d3989d89c93fbff6d53c8785c9ebeede44ab5d844a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 630,
+    "seconds": 0.05
+  }
+}

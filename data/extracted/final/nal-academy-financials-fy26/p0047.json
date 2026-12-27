@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 47,
+  "markdown_text": "## B. Statement of Profit & Loss\n\n### (i)\n\n| Net Interest Cost for Current Year | For the year ended 31.03.2026 | For the year ended 31.03.2025 |\n|---|---|---|\n| Particulars | | |\n| Interest Cost | 78.63 | 7.45 |\n| Interest Income | - | - |\n| Net Interest Cost for Current Year | 78.63 | 7.45 |\n\n### (ii)\n\n| Expenses recognised in the Statement of Profit & Loss | For the year ended 31.03.2026 | For the year ended 31.03.2025 |\n|---|---|---|\n| Particulars | | |\n| Current Service cost | 29.94 | 19.64 |\n| Past Service cost | 78.63 | - |\n| Net Interest Cost | 10.58 | 7.45 |\n| Expenses recognised in the Statement of Profit & Loss | 119.15 | 27.08 |\n\n### (iii)\n\n| Expenses recognised in the Other Comprehensive Income | For the year ended 31.03.2026 | For the year ended 31.03.2025 |\n|---|---|---|\n| Particulars | | |\n| Expected return on plan assets | (9.26) | 6.86 |\n| Actuarial (Gain) or Loss | - | - |\n| Net (Income)/Expense for the Year Recognized in OCI | (9.26) | 6.86 |\n\n## C\n\n| Fair value of plan assets at the Balance Sheet Date for defined benefit obligations | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Particulars | | |\n| Insurer Managed Funds | - | - |\n| Total | - | - |\n\n## D\n\n| Sensitivity Analysis | | |\n|---|---|---|\n| Particulars | As at 31.03.2026 | As at 31.03.2025 |\n| Projected Benefit Obligation on Current Assumptions | 208.82 | 126.68 |\n| Delta Effect of +1% Change in Rate of Discounting | (10.68) | (7.33) |\n| Delta Effect of -1% Change in Rate of Discounting | 11.91 | 8.22 |\n| Delta Effect of +1% Change in Rate of Salary Increase | 11.47 | 7.88 |\n| Delta Effect of -1% Change in Rate of Salary Increase | (10.50) | (7.18) |\n| Delta Effect of +1% Change in Rate of Employee Turnover | (2.18) | (1.99) |\n| Delta Effect of +1% Change in Rate of Employee Turnover | 2.38 | 2.16 |\n\nE\n\n| Maturity Analysis | | |\n|---|---|---|\n| Projected Benefit payable in Future Years from the date of reporting | As at 31.03.2026 | As at 31.03.2025 |\n| 1st Following Year | 20.02 | 9.39 |\n| 2nd Following Year | 21.03 | 11.64 |\n| 3rd Following Year | 20.72 | 12.32 |\n| 4th Following Year | 20.61 | 12.13 |\n| 5th Following Year | 47.88 | 12.02 |\n| Sum of Years 6 to 10 year | 87.14 | 71.37 |\n| Sum of Years 10 and above | 120.31 | 79.06 |\n\nF\n\n| Significant actuarial assumptions are as follows: | | |\n|---|---|---|\n| Particulars | As at 31.03.2026 | As at 31.03.2025 |\n| Discount Rate | 7.14% | 6.65% |\n| Rate of Return on Plan Assets | N.A. | N.A. |\n| Salary Escalation | 10.00% | 10.00% |\n| Attrition Rate | 12.00% | 12.00% |\n\n30 Segment Reporting\n\nOperating segments are reported in a manner consistent with the internal reporting provided to the Chief Operating Decision Maker (\"CODM\") of the Company. The CODM, who is responsible for allocating resources and assessing performance of the operating segments, has been identified as the Chief Executive Officer of the Company. The Company operates only in one Business Segment i.e. Imparting Education in relation to various areas including financial market and the activities incidental thereto within India, hence does not have any reportable Segments as per Indian Accounting Standard 108 \"Operating Segments\".\n\n[Stamp: KHANDELWAL & CO. CHARTERED ACCOUNTANTS MUMBAI]\n\n[Stamp: NAL ACADEMY LIMITED MUMBAI]",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0047.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "acbeb99a58a22dfdc3f4a86651c1bcb837131c0bf04f95a11531293232c95762",
+    "max_new_tokens": 8192,
+    "input_tokens": 6273,
+    "output_tokens": 1064,
+    "seconds": 97.87
+  }
+}

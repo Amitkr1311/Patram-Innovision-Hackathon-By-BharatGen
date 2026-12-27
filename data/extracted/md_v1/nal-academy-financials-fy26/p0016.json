@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 16,
+  "markdown_text": "NAL ACADEMY LIMITED (Formerly known as NSE Academy Limited)\n(U67190MH2016PLC274239)\nSTANDALONE STATEMENT OF CASH FLOW FOR THE YEAR ENDED MARCH 31, 2026\n\n(Rs. in Lakhs)\n\n| Particulars | For the year ended 31.03.2026 | For the year ended 31.03.2025 |\n|---|---|---|\n| C) CASHFLOW FROM FINANCING ACTIVITIES | | |\n| Proceeds from Issue of Compulsory Convertible Preference Shares (CCPS) | - | 4,212.00 |\n| Payment towards Lease Liability | (57.20) | (29.26) |\n| NET CASH FROM (USED IN) FINANCING ACTIVITIES - Total (C) | (57.20) | 4,182.74 |\n| NET INCREASE / (DECREASE) IN CASH AND CASH EQUIVALENTS (A+B+C) | 4,468.32 | 435.65 |\n| CASH AND CASH EQUIVALENTS : OPENING BALANCE | 640.12 | 204.48 |\n| CLOSING CASH AND CASH EQUIVALENTS : CLOSING BALANCE | 5,108.44 | 640.12 |\n| NET INCREASE / (DECREASE) IN CASH AND CASH EQUIVALENT | 4,468.32 | 435.65 |\n\nNotes to Cash Flow Statement :\n\n1. Cash and cash equivalent represent cash and bank balances.\n2. The above Cash Flow Statement has been prepared under the \"Indirect Method\" as set out in the Ind AS - 7 on Statement of Cash Flow.\n3. Previous year's figures have been regrouped/ reclassified wherever necessary to correspond with the current year classification / disclosure.\n4. The accompanying notes are an integral part of the standalone financial statements.\n\nAs per our report of even date attached\n\nFor KHANDELWAL JAIN & CO.\nChartered Accountants\nFirm's Registration no: 105049W\n\nDIPESH MEWADA\nPartner\nMembership No.: 188189\n\nPlace : Mumbai\nDate : April 15, 2026\n\nFor and on behalf of the Board of Directors\n\nIan Desouza\nDirector\nDIN : 10721685\n\nShharad Dhakkate\nDirector\nDIN : 10076550\n\nAbhilash Misra\nMD & CEO\nDIN : 08955311\n\nSohan Mandlik\nChief Financial Officer\n\nPenaaz Dastoor\nCompany Secretary",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0016.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "86fbedc04de1193dd19d448d10abe4de5941d72346220882a345f8a051c18ba6",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 556,
+    "seconds": 50.91
+  }
+}

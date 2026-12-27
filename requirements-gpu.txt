@@ -1,0 +1,8 @@
+# Versions the Patram 1.5 model card was tested with. torch==2.10.0 is also on
+# the card; install the build that matches your CUDA version first.
+transformers==4.57.6
+accelerate
+einops
+huggingface_hub
+bitsandbytes  # only for --load-in-4bit
+-r requirements.txt

@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-circular-2026-03-23",
+  "page_num": 2,
+  "markdown_text": "भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\nas well as to promote ease of doing business for brokers by harmonizing and relaxing the reporting obligations, it has been decided to modify the relevant paras in Master Circular as under:\n\n## 15. Enhanced Supervision of Stock Brokers / Depository Participants\n\n15.1. ....\n\n15.1.1. *Uniform nomenclature to be followed by stock brokers for Naming/Tagging of Bank and Demat Accounts and the reporting of such bank accounts to the Stock Exchanges.*\n\n## 15.3. Naming/Tagging of Bank and Demat Accounts by Stock Broker\n\n15.3.4. *All demat accounts maintained by stock brokers should be appropriately tagged. Further, it is prescribed that:*\n\n15.3.4.5. *The provisions at 15.3.4 shall not be applicable to stock brokers which are also primary dealers for their demat accounts which are used exclusively for activities other than stock broking activities.*\n\n## 15.4. Reporting of Bank maintained by Stock Broker\n\n15.4.1. ....\n\n15.4.1.1. *Stock broker which is also bank or primary dealer, shall be required to report only those bank accounts to the stock exchanges that are used for their stock broking activities.*\n\n15.4.2. *Deleted*\n\n15.4.3. *Stock Exchanges and/or depositories, as the case may be, shall ensure the following:*\n\nPage 2 of 4",
+  "image_path": "data/pages/sebi-circular-2026-03-23/p0002.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "284cdcd3c436472112acc1f8e8a1b41068eb9fe7df0933ba25f45adc4c203df4",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 342,
+    "seconds": 0.04
+  }
+}

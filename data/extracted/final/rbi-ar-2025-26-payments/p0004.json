@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 4,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n- To work towards identifying frictions in processing of beneficiary leg of cross-border payments and framing suitable regulatory policy/action in consultation with the relevant stakeholders in India (Paragraph IX.13).\n\n## Implementation Status\n\nIX.10 The Reserve Bank conducted a ‘Survey on Usage of Digital Payments’ covering more than 30,000 users and 10,000 merchants spread across the country. The survey indicated that 52 per cent of users had adopted digital payments, primarily driven by speed and convenience. Adoption varied across parameters like age, income, gender and location indicating scope for policy action. Among merchants, 67 per cent reported accepting digital payment modes, with a majority indicating a positive impact of the same on business operations. UPI emerged as the predominant payment mode both in terms of usage and acceptance.\n\nIX.11 The first phase of the DPiP prototype - namely, the establishment of the Smart Registry - has been operational since August 2025.\n\nIX.12 The Reserve Bank issued ‘Payments Vision 2028’ on March 27, 2026, outlining its strategic priorities for digital payments up to December 2028 (Box IX.1).\n\nIX.13 To examine frictions faced in timely credit of inward cross-border payments to beneficiary accounts, a draft circular was issued for public consultation on October 29, 2025. Inputs received\n\n### Box IX.1\n### Payments Vision 2028\n\nThe Reserve Bank has been publishing Payment Vision documents periodically since 2001 to encourage innovation, and enhance the resilience, inclusivity, and user-friendliness of digital payments.\n\nTo enhance safety in digital payments, measures such as enabling or disabling transactions across digital payment modes through issuer channels; developing a shared responsibility framework wherein both the customer’s bank (issuer) and the beneficiary’s bank jointly bear liability; reviewing the design and security features of cheques; and introducing a Cyber Key Risk Indicators (KRI) framework for non-bank payment system operators will be examined.\n\nIn the area of cross-border payments, steps to enhance efficiency shall be explored, and detailed progress reports shall be published.\n\nFurther, for promoting ease of doing business and convenience, streamlining the regulatory process for cross-border payment authorisation under the Payment and Settlement Systems (PSS) Act, 2007 and Foreign Exchange Management Act (FEMA), 1999 shall be explored along with examining the case for recognising small payment system providers under a perpetual regulatory sandbox structure. Facilitating migration of payment instructions from one account to another and thereby enabling customers to change their bank accounts with minimal friction shall also be explored.\n\nTo provide a fillip to research pertaining to digital payments, dedicated research and training capacity is proposed to be developed apart from facilitating enhanced access to domestic and cross-border payments data.\n\nTo promote systemic stability and integrity, banking entities deemed to be playing a critical role in facilitating digital payments within the regulatory fold shall be explored along with examining the case for introducing a uniform Domestic Legal Entity Identifier (DLEI).\n\nInnovation in card payments space shall be encouraged and introduction of electronic cheques shall be attempted. Further, developing a framework to usher interoperability in TReDS shall be explored to promote inclusivity.\n\nSource: RBI.\n\n130",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0004.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "acdf3fb506c72ffe29a41fb4e41ff06b63cf818c52fdbbde136bffd3d0f3f0f1",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 657,
+    "seconds": 0.05
+  }
+}

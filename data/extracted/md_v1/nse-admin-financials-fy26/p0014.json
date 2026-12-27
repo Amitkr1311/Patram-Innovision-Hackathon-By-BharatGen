@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 14,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\n### Intangible assets under development\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Software development | - | 93.44 |\n| Total | - | 93.44 |\n\n### Intangible assets under development ageing schedule as on March 31, 2025\n\n| Intangible assets under development | Amount in Intangible Assets Under Development for a period of | | | | Total |\n|---|---|---|---|---|---|\n| | Less than 1 year | 1 - 2 years | 2 - 3 years | More than 3 years | |\n| PaRRVa data center software development | 93.44 | - | - | - | 93.44 |\n| Total | 93.44 | - | - | - | - |\n\n### 4 Income tax assets (Net)\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Tax deducted at source | 87.10 | 7.46 |\n| Total | 87.10 | 7.46 |\n\n### 5 Other financial assets (Current)\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Receivable - Related Party | 822.07 | - |\n| Interest accrued on Bank Deposits | - | - |\n| Other assets | 2.09 | 1.32 |\n| Total | 824.17 | 1.32 |\n\n### 6 Other assets (Current)\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Balance with statutory authorities | 24.04 | 11.71 |\n| Prepaid expense | 8.70 | - |\n| Others | 0.10 | - |\n| Total | 32.83 | 11.71 |\n\n### 7 Trade receivables\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Secured, considered good | - | - |\n| Unsecured, considered good | 16.89 | - |\n| Having significant increase in Credit Risk | - | - |\n| Credit impaired | - | - |\n| Receivables from related parties (net) | - | - |\n| Total | 16.89 | - |\n\n### Trade Receivable Ageing\n\n| Particulars | Trade Receivables Ageing Schedule as on 31.03.2026 | | | | | Total |\n|---|---|---|---|---|---|---|\n| | Less than 6 months | 6 months to 1 year | 1 - 2 years | 2 - 3 years | More than 3 years | |\n| (i) Undisputed trade receivables - considered good | 16.89 | - | - | - | - | 16.89 |\n| (ii) Undisputed trade receivables - considered doubtful | - | - | - | - | - | - |\n| (iii) Disputed trade receivables - considered good | - | - | - | - | - | - |\n| (iv) Disputed trade receivables - considered doubtful | - | - | - | - | - | - |\n| Total | 16.89 | - | - | - | - | - |\n\n### Trade Receivables Ageing Schedule as on 31.03.2025\n\n| Particulars | Trade Receivables Ageing Schedule as on 31.03.2025 | | | | | Total |\n|---|---|---|---|---|---|---|\n| | Less than 6 months | 6 months to 1 year | 1 - 2 years | 2 - 3 years | More than 3 years | |\n| (i) Undisputed trade receivables - considered good | - | - | - | - | - | - |\n| (ii) Undisputed trade receivables - considered doubtful | - | - | - | - | - | - |\n| (iii) Disputed trade receivables - considered good | - | - | - | - | - | - |\n| (iv) Disputed trade receivables - considered doubtful | - | - | - | - | - | - |\n| Total | - | - | - | - | - | - |\n\n[Stamp: GOKHALE & SATHE MUMBAI CHARTERED ACCOUNTANTS FIRM No. 103264W]\n\n[Stamp: NSE Administration And Supervision Limited Mumbai]",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "19f16d082a22d09762b7fb006adea07f9b71708fa38cf5c4420ab978bd031ac5",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1058,
+    "seconds": 94.11
+  }
+}

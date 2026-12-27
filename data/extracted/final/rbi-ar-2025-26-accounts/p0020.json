@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 20,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n## Table XII.5: Details of Foreign Currency Assets (FCA)\n\n(₹ crore)\n\n| Particulars | As on March 31 2025 | As on March 31 2026 |\n|---|---|---|\n| 1 | 2 | 3 |\n| I Investments-Foreign-BD* | 14,32,572.10 | 15,32,082.73 |\n| II Investments-Foreign-ID | 34,50,960.74 | 37,36,151.53 |\n| Total | 48,83,532.84 | 52,68,234.26 |\n\n*: Includes shares in BIS and Society for Worldwide Interbank Financial Telecommunications (SWIFT) and SDR transferred from Gol valued at ₹15,619.92 crore as on March 31, 2026 compared to ₹13,361.50 crore as on March 31, 2025.\n\nNotes: 1. The Reserve Bank has agreed to make resources available under the IMF's New Arrangements to Borrow (NAB). Effective January 1, 2021, India's commitment under NAB stands at SDR 8.88 billion (₹1,14,364.00 crore/ US$ 12.06 billion). As on March 31, 2026, no investments are outstanding under NAB.\n\n2. The Reserve Bank has agreed to invest up to an amount, the aggregate of which shall not exceed US$ 5 billion (₹47,415.65 crore), in the bonds issued by India Infrastructure Finance Company (UK) Limited. As on March 31, 2026, the Reserve Bank has invested US$ 0.40 billion (₹3,793.25 crore) in such bonds.\n\n3. During the year 2013-14, the Reserve Bank and Gol entered into a MoU for transfer of SDR holdings from Gol to RBI in a phased manner. As on March 31, 2026, SDR 1.18 billion (₹15,236.92 crore/ US$ 1.61 billion) were held by the Reserve Bank.\n\n4. With a view to strengthening regional financial and economic cooperation, the Reserve Bank has agreed to offer an amount of US$ 2 billion both in foreign currency and Indian Rupee under SAARC Swap Arrangement to SAARC member countries. As on March 31, 2026, amount lent under SAARC and ACU currency swap arrangements stood at US$ 1.25 billion (₹11,837.16 crore).\n\n5. The nominal value of foreign securities posted as collateral and margin in repurchase and IRF transactions was ₹1,85,563.08 crore/ US$ 19.57 billion and the nominal value of those received under reverse repurchase transactions was ₹1,83,158.73 crore/ US$ 19.31 billion as on March 31, 2026.\n\n6. The nominal value of foreign securities lent under Security Lending arrangement was ₹1,13,685.01 crore/ US$ 11.99 billion as on March 31, 2026.\n\n7. The Notional amount of IRF contracts and currency futures contracts was US$ 3.62 billion and US$ 1.40 billion, respectively. The notional amount of futures contracts is used to compute daily margin payable/receivable and does not necessarily require settlement.\n\n8. The notional amount payable/receivable as part of cross-currency forwards/swaps (other than USD-INR deals) was US$ 4.14 billion.\n\n## v) Investments-Domestic-Banking Department (BD)\n\nInvestments comprise dated Government Rupee Securities, State Government Securities and Oil Bonds. The Reserve Bank's domestic securities holdings rose by 44.9 per cent, increasing from ₹15,58,573.83 crore on March 31, 2025 to ₹22,58,591.14 crore as of March 31, 2026. The increase was mainly on account of net purchase of government securities in the portfolio.\n\nA part of Investments-Domestic-BD is also earmarked for various staff funds, DEA Fund and PIDF as explained in para 2.5(d). As on March 31, 2026, ₹1,61,895.59 crore (face value) was earmarked for the said funds.\n\n## vi) Loans and Advances\n\n### a) Central and State Governments\n\nReserve Bank extends short-term financial accommodation in the form of Ways and Means Advances (WMA) and Overdraft (OD) to the Central Government and in the form of WMA, OD and Special Drawing Facility (SDF) to States/Union Territories in terms of Section 17(5) of the RBI Act, 1934. The WMA limit, for the Central Government, is fixed in consultation with Gol. The WMA limit for States/Union Territories are fixed based on the recommendations of an Advisory Committee constituted\n\n189",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0020.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "a266f18970358e7361c65445d58b8209762b604bf473a2754ad45484ed49dd5c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1055,
+    "seconds": 0.04
+  }
+}

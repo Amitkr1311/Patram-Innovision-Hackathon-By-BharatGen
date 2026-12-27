@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 15,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\ncrore as on March 31, 2026, primarily due to increase in deposits under SDF and Reverse Repo by Government of India (GoI).\n\n## XII.4.5 Risk Provisions\n\nThe Reserve Bank makes risk provisioning in terms of Section 47 of the RBI Act, 1934. Risk provisions maintained by the Reserve Bank comprise Contingency Fund (CF) and Asset Development Fund (ADF). These risk provisions, along with Capital and Reserve Fund, are components of the Reserve Bank's Available Realised Equity (ARE) under the Economic Capital Framework¹ (ECF) adopted by the Reserve Bank. Details of Capital and Reserve Fund have been given in earlier paragraphs. Details of the two risk provisions are as under:\n\na. *Contingency Fund (CF)*\n\nThis is a specific provision meant for meeting unexpected and unforeseen contingencies, including depreciation in value of securities, risks arising out of monetary/ exchange rate policy operations, systemic risks and any risk arising on account of special responsibilities enjoined upon the Reserve Bank. As on March 31, 2026, amounts of ₹90,833.07 crore, ₹30,603.99 crore and ₹43,403.23 crore were charged to CF on account of debit balances in Investment Revaluation Account (IRA) - Foreign Securities, Investment Revaluation Account (IRA) - Rupee Securities and Foreign Exchange Forward Contracts Valuation Account (FCVA), respectively. The charge to CF is reversed on first working day of the following accounting year. Further, an amount of ₹1,09,379.64 crore was also provided towards CF to maintain the Available Realised Equity at the level of 6.5 per cent of the size of the balance sheet. Accordingly, balance in CF as on March 31, 2026 was ₹5,68,333.19 crore as compared to ₹5,42,426.96 crore as on March 31, 2025.\n\nb. *Asset Development Fund (ADF)*\n\nAsset Development Fund was created in 1997-98 and the balance therein represents provision specifically made till date towards investments in subsidiaries and associate institutions and to meet internal capital expenditure. No provision was made towards ADF in the year 2025-26. As on March 31, 2026, the balance in ADF at ₹22,974.68 crore remained the same as on March 31, 2025 (Table XII.2).\n\n## XII.4.6 Revaluation Accounts\n\nThe unrealised marked-to-market gains/ losses are recorded in revaluation heads, viz., Currency and Gold Revaluation Account (CGRA), Investment Revaluation Accounts (IRA) and Foreign Exchange Forward Contracts Valuation Account (FCVA). Details of the same are given here:\n\na. *Currency and Gold Revaluation Account (CGRA)*\n\nThe major market risks faced by the Reserve Bank are currency risk, interest rate risk and movement in gold prices. Unrealised gains/ losses on valuation of Foreign Currency Assets (FCA) and Gold are not taken to income account and instead accounted for in CGRA. Net balance in CGRA, therefore,\n\n¹ Based on the Report of the Expert Committee to Review the Extant Economic Capital Framework of the Reserve Bank of India, the ECF was adopted by the Central Board of the Reserve Bank in August 2019. Subsequently, the Bank undertook an internal review of the framework, and the revised framework was approved by the Central Board in May 2025.\n\n184",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0015.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "96ac008879f7b31d74f6670b5fc0f89c04acec074e9b8f61c7a97cb763505e27",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 725,
+    "seconds": 64.81
+  }
+}

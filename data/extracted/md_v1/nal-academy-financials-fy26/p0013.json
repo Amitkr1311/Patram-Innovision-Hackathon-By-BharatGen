@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 13,
+  "markdown_text": "(Rs. In Lakhs)\n\n| Particulars | NOTES | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|---|\n| Current liabilities | | | |\n| a Financial Liabilities | | | |\n| i Borrowings | 17 | 294.84 | 294.84 |\n| ii Lease Liabilities | 4(b) | - | 52.71 |\n| iii Trade Payables | 19 | | |\n| - Total Outstanding dues of micro enterprises and small enterprises | | - | 0.20 |\n| - Total Outstanding dues of creditors other than micro enterprises and small enterprises | | 33.89 | 684.12 |\n| iv Other financial liabilities (Other than Provisions in (b) below) | 20 | 6,849.96 | 5,160.72 |\n| b Provisions | 21 | - | 358.36 |\n| c Other current liabilities | 22 | 57.42 | 336.37 |\n| d Current Tax Liabilities (Net) | 24 | - | - |\n| Total current liabilities | | 7,236.10 | 6,887.32 |\n| TOTAL LIABILITIES | | 28,609.48 | 28,316.08 |\n| Liabilities directly associated with the assets held for sale | 42 | 1,179.82 | - |\n| Liabilities directly associated with the assets held for sale | | - | - |\n| TOTAL EQUITY AND LIABILITIES | | 28,810.68 | 27,017.94 |\n\nSummary of material and other accounting policies 2\nThe accompanying notes are an integral part of the standalone financial statements.\n\nAs per our report of even date attached\n\nFor KHADELWAL JAIN & CO.\nChartered Accountants\nFirm's Registration no: 105049W\n\nDIPESH MEWADA\nPartner\nMembership No.: 188189\n\nFor and on behalf of the Board of Directors\n\nIan Desouza\nDirector\nDIN : 10721685\n\nShharad Dhakate\nDirector\nDIN : 10076550\n\nPlace : Mumbai\nDate : April 15, 2026\n\nAbhilash Misra\nMD & CEO\nDIN : 08955311\n\nSohan Mandlik\nChief Financial Officer\n\nPenaaz Dastoor\nCompany Secretary\n\nKHADELWAL JAIN & CO.\nMUMBAI\nCHARTERED ACCOUNTANTS\n\nNALACADEMY LIMITED\nMUMBAI",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0013.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "9ff0adc4660334e7d7464dbd93f49c7f0bbf56ba16da2fc0c2cbe2888665e2b3",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 545,
+    "seconds": 49.5
+  }
+}

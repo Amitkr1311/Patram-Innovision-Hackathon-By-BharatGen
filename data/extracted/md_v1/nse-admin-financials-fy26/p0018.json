@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 18,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n| | | (Rs. In lakhs) |\n|---|---|---|\n| 18 | Revenue from operations | |\n| | One-time integration fees | For the year ended 31.03.2026 117.00 For the period ended 31.03.2025 - |\n| | PAN trade data sharing fees | 7.98 - |\n| | | 124.98 - |\n| 19 | Other income | |\n| | Interest on deposits with banks | For the year ended 31.03.2026 1.99 For the period ended 31.03.2025 2.51 |\n| | Interest on income tax refund | 0.08 0.24 |\n| | Reimbursement from holding company* | 575.43 - |\n| | Total | 577.50 2.75 |\n| | *The reimbursement amount includes the amount of previous year incurred towards employee benefit expenses and consultancy for PaRRVA operations. | |\n\n| | | |\n|---|---|---|\n| 20 | Employee benefits expense | |\n| | Salaries, wages and bonus | For the year ended 31.03.2026 323.19 For the period ended 31.03.2025 527.40 |\n| | Contribution to provident and other fund | 15.42 19.94 |\n| | Gratuity | 95.98 17.87 |\n| | Staff welfare expenses | 7.17 13.34 |\n| | Total | 441.76 578.56 |\n\n| | | |\n|---|---|---|\n| 21 | Finance cost | |\n| | Interest on inter-company loan | For the year ended 31.03.2026 49.76 For the period ended 31.03.2025 8.96 |\n| | Total | 49.76 8.96 |\n\n| | | |\n|---|---|---|\n| 22 | Other expenses | |\n| | Professional fees | For the year ended 31.03.2026 11.43 For the period ended 31.03.2025 23.63 |\n| | Audit fees | 3.72 0.69 |\n| | Space & Infrastructure usage charges | 18.66 11.44 |\n| | Electricity charges | 7.95 7.45 |\n| | Data sharing charges | 2.79 79 |\n| | Logo expense | 0.65 - |\n| | Interest on delayed payment of TDS | 0.00 0.08 |\n| | Interest on delayed payment of professional tax | 0.00 - |\n| | Interest on delayed payment of gratuity | 0.73 - |\n| | Miscellaneous expenses | 11.14 23.77 |\n| | Total | 57.06 67.83 |\n\n| | | |\n|---|---|---|\n| Note: | | |\n| Payment to Auditors | | |\n| As Auditors: | | |\n| Audit fees | 3.72 | 0.30 |\n| Limited review | - | 0.39 |\n| In other capacities | | |\n| Other services | - | - |\n| Total | 3.72 | 0.69 |\n\n| | | |\n|---|---|---|\n| 23 | Earnings per share | |\n| Profit attributable to the equity holders of the company used in calculating basic earnings per share and diluted earnings: | | |\n| Profit/(Loss) for the period | For the year ended 31.03.2026 151.60 For the period ended 31.03.2025 (652.60) |\n| Weighted average number of equity shares used as the denominator in calculating basic earnings per share | 10,00,000 10,00,000 |\n| Earnings per equity share (basic and diluted) (Amt in Rs.) | 15.16 (65.26) |\n\nThe Company does not have any outstanding dilutive potential equity shares. Consequently, the basic and diluted earning per share of the Company remain the same.",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0018.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "1c125f74465be08670726ae86219d02a7e1c4e23576a07e5288edbad68c46217",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 898,
+    "seconds": 79.94
+  }
+}

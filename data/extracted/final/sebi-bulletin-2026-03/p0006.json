@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 6,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\ncautious stance by issuers. Preferential allotments witnessed moderation in funds raised, but had high issuance volume indicating smaller ticket size.\n\n- In February 2026, Debt issuances amounted to ₹65,519 crore, registering an increase from previous month, largely driven by private placement.\n- Offers closed under SEBI (SAST) Regulations: During the month, seven offers with offer value of ₹5,402 crore were closed under the SEBI (Substantial Acquisition of Shares and Takeover) Regulations, 2011. These transactions were undertaken with the objective of change in control/management.\n- Overall, primary market in February 2026 reflected a phase of consolidation, characterized by reduced large sized issuances, continued activity in smaller segments and selective investor sentiment across fundraising avenues.\n\n## II. Trends in Secondary Market (Annexure Tables 1, 15 to 17, 30, 31, 37 to 39, 47, 61 to 66)\n\n- Broad Market Indices: During February 2026, the Indian equity markets experienced significant volatility events, including a sharp Budget-Day correction (on account of STT hike on F&O contracts, and fiscal tightening cues) and a strong recovery post announcement of interim India-US trade deal among others. The benchmark indices Nifty and Sensex declined marginally by 0.6 per cent and 1.2 per cent respectively by the end of the month. Nifty Midcap 50 and Smallcap 100 indices rose marginally by 0.4 per cent and 0.3 per cent respectively during the month.\n- Sectoral Indices: Nifty Consumer Durables (at 9.3 per cent M-o-M returns) was the top performer among the selected sectoral indices. Nifty PSU Bank posted 8.9 per cent returns, driven by strong Q3 earnings, robust credit growth and improved asset quality. Nifty Pharma (5.7 per cent) and Auto (5.3 per cent) indices followed. Nifty IT index plunged by a whopping 19.5 per cent M-o-M, amid AI disruption concerns.\n- Market Turnover: The total turnover in the equity cash segment almost remained unchanged during the month at ₹25.9 lakh crore. The combined Average Daily Turnover (ADT) at BSE and NSE for the month was ₹1.23 lakh crore, 27.3 per cent more than the ADT during February 2025.\n\n6",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "99adc24fb997092079904f01f022a5601f619f1388da528499d5ccc616e2cc43",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 521,
+    "seconds": 0.04
+  }
+}

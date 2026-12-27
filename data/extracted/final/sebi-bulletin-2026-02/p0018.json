@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 18,
+  "markdown_text": "February 26\nSEBI BULLETIN\n2025-26\n\n## Chart 21: Trailing Price Earnings Ratio of Select Countries\n\n| Country | at the end of Jan-26 | at the end of Jan-25 |\n|---|---|---|\n| USA (S&P500) | 27.7 | 27.2 |\n| India (Nifty) | 23.4 | 22.0 |\n| S Korea (KOSPI) | 22.6 | 11.9 |\n| Japan (Nikkei225) | 22.6 | 18.4 |\n| Germany (DAX) | 19.0 | 17.7 |\n| China (CSI 300) | 18.6 | 15.4 |\n| France (CAC 40) | 18.1 | 15.5 |\n| S Africa (JALSH) | 15.8 | 14.8 |\n| UK (FTSE 100) | 15.4 | 14.1 |\n| Singapore (STI) | 15.2 | 13.9 |\n| Hong Kong (Hang Seng) | 13.9 | 10.1 |\n| Brazil (IBOVESPA) | 12.7 | 8.5 |\n\nSource: Bloomberg\n\n- As on end of January 2026, 10-year bond yields showed mixed global trends. The US and UK edged higher month on month, while Japan and Korea recorded a sharper increase indicating tightening measure. Meanwhile, China and Singapore saw relatively softer yield movements, reflecting subdued growth expectations. India's yield inched-up during the month but its Y-o-Y return remains same indicating relative macroeconomic stability.\n- As indicated by Dollar Index, US Dollar weakened, against major currencies such as Euro, GBP,\n\nJPY and Franc. Emerging market currencies displayed mixed but firm performance with modest appreciation in Renminbi and Singapore Dollar, while Rupee and Won lost value against USD.\n\n### Table 3: 10-year Government Bond Yield\n\n| Country | Yield on Jan-26 | Jan 26 - Dec-25 | Jan 26 - Jan-25 |\n|---|---|---|---|\n| USA | 4.24 | -0.07 | 0.30 |\n| UK | 4.52 | -0.04 | 0.02 |\n| France | 3.43 | 0.14 | -0.22 |\n| Germany | 2.84 | 0.01 | -0.38 |\n| Japan | 2.24 | -0.19 | -1.01 |\n| China | 1.81 | 0.04 | -0.18 |\n| S Korea | 3.61 | -0.23 | -0.75 |\n| India | 6.70 | -0.11 | 0.00 |\n| Singapore | 2.06 | 0.05 | 0.85 |\n| Brazil | 13.59 | 0.15 | 1.22 |\n| Mexico | 8.86 | 0.24 | 1.22 |\n\n### Table 4: Movement in Currencies over USD\n\n| Country | Rate as on Jan 26 | MoM in % | YoY in % |\n|---|---|---|---|\n| Dollar Index | 96.99 | -1.4 | -10.5 |\n| Pound | 0.7307 | -1.5 | -9.4 |\n| Euro | 0.8438 | -0.9 | -12.6 |\n| Yen | 154.78 | -1.2 | -0.3 |\n| Hon Kong $ | 7.81 | 0.4 | 0.3 |\n| Remnibi | 6.96 | -0.4 | -4.0 |\n| Won | 1,441 | 0.1 | -0.9 |\n| Rupee | 91.99 | 2.4 | 6.2 |\n| Singapore $ | 1.27 | -1.2 | -6.4 |\n| Rand | 16.15 | -2.5 | -13.5 |\n| Swiss Franc | 0.7730 | -2.5 | -15.1 |\n\nNote: All currency rates are against USD;\nNegative sign indicates appreciation of the currency against USD\n\n18",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0018.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 0.989,
+    "image_sha256": "d5c5ff057205dd25f1ae594ef2814778dfefcd16cbd48036c6b5330311ad0710",
+    "max_new_tokens": 8192,
+    "input_tokens": 6228,
+    "output_tokens": 933,
+    "seconds": 86.55
+  }
+}

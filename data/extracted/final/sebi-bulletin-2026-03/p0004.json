@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 4,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n# CAPITAL MARKET REVIEW\n\n## I. Trends in Resource Mobilisation by Corporates (Annexure Tables 3 to 14)\n\n- Main board IPO crossed century mark, record amount mobilised in FY 26: Primary market activity in FY26 has remained exceptionally strong, as mainboard IPO listings surpassed the milestone of 100 Offerings and mobilized a record ₹1.8 lakh crore- the highest amount ever raised in a year. With a month remaining in the fiscal, FY 26 has proven to be outstanding for primary markets.\n- In February 2026, IPO activity moderated, extending the softening trend observed since October 2025. During the month, 17 IPOs raised ₹4,650 core, marking the second-lowest level of monthly resource mobilisation in FY26.\n- A divergence in trends across segments was observed as activity in the mainboard segment remained subdued, reflecting cautious participation by larger issuers, the SME segment continued to demonstrate steady momentum. Although, the number of SME issuances moderated, the average issue size continued to increase, indicating a gradual scaling up of fundraising by smaller enterprises. The average SME IPO size has risen consistently over time, from ₹13 crore in FY20 to ₹44 crore in FY25, and further to ₹49 crore in FY26 (so far).\n- Listing Day Performance: The overall IPO listing performance remained moderate with ten issues debuting at or above their issue price. On the listing day, total offer value of ₹5,533 crore translated into a listed market capitalisation of ₹6,233 crore, implying an average listing-day gain of 12.6 per cent.\n\nTable 1: Fund Mobilization by Corporates (₹ crore)\n\n| Particulars | 2025-26 (up to Feb-26) | Feb-26 |\n|---|---|---|\n| I. Equity Issues | 4,33,723 | 10,201 |\n| a. IPOs (i+ii) | 1,80,110 | 4,650 |\n| i. Main Board | 1,68,974 | 4,009 |\n| ii. SME Platform | 11,136 | 641 |\n| b. FPOs | 88 | 0 |\n| c. Equity Rights Issues | 44,751 | 299 |\n| d. QIPs/IPPs | 1,41,103 | 5,222 |\n| e. Preferential Allotments | 67,671 | 30 |\n| II. Debt Issues | 8,04,171 | 65,519 |\n| a. Debt Public Issues | 9,580 | 896 |\n| b. Private Placement of Debt | 7,94,590 | 64,623 |\n| III. REITs/InvITs | 21,239 | 696 |\n| a. REITs | 9,300 | 0 |\n| b. InvITs | 11,939 | 696 |\n| Total Funds Mobilised (I+II+III) | 12,59,133 | 76,416 |\n\nSource: SEBI, BSE and NSE\n\n4",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0004.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d4633b6ed29c11c1b1ffa1c4c7064aabf6327754c6db10ece403bd5a558522f5",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 670,
+    "seconds": 0.04
+  }
+}

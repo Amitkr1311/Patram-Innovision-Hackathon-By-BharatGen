@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 12,
+  "markdown_text": "18. Pursuant to Gazette Notification No. CG-DL-E-07042025-262329 dated 5th April 2025, the following Regional Rural Banks (RRBs), sponsored by State Bank of India, have been amalgamated and the sponsor bank has been changed in respect of five RRBs with effect from 1st May 2025.\n\na. RRBs where State Bank of India ceased to be the sponsor bank (stake transferred):\n\nThe following five RRBs, earlier sponsored by the State Bank of India, have been amalgamated and their sponsorship has been transferred to other banks. The Bank has offloaded its entire stake of ₹1,085.94 Crore (face value) in these five RRBs.\n\n| Name of Transferor RRB | New Name after Amalgamation | New Sponsor Bank |\n|---|---|---|\n| Andhra Pradesh Grameena Vikas Bank | Andhra Pradesh Grameena Bank | Union Bank of India |\n| Saurashtra Gramin Bank | Gujarat Gramin Bank | Bank of Baroda |\n| Ellaquai Dehati Bank | Jammu and Kashmir Grameen Bank | The Jammu and Kashmir Bank Ltd. |\n| Madhyanchal Gramin Bank | Madhya Pradesh Gramin Bank | Bank of India |\n| Utkal Grameen Bank | Odisha Grameen Bank | Indian Overseas Bank |\n\nb. RRB where State Bank of India became the sponsor bank (stake acquired):\n\nAs part of the amalgamation, the Bank (as the new sponsor of Rajasthan Gramin Bank) has paid ₹108.27 Crore to Bank of Baroda on account of the transfer of sponsorship.\n\n| Name of Transferor RRB | New Name after Amalgamation | New Sponsor Bank |\n|---|---|---|\n| Rajasthan Marudhara Gramin Bank (merged with Baroda Rajasthan Kshetriya Gramin Bank) | Rajasthan Gramin Bank | State Bank of India |\n\n19. On 21st November 2025, Government of India notified four Labour Codes viz. collectively referred to as \"the Labour Codes\" by subsuming 29 legislations relating thereto. The Rules relating to said Labour Codes are yet to be notified. Based on the broad assessment carried by the management, the Bank continues to comply with the major provisions and any consequential impact arising therefrom will be assessed and appropriately accounted upon such notification.\n\n20. Investor's complaints received and disposed off during the quarter ended on 31st March 2026 are:\n\n| Particulars | Number of Complaints |\n|---|---|\n| I. Pending at beginning of the quarter | Nil |\n| II. Received during the quarter | 73 |\n| III. Disposed during the quarter | 73 |\n| IV. Unresolved at the end of the quarter | Nil |\n\n21. The Central Board has declared a dividend of ₹17.35 per share @1735% for the year ended 31st March 2026.",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "c7bfac3b79bf5314ff62712b7b0ea514d484fafe82a0d5dbbc7d6eaefc59f876",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 619,
+    "seconds": 56.38
+  }
+}

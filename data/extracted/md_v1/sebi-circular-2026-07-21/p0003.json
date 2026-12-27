@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-circular-2026-07-21",
+  "page_num": 3,
+  "markdown_text": "to protect the interests of investors in securities and to promote the development of,\nand to regulate the securities market.\n\nYours faithfully,\n\n**Peter Mardi**\n\n**Deputy General Manager**\n\n**Investment Management Department**\n\n**Tel: 022 - 26449233**\n\n**Email:** peterm@sebi.gov.in\n\nPage 3 of 3",
+  "image_path": "data/pages/sebi-circular-2026-07-21/p0003.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "ae1af7daf8dbcd34686c084f7c292b68d9a7f8cd13495286473617831b1cf2b8",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 72,
+    "seconds": 10.4
+  }
+}

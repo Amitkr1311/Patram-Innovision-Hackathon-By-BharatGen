@@ -1,0 +1,24 @@
+{
+  "doc_id": "frbm-statements-2026-27",
+  "page_num": 5,
+  "markdown_text": "# PREFACE\n\nThe Fiscal Responsibility and Budget Management Act, 2003, was enacted to, among other things, provide for the responsibility of the Central Government to ensure inter-generational equity in fiscal management and long-term macroeconomic stability. The Fiscal Responsibility and Budget Management Act, 2003 and the Fiscal Responsibility and Budget Management Rules, 2004 made under Section 8 of the Act came into force from 5th July 2004.\n\nThe FRBM framework mandates the Central Government to limit the Fiscal Deficit upto three per cent of Gross Domestic Product by 31st March, 2021. It further provides that the Central Government shall endeavour to limit the General Government Debt to 60 per cent of GDP and the Central Government Debt to 40 per cent of GDP, by 31st March, 2025.\n\nIn RE 2025-26, the Government has retained its Fiscal Deficit target at 4.4 per cent of GDP. Further, in line with the commitment made in the Budget Speech for FY 2021-22 and the fiscal consolidation path presented in Budget of FY 2025-26, the fiscal deficit to GDP in the FY 2026-27 is projected at 4.3 per cent.\n\nThis document contains the Macroeconomic Framework Statement and Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement. They provide an assessment of the growth prospects of the economy and strategies of the Government in the forthcoming financial year relating to taxation, expenditure, market borrowings and other liabilities. A Statement of deviation explaining the reasons for deviation from the fiscal targets mentioned in Section 4 and compliance obligations under Section 7(3)(b) of the FRBM Act, 2003, on the Central Government, has also been included. The FRBM policy statements are hereby laid before both the Houses of the Parliament.",
+  "image_path": "data/pages/frbm-statements-2026-27/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "c541d4ed6247f49f5d18c6d309f896376b26a43d658b2ca08a6e614051eb21e4",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 375,
+    "seconds": 35.51
+  }
+}

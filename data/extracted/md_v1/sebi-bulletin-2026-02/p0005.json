@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 5,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n- Overall, the sectoral composition of IPO fundraising indicates that companies linked to credit growth and domestic consumption are driving the primary market, with additional support from capital intensive sectors. The emerging pattern underscores that capital markets are betting on India spending more, borrowing more and building more.\n\nChart 1: Mainboard IPO Sectoral Trends FY 2025-26 (up to January 2026)\n\n| Sector | Amount |\n|---|---|\n| Financial Services | ₹ 58,812 |\n| Consumer Services | ₹ 25,891 |\n| Consumer Durables | ₹ 16,498 |\n| Capital Goods | ₹ 14,027 |\n| Other Sectors | ₹ 24,396 |\n| Automobile | ₹ 9,186 |\n| Healthcare | ₹ 8,842 |\n| Services | ₹ 7,303 |\n\nSource: BSE and NSE\n\n- In January 2026, Debt issuances amounted to ₹55,304 crore, reflecting moderation from the elevated levels observed earlier in the year, largely driven by private issuances. However, it may be noted that since FY24, debt issuances in the month of January has typically remained below the average monthly mobilisation recorded during April-December of the respective fiscal year, indicating towards a seasonal pattern.\n- Offers closed under SEBI (SAST) Regulations: During the month, twelve offers worth ₹637 crore were closed under the SEBI (Substantial Acquisition of Shares and Takeover) Regulations, 2011. These transactions were undertaken with the objective of change in control/management.\n- Interplay between Secondary Market Indicators and Primary Market Activity: An IPO represents forward looking capital formation; however, its pricing and investor sentiment are closely influenced by conditions in the secondary market. As illustrated in Chart 2, in April 2025, elevated volatility (VIX) and relatively softer valuations coincided with the absence of mainboard IPOs. Between May and July 2025, the Price-to-Earnings (P/E) ratio exhibited an upward trend, indicating valuation expansion in the secondary market, while VIX moderated. This combination of rising valuations and relatively stable volatility created a conducive environment for primary market listings, reflected in the simultaneous increase in both the number of issues and funds mobilised rising during the period.\n\n5",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "1a916717562b5c5fc6a0bd41d7f424fed6beecb8cd76a68e4defeee3c6b2c315",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 479,
+    "seconds": 43.88
+  }
+}

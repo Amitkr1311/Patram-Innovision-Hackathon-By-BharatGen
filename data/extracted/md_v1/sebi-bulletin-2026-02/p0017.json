@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 17,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\ncontrast, India's rising bond yields and a weaker Rupee exerted pressure on domestic equity valuations.\n\n## Chart 19: Absolute Monthly Return of Selected Indices (Index on Jan 01 rebased to 100)\n\n| KOSPI | IBOVESPA | TWSE | STI | Nikkei | S&P 500 | NIFTY |\n|---|---|---|---|---|---|---|\n| 125 | | | | | | |\n| 120 | | | | | | |\n| 115 | | | | | | |\n| 110 | | | | | | |\n| 105 | | | | | | |\n| 100 | | | | | | |\n| 95 | | | | | | |\n\nSource: Bloomberg\n\n- When returns were assessed in USD adjusted terms, emerging markets posted robust gains in January 2026. While, developed markets such as USA, Germany and France posted comparatively modest gains, indicating relatively subdued momentum. On a year-on-year basis, emerging markets continued to exhibit strong performance, whereas developed markets showed comparatively moderate performance. India remained a relative laggard, registering negative monthly returns and broadly flat performance on a yearly basis.\n\n## Chart 20: Dollar Adjusted Return of Major International Indices for Jan 2026\n\n| | MoM | YoY |\n|---|---|---|\n| South Korea (KOSPI) | 23% | 108% |\n| Brazil (IBOVESPA) | 17% | 60% |\n| Taiwan (TAIEX) | 11% | 42% |\n| Japan (Nikkei 225) | 7% | 35% |\n| Singapore (STI) | 7% | 36% |\n| Hong Kong (Hang Seng) | 6% | 35% |\n| South Africa (FTSE/JSE) | 6% | 61% |\n| UK (FTSE 100) | 5% | 30% |\n| China (SSECI) | 2% | 28% |\n| US (S&P) | 1% | 15% |\n| Germany (DAX) | 1% | 29% |\n| US (NASDAQ) | 1% | 20% |\n| France (CAC 40) | 1% | 16% |\n| India (Nifty 50) | -5% | 2% |\n\nSource: Bloomberg\n\n- As of January 2026 end, USA remained the most expensive major market at 27.7 followed by India trading at premium of 23.4. European markets witnessed gradual valuation expansion.\n\n17",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0017.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "24f5d91f39c907960c56a00f9240668a2652ac55633d507a4365954937d1724f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 571,
+    "seconds": 51.66
+  }
+}

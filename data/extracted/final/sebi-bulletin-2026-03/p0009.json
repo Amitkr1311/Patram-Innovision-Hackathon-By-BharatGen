@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 9,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n- **Commodity Derivatives:** In February 2026, the MCX iCOMDEX Composite index rose marginally by 0.4 per cent M-o-M as compared to 12 per cent last month. This was mainly due to fall in Energy index (-3.1 per cent) and Metal index (-3.1 per cent). Bullion sub-index also witnessed fall of (2.8 per cent).\n- However, on a year-on-year basis, the returns on composite index, MCX iCOMDEX was 69.1 per cent at the end of February 2026. This was driven primarily by a stellar 101.5 per cent rally in the Bullion index and a 19.3 per cent increase in Metals, whereas the Energy index dipped by 3.5 per cent over the same period.\n\n### Chart 7: Movement of Domestic Commodity Derivatives Market Indices\n\n| MCX iCOMDEX Base Metal | MCX iCOMDEX Composite | MCX iCOMDEX Energy | MCX iCOMDEX Bullion |\n|---|---|---|---|\n| 210 | 190 | 170 | 150 |\n| 110 | 130 | 90 | 70 |\n| Feb-25 | Apr-25 | Jun-25 | Aug-25 | Oct-25 | Dec-25 | Feb-26 |\n\nSource: MCX; all indices are normalized to 100 from Sep-24\n\n### Chart 8: Trends in Commodity Derivatives Turnover (₹crore)\n\n| Non-Agri (Options premium) | Non-Agri (Futures) | Agri (F&O premium), RHS |\n|---|---|---|\n| 45 | 30,000 | 40 |\n| 35 | 25,000 | 30 |\n| 25 | 20,000 | 20 |\n| 15 | 15,000 | 15 |\n| 10 | 10,000 | 10 |\n| 5 | 5,000 | 5 |\n| Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 | Feb-26 |\n\nSource: MCX and NCDEX\n\n### III. Trends in Depository Accounts (Annexure Tables 56 to 58)\n\n- **Increase in Demat accounts:** In February 2026, 4.3 lakh net demat accounts were added with NSDL, registering a M-o-M growth of 1.0 per cent in total demat accounts. 23.8 lakh net accounts were added with CDSL during the month, registering an increase of 1.4 per cent in total demat accounts over January 2026. At the end of February 2026, overall tally of demat accounts stood at 22.2 crore with 4.4 crore demat accounts at NSDL and 17.8 crore accounts at CDSL.\n\n9",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0009.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "27b2a689e9ea267c70bccc580f783da362ec6ea3cb6a534dbaf65e37b571e2a6",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 645,
+    "seconds": 0.05
+  }
+}

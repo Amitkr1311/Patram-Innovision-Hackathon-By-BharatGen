@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 12,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n## 2.7 Fixed Assets\n\nFixed Assets are stated at cost less depreciation, except art and paintings and freehold land which are held at cost.\n\n## 2.7.1 Fixed Assets other than Land and Buildings\n\na) Fixed Assets, costing up to ₹1 lakh (except easily portable electronic assets like laptop/ e-book reader) are charged to income in the year of acquisition. Easily portable electronic assets, such as laptops, etc. costing more than ₹10,000 are capitalised and depreciation is calculated on monthly *pro-rata* basis at the applicable rate.\n\nb) Individual items of computer software costing more than ₹1 lakh are capitalised, and depreciation is calculated on monthly *pro-rata* basis at applicable rates.\n\nc) Depreciation on fixed assets acquired and capitalised during the accounting year would be reckoned on a monthly *pro-rata* basis from the month of capitalisation and effected on a half-yearly basis at prescribed rates depending upon the useful life of assets applied.\n\nd) Depreciation on fixed assets is provided on 'straight-line' basis depending on the useful life of an asset in the following manner:\n\n| Asset Category | Useful life (Rate of Depreciation) |\n|---|---|\n| 1 | 2 |\n| Electrical installations, UPS, Motor Vehicles, Furniture, Fixtures, CVPS/ SBS Machines, etc. | 5 years (20 per cent) |\n| Computers, Servers, Micro-processors, Printers, Software, Laptops, e-book reader/ i-Pad, etc. | 3 years (33.33 per cent) |\n\ne) Depreciation is provided on half-year end balances of fixed assets on monthly *pro-rata* basis. In case of additions/deletions of assets, depreciation is calculated on monthly *pro-rata* basis including the month of addition/ deletion of such assets.\n\nf) Depreciation on subsequent expenditure:\n\ni) Subsequent expenditure incurred on an existing fixed asset which has not been fully depreciated in the books of accounts, is depreciated over remaining useful life of the principal asset.\n\nii) Subsequent expenditure incurred on modernisation/addition/overhauling of an existing fixed asset, which has already been fully depreciated in the books of accounts, is first capitalised and thereafter, depreciated fully in the year in which the expenditure is incurred.\n\n## 2.7.2 Land and Buildings: Accounting treatment in respect of land and buildings is as follows:\n\na) Land\n\ni. Land acquired on leasehold basis for a period of more than 99 years is treated as on perpetual lease basis. Such leases are considered as freehold properties and accordingly, not subjected to amortisation.\n\nii. Land acquired on lease up to 99 years is amortised over the period of lease.\n\niii. Land acquired on a freehold basis is not subject to any amortisation.\n\nb) Buildings\n\ni. The life of all buildings is assumed as 30 years and depreciation is charged on a 'straight-line' basis over a period of 30 years. In respect of buildings constructed on lease hold land (where the lease period is less than 30 years) depreciation is charged on 'straight-line' basis over the lease period of the land.\n\n181",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "01f74cbc29cc3ec9220dd4a7444319be11df614657ceba4e711b2d970842b018",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 684,
+    "seconds": 0.04
+  }
+}

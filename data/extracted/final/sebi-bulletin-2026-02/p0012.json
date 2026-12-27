@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 12,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n## V. Fund Management Activities\n\n### A. Mutual Funds (Annexure Tables Nos. 53 to 54)\n\n- As of January 31, 2026, assets under management (AUM) for the Indian mutual fund industry rose to ₹81.01 lakh crore, a 20.5 per cent increase compared to the end of January 2025.\n- During 2025-26 (up to January 2026), gross funds mobilized by mutual funds reached ₹128.3 lakh crore against redemption/repurchase of ₹119.5 lakh crore, resulting in a net inflow of ₹8.8 lakh crore.\n\n**Chart 12: Scheme-wise Assets Under Management of Mutual Funds (₹lakh crore)**\n\n| Scheme | Feb-25 | Mar-25 | Apr-25 | May-25 | Jun-25 | Jul-25 | Aug-25 | Sep-25 | Oct-25 | Nov-25 | Dec-25 | Jan-26 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Income/Debt | 17 | 15 | 18 | 18 | 18 | 19 | 19 | 18 | 20 | 20 | 18 | 19 |\n| Growth/Equity | 27 | 29 | 31 | 32 | 34 | 33 | 33 | 34 | 35 | 36 | 36 | 35 |\n| Hybrid | 9 | 9 | 9 | 10 | 10 | 10 | 10 | 10 | 11 | 11 | 11 | 11 |\n| Solution | 11 | 11 | 12 | 12 | 13 | 12 | 13 | 13 | 14 | 14 | 15 | 15 |\n| Other | | | | | | | | | | | | |\n\nSource: SEBI\n\n- During January 2026, all broad scheme categories recorded positive net inflows. However, active equity/growth oriented schemes experienced continued moderation in flows, recording net inflows of ₹24,029 crore. In a historic first, Gold ETFs surpassed active equity funds in monthly net inflows, receiving ₹24,040 crore during January 2026.\n- Silver and Gold ETFs combined added a net of 27.8 lakh folios (15.7 lakh for silver and 12.1 lakh for gold), accounting for roughly 55 per cent of the net folio additions of 50.6 lakh during the month. On the other hand, equity schemes added only 10.6 lakh folios.\n- In secondary market, the mutual funds purchased equities worth ₹42,355 crore net during January 2026, while being net sellers in debt securities for the 21st consecutive month, selling ₹90,807 crore net during the month.\n\n12",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "c10997f806963b810d6604f8041e792e73702a1f13579ba4fb02e72363da6823",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 625,
+    "seconds": 0.04
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 13,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\nNote 3: Intangible assets under development\n\n| Particulars | |\n|---|---|\n| Gross carrying amount : | |\n| Opening as at 01.04.2025 | 93.44 |\n| Additions | 81.05 |\n| Disposals | (174.50) |\n| Transfers | - |\n| Currency Fluctuation | - |\n| Closing gross carrying amount | - |\n| Accumulated amortization : | |\n| Opening as at 01.04.2025 | - |\n| Amortization | - |\n| Disposals | - |\n| Currency Fluctuation | - |\n| Closing accumulated amortization | - |\n| Net carrying amount as at 31.03.2026 | - |\n\n| Particulars | |\n|---|---|\n| Gross carrying amount : | |\n| Opening as at 09.01.2024 | - |\n| Additions | 93.44 |\n| Disposals | - |\n| Transfers | - |\n| Currency Fluctuation | - |\n| Closing gross carrying amount | 93.44 |\n| Accumulated amortization : | |\n| Opening as at 09.01.2024 | - |\n| Amortization | - |\n| Disposals | - |\n| Currency Fluctuation | - |\n| Closing accumulated amortization | - |\n| Net carrying amount as at 31.03.2025 | 93.44 |",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0013.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "75ea43fad3c101017d57c03e1c1c0fef8213247f39395b5441c35c6d53e1ce30",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 345,
+    "seconds": 0.05
+  }
+}

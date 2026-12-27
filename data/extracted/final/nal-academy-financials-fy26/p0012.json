@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 12,
+  "markdown_text": "NAL ACADEMY LIMITED (Formerly known as NSE Academy Limited)\n(U67190MH2016PLC274239)\nSTANDALONE BALANCE SHEET AS AT MARCH 31, 2026\n\n(Rs. In Lakhs)\n\n| Particulars | NOTES | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|---|\n| ASSETS | | | |\n| 1 | Non-current assets | | |\n| a | Property, Plant and Equipments | 3 | - | 4.35 |\n| b | Other Intangible assets | 4 | - | 80.50 |\n| c | Intangible assets under development | 4 | - | - |\n| d | Right of Use Assets | 4(a) | - | 77.13 |\n| e | Financial Assets | | |\n| i | Investments | 5 | - | 0.00 |\n| ii | Loans | 6 | - | 600.00 |\n| iii | Other financial assets | 7 | - | 9.59 |\n| f | Deferred Tax Asset (Net) | 23 (c) | - | 99.46 |\n| g | Income tax assets (Net) | 8 | 514.79 | 202.81 |\n| h | Other non-current assets | 9 | 19.55 | 33.41 |\n| Total non-current assets | | 534.34 | 1,107.25 |\n| 2 | Current assets | | |\n| a | Financial Assets | | |\n| i | Investments | 10 | 15,966.51 | 1,419.65 |\n| ii | Trade receivable | 11 | - | 1,719.34 |\n| iii | Cash and Cash equivalents | 12 | 5,108.44 | 640.12 |\n| iv | Bank balances other than (iii) above | 13 | 3,056.72 | 17.28 |\n| v | Others | 14 | 2,532.41 | 28.29 |\n| b | Other current assets | 15 | 276.35 | 106.69 |\n| | | 26,940.44 | 3,931.36 |\n| Assets held for sale | 5(a), 42 & 43 | 1,335.90 | 21,979.33 |\n| TOTAL ASSETS | | 28,810.68 | 27,017.94 |\n| EQUITY AND LIABILITIES | | | |\n| 1 EQUITY | | | |\n| a Equity Share capital | 16 (a) | 1,000.00 | 1,000.00 |\n| b Other Equity | 16 (b) | (1,978.64) | (2,298.15) |\n| TOTAL EQUITY | | (978.64) | (1,298.15) |\n| 2 LIABILITIES | | | |\n| Non-current liabilities | | | |\n| a Financial Liabilities | | | |\n| i Borrowings | 17 | 21,138.82 | 21,284.30 |\n| ii Lease Liabilities | 4(b) | - | 27.29 |\n| b Provisions | 18 | - | 117.18 |\n| c Deferred tax liabilities (Net) | 23 (c) | 234.55 | |\n| Total non-current liabilities | | 21,373.38 | 21,428.77 |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "75714fc65eedd0e9d5f7bff4b0efa50375e7ec8c6e6b84c647e83c85b8faa3e6",
+    "max_new_tokens": 8192,
+    "input_tokens": 6295,
+    "output_tokens": 793,
+    "seconds": 74.93
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "frbm-statements-2026-27",
+  "page_num": 7,
+  "markdown_text": "# 1. MACRO-ECONOMIC FRAMEWORK STATEMENT\n\n## Global Economic Environment\n\n1. The global economy continued to be resilient and is projected to grow at a rate of 3.3 per cent in calendar year 2026 and at 3.2 per cent in 2027, according to the International Monetary Fund's World Economic Outlook of January 2026. This forecast is at par with the 3.3 per cent outturn in 2025 and remains below the long-term average of 3.7 per cent. Global headline inflation is expected to moderate, though the pace of decline varies across economies.\n\n2. While the current economic stability reflects a balance between surging sectoral investment and shifting trade policies, this equilibrium remains precarious. Growth prospects continue to be vulnerable to geopolitical escalation and renewed trade tensions, both of which threaten to disrupt global flows. Aligning fiscal discipline with growth-friendly investments is seen as necessary to insulate the economy against adverse global shocks.\n\n## Domestic Economic Developments\n\n### a. Economic Growth\n\n3. As per the first advance estimates published by the National Statistics Office, India's real GDP is estimated to grow by 7.4 per cent in FY 2025–26, with nominal GDP growth at 8 per cent. The services sector remains the primary growth driver, expanding by 9.1 per cent. Manufacturing and construction have grown by 7 per cent. Agriculture is estimated to grow at 3.1 per cent.\n\n4. Except for the agricultural sector, all other sectors recorded higher growth than in the previous year. However, agricultural growth prospects remain supportive due to favourable farming conditions and robust farm output. Foodgrain production reached a record 3,577.32 LMT in 2024–25, with significant increases in rice, wheat, maize, and oilseeds. Procurement and buffer stocks remain adequate, supporting food security.\n\n### b. Consumption and Investment\n\n5. Domestic demand continues to anchor growth. Private final consumption expenditure (PFCE) is projected to grow by 7 per cent, accounting for 61.5 per cent of GDP - the highest level since FY12. Government final consumption expenditure is also estimated to strongly rebound with a YoY growth of 5.2 per cent in FY26 as against 2.3 per cent in FY25. High-frequency indicators, such as UPI transactions, air and rail traffic, e-way bills, etc., reflect sustained momentum in both urban and rural consumption.\n\n6. Investment activity remains strong, with gross fixed capital formation (GFCF) rising by 7.8 per cent in FY26, higher than the previous year. Further, the share of GFCF has remained stable at around 30 per cent of GDP for the past three years.\n\n### c. External Sector\n\n7. India's total exports (merchandise and services) reached USD 825.3 billion in FY25, with continued momentum in FY26. Despite tariffs imposed by the United States, merchandise exports grew by 2.4 per cent (April–December 2025), while services exports increased by 6.5 per cent. Merchandise imports for April-December 2025 increased by 5.9 per cent.\n\n8. Gross Foreign Direct Investment (FDI) inflows were recorded at USD 81.0 billion in FY25, and the momentum strengthened in FY26 with the highest inflow recorded in the first seven months of any financial year. During these seven months,\n\n1",
+  "image_path": "data/pages/frbm-statements-2026-27/p0007.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "483686bd62f94c35c6c50483bdb5a9cf739240484d983d1890c254ddc5b68ead",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 717,
+    "seconds": 0.05
+  }
+}

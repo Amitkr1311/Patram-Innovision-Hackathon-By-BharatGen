@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 21,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\nby the Reserve Bank. The Central Government did not avail WMA as on March 31, 2026 and March 31, 2025, respectively. The loans and advances to State Governments decreased from ₹32,688.09 crore as on March 31, 2025 to ₹32,506.59 crore as on March 31, 2026.\n\nb) *Loans and advances to Commercial Banks, Co-operative Banks, NABARD, and others*\n\n- *Loans and advances to Commercial and Co-operative Banks:*\n\nThese include amounts outstanding as Repo under Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) and special liquidity facility to banks. The amount outstanding increased by 0.9 per cent from ₹2,53,663.00 crore as on March 31, 2025 to ₹2,56,062.00 crore as on March 31, 2026 due to increase in funds availed by banks under Repo operations.\n\n- *Loans and advances to NABARD:*\n\nThe Reserve Bank can extend loans to NABARD under Section 17(4E) of the RBI Act, 1934. No loans and advances were outstanding as on March 31, 2026, same as on March 31, 2025 and accordingly, balance in this account was Nil.\n\n- *Loans and advances to others:*\n\nThe balance under this head represents loans and advances to National Housing Bank (NHB), Small Industries Development Bank of India (SIDBI) and liquidity support provided to Primary Dealers (PDs). The balance under this head decreased by 28.1 per cent from ₹36,426.09 crore as on March 31, 2025 to ₹26,190.46 crore as on March 31, 2026.\n\nc) *Loans and advances to Financial Institutions Outside India*\n\nBalances under the head increased by 45.1 per cent from ₹1,11,933.06 crore as on March 31, 2025 to ₹1,62,459.64 crore as on March 31, 2026, reflecting the outstanding reverse repo transactions.\n\n## vii) Investment in Subsidiaries/Associates\n\nThe position of investment in subsidiaries/associate institutions as on March 31, 2026 is given in Table XII.6. Total holding as on March 31, 2026 was ₹2,063.60 crore, same as on March 31, 2025.\n\n## viii) Other Assets\n\n'Other Assets' comprise fixed assets (net of depreciation), accrued income, Swap Amortisation Account (SAA), Revaluation of Forward Contracts Account (RFCA) and miscellaneous assets. Miscellaneous assets mainly comprise of loans and advances to staff, amount spent on projects pending completion, security deposit paid, etc. The amount outstanding under 'Other Assets' increased by 23.3 per cent from ₹78,039.06 crore as on March 31, 2025 to ₹96,223.96 crore as on March 31, 2026.\n\n190",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0021.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "70aba2bfc3ccf21691fb0a312b35700957c6f2c00e070b5d6950379f96f26f6f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 650,
+    "seconds": 0.04
+  }
+}

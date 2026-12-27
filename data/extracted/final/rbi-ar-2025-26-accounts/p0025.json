@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 25,
+  "markdown_text": "# ANNUAL REPORT 2025-26\n\n## Table XII.9: Earnings from Domestic Sources\n\n(₹ crore)\n\n| Item | 2024-25 | 2025-26 | Variation Absolute | Variation Per cent |\n|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 |\n| Earnings (I+II+III+IV) | 79,470.54 | 1,00,028.61 | 20,558.07 | 25.9 |\n| I. Earnings from Rupee Securities and discounted instruments | | | | |\n| i) Interest on holding of Rupee Securities (including Oil Bonds) | 85,524.67 | 1,17,739.57 | 32,214.90 | 37.7 |\n| ii) Profit/Loss on sale and redemption of Rupee Securities | 1,105.16 | 886.45 | -218.71 | -19.8 |\n| iii) Depreciation on Rupee securities inter-portfolio transfer | -69.50 | -45.49 | 24.01 | 34.5 |\n| iv) Amortisation of premium/discount on Rupee securities (including Oil Bonds) | -2,681.71 | -5,024.58 | -2,342.87 | -87.4 |\n| v) Discount | 0.00 | 0.00 | 0.00 | 0.0 |\n| Sub total (i+ii+iii+iv+v) | 83,878.62 | 1,13,555.95 | 29,677.33 | 35.4 |\n| II. Interest on LAF/MSF/SDF | | | | |\n| i) Net Interest on LAF Operations | -4,739.82 | -8,681.73 | -3,941.91 | -83.2 |\n| ii) Interest on SDF | -5,844.65 | -10,599.55 | -4,754.90 | -81.4 |\n| iii) Interest on MSF operations | 464.22 | 118.31 | -345.91 | -74.5 |\n| Sub total (i+ii+iii) | -10,120.25 | -19,162.97 | -9,042.72 | -89.4 |\n| III. Interest on other loans and advances | | | | |\n| i) Government (Central & States) | 1,259.20 | 1,153.80 | -105.40 | -8.4 |\n| ii) Banks & Financial Institutions | 564.32 | 516.47 | -47.85 | -8.5 |\n| iii) Employees | 99.25 | 117.67 | 18.42 | 18.6 |\n| Sub total (i+ii+iii) | 1,922.77 | 1,787.94 | -134.83 | -7.0 |\n| IV. Other Earnings | | | | |\n| i) Exchange | 0.00 | 0.00 | 0.00 | 0.0 |\n| ii) Commission | 4,131.64 | 4,523.37 | 391.73 | 9.5 |\n| iii) Rent Realised, Profit or Loss on sale of Bank's Property, Provision no longer required and Miscellaneous Income | -342.24 | -675.68 | -333.44 | -97.4 |\n| Sub total (i+ii+iii) | 3,789.40 | 3,847.69 | 58.29 | 1.5 |\n\nb. *Banks & Financial Institutions:*\n\nInterest income from loans and advances to banks and financial institutions decreased by 8.5 per cent from ₹564.32 crore in the year 2024-25 to ₹516.47 crore in the year 2025-26.\n\nc. *Employees:*\n\nInterest income from loans and advances to employees increased by 18.6 per cent from ₹99.25 crore in the year 2024-25 to ₹117.67 crore in the year 2025-26.\n\nXII.16 *Commission:* This income increased by 9.5 per cent from ₹4,131.64 crore in the year 2024-25 to ₹4,523.37 crore in the year 2025-26, on account of increase in management commission received for servicing of outstanding Central Government and State Government loans, and increase in floatation charges of issuances.\n\nXII.17 *Rent Realised, Profit/ Loss on sale of Bank's property, Provision no longer required and Miscellaneous Income:* Earnings from these income heads decreased from ₹(-)342.24 crore in the year 2024-25 to ₹(-) 675.68 crore in the year 2025-26.\n\n194",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0025.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "71e4e4138f41d3748c203dab54fd49dd6c1c4d052b4c3192e39698970c1cb8cd",
+    "max_new_tokens": 8192,
+    "input_tokens": 6292,
+    "output_tokens": 1090,
+    "seconds": 99.05
+  }
+}

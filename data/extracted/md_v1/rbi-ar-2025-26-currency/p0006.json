@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-currency",
+  "page_num": 6,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\npaper mill was integrated into the paper manufacturing process. This has resulted into further improvements in safety and hygiene standards of Indian banknotes.\n\n## 4. Bharatiya Reserve Bank Note Mudran Private Ltd. (BRBNMPL)\n\nVIII.23 The BRBNMPL has been playing a critical role in designing, printing and supply of banknotes. During the year, print trials of varnished notes were conducted at the Mysuru printing press of BRBNMPL. Currency Research and Development Centre (CRDC), which functions under the aegis of BRBNMPL, initiated efforts to collaborate with research institutions in the areas of Research and Development (R&D) in banknotes.\n\n## 5. Agenda for 2026-27\n\nVIII.24 During the year, the Department will focus on the following:\n\n- Strengthening the integrity of Indian Banknotes through introduction of new/ upgraded security features;\n- Improvements in substrate of banknotes for enhanced durability (*Utkarsh* 2029);\n- Capacity augmentation for processing of banknotes; and\n- Continuing with the efforts towards improvements in existing Issue Offices and opening of two new Issue Offices.\n\n## 6. Conclusion\n\nVIII.25 During 2025-26, the Reserve Bank sustained its efforts towards ensuring adequate supply of clean currency for the public, focusing on improving efficiency of banknote distribution and deepening public awareness regarding the authenticity, security, and proper handling of banknotes and coins. Going ahead, maintaining the self-sufficiency in banknote production with indigenisation across the spectrum, enhancing the lifespan, security and integrity of banknote design, and improving the quality of banknotes in circulation, shall remain the priority areas.\n\n126",
+  "image_path": "data/pages/rbi-ar-2025-26-currency/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "5e763196b5bba4f18b91500b37d085f953a04979f50e8d5e2f94a985a8cf826f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 362,
+    "seconds": 34.47
+  }
+}

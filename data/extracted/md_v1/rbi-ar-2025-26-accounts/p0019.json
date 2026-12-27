@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 19,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n## XII.5 ASSETS OF THE RESERVE BANK\n\n## XII.5.1 ASSETS OF BANKING DEPARTMENT\n\n### i) Notes, Rupee Coin, Small Coin\n\nThis head represents the bank notes, one-rupee notes, rupee coins of ₹1, 2, 5, 10 and 20 and small coins kept for meeting day-to-day requirements of banking functions conducted by the Reserve Bank. The balance as on March 31, 2026 was ₹11.72 crore as against ₹11.26 crore as on March 31, 2025.\n\n### ii) Gold-Banking Department (BD)\n\nAs on March 31, 2026, total gold held by the Reserve Bank was 880.52 metric tonnes as compared to 879.58 metric tonnes as on March 31, 2025, reflecting an increase of 0.94 metric tonnes of gold in the year.\n\nOf the 880.52 metric tonnes, 312.32 metric tonnes of gold is held as an asset of the Issue Department as compared to 311.38 metric tonnes as on March 31, 2025. The remaining 568.20 metric tonnes, same as on March 31, 2025 (Table XII.4) is treated as an asset of the Banking Department.\n\nThe value of gold (including Gold Deposits) held as an asset of Banking Department increased by 63.6 per cent from ₹4,31,624.80 crore as on March 31, 2025 to ₹7,06,162.36 crore as on March 31, 2026. This increase is due to increase in price of gold and depreciation of INR vis-à-vis USD.\n\n### iii) Bills Purchased and Discounted\n\nThe Reserve Bank can undertake purchase and discounting of commercial bills under the RBI Act, 1934. No such activity was undertaken in the year 2025-26. Consequently, there was no such asset in the books of the Reserve Bank as on March 31, 2026.\n\n### iv) Investments-Foreign-Banking Department (BD)\n\nForeign Currency Assets (FCA) of the Reserve Bank include: (i) deposits with other central banks; (ii) deposits with the Bank for International Settlements (BIS); (iii) deposits with commercial banks overseas; (iv) investments in foreign T-Bills and securities; and (v) Special Drawing Rights (SDR) acquired from the Government of India (GoI).\n\nFCA is reflected under two heads in the balance sheet: (a) 'Investments-Foreign-BD' shown as an asset of Banking Department, and (b) 'Investments-Foreign-ID' shown as an asset of Issue Department.\n\n'Investments-Foreign-ID' are FCA, eligible as per Section 33(6) of the RBI Act, 1934, used for backing of Notes Issued. The remaining of FCA constitutes 'Investments-Foreign-BD'.\n\nThe position of FCA for the last two years has been given in Table XII.5.\n\n### Table XII.4: Physical holding of Gold\n\n| | As on March 31, 2025 | As on March 31, 2026 |\n|---|---|---|\n| | Volume in metric tonnes | Volume in metric tonnes |\n| 1 | 2 | 3 |\n| Gold held as backing for Notes Issued (held in India) | 311.38 | 312.32 |\n| Gold (including Gold Deposit) held as asset of Banking Department (held in India and abroad) | 568.20# | 568.20* |\n| Total | 879.58 | 880.52 |\n\n#: 200.60 metric tonnes held in India and 367.60 metric tonnes held abroad.\n*: 367.73 metric tonnes held in India and 200.47 metric tonnes held abroad.\n\n188",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0019.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "73c564bfa1fb83120aa035cab49e7937726c0ab09d0720118882f9172ccf08a5",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 826,
+    "seconds": 73.56
+  }
+}

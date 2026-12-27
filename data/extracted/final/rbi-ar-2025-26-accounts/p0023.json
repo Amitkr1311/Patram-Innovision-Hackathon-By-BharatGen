@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 23,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n## Table XII.7(a): Foreign Exchange Reserves (Rupee)\n\n(₹ crore)\n\n| Components | As on March 31, 2025 | As on March 31, 2026 | Variation Absolute | Variation Per Cent |\n|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 |\n| Foreign Currency Assets (FCA) | 48,50,833.99^ | 52,37,366.94# | 3,86,532.95 | 8.0 |\n| Gold (including Gold Deposit) | 6,68,162.34@ | 10,94,309.49* | 4,26,147.15 | 63.8 |\n| Special Drawing Rights (SDR) | 1,55,289.18 | 1,76,589.25 | 21,300.07 | 13.7 |\n| Reserve Tranche Position (RTP) in IMF | 37,855.07 | 45,595.61 | 7,740.54 | 20.4 |\n| **Foreign Exchange Reserves (FER)** | **57,12,140.58** | **65,53,861.29** | **8,41,720.71** | **14.7** |\n\n^: Excludes (a) SDR Holdings of the Reserve Bank amounting to ₹13,024.49 crore, which is included under the SDR holdings; (b) Investment of ₹3,418.74 crore in bonds issued by IIFC (UK); and (c) ₹16,255.62 crore lent under SAARC and ACU currency arrangements.\n#: Excludes (a) SDR Holdings of the Reserve Bank amounting to ₹15,236.92 crore, which is included under the SDR holdings; (b) Investment of ₹3,793.25 crore in bonds issued by IIFC (UK); (c) ₹11,837.16 crore lent under SAARC and ACU currency arrangements, and (d) RBI's contribution of ₹53.32 crore to funding of Nexus Global Payments.\n@: Of this, Gold valued at ₹2,36,537.54 crore is held as an asset of Issue Department and Gold (including Gold Deposit) valued at ₹4,31,624.80 crore is held as an asset of Banking Department.\n*: Of this, Gold valued at ₹3,88,147.13 crore is held as an asset of Issue Department and Gold (including Gold Deposit) valued at ₹7,06,162.36 crore is held as an asset of Banking Department.\n\n## ANALYSIS OF INCOME AND EXPENDITURE\n\n### INCOME\n\n(vi) Depreciation on Rupee Securities inter-portfolio transfer, (vii) Rent Realised, (viii) Profit/\n\nXII.7 The components of Reserve Bank’s income are ‘Interest’ and ‘Other Income’ including: (i) Discount, (ii) Exchange, (iii) Commission, (iv) Amortisation of premium/ discount on Foreign and Rupee Securities, (v) Profit/ Loss on sale and redemption of Foreign and Rupee Securities, Loss on sale of Bank’s property, (ix) Provision no longer required, and (x) Miscellaneous Income. Certain items of income such as interest on LAF Repo, Repo in foreign security and exchange gain/ loss from foreign exchange transactions are reported on net basis.\n\n## Table XII.7(b): Foreign Exchange Reserves (USD)\n\n(US$ billion)\n\n| Components | As on March 31, 2025 | As on March 31, 2026 | Variation Absolute | Variation Per cent |\n|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 |\n| Foreign Currency Assets (FCA) | 567.56* | 552.28** | -15.28 | -2.7 |\n| Gold (including Gold Deposit) | 78.18 | 115.40 | 37.22 | 47.6 |\n| Special Drawing Rights (SDR) | 18.17 | 18.62 | 0.45 | 2.5 |\n| Reserve Tranche Position (RTP) in IMF | 4.42 | 4.81 | 0.39 | 8.8 |\n| **Foreign Exchange Reserves (FER)** | **668.33** | **691.11** | **22.78** | **3.4** |\n\n*: Excludes (a) SDR Holdings of the Reserve Bank amounting to US$ 1.52 billion, which is included under SDR holdings; (b) US$ 0.40 billion invested in bonds of IIFC (UK); and (c) US$ 1.90 billion lent under the SAARC and ACU currency swap arrangements.\n\n**: Excludes (a) SDR Holdings of the Reserve Bank amounting to US$ 1.61 billion, which is included under SDR holdings; (b) US$ 0.40 billion invested in bonds of IIFC (UK); (c) US$ 1.25 billion lent under the SAARC and ACU currency swap arrangements; and (d) RBI’s contribution of US$ 0.005 billion to funding of Nexus Global Payments.\n\n192",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0023.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "91f245bcec121905d3c442a01517577b34646247b620779edbc790b16b29f819",
+    "max_new_tokens": 8192,
+    "input_tokens": 6228,
+    "output_tokens": 1144,
+    "seconds": 103.42
+  }
+}

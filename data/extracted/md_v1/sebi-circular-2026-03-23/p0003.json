@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-circular-2026-03-23",
+  "page_num": 3,
+  "markdown_text": "भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\n15.4.3.1. All new bank and demat accounts shall be named as per the above given nomenclature.\n\n15.4.3.2 The details regarding bank accounts only shall be communicated by stock broker to the stock exchanges within seven working days of the opening of the account.\n\n15.4.3.3. Closure of any of the reported bank accounts shall be communicated to the stock exchanges within seven working days of its closure.\n\n15.4.3.4 Depositories shall ensure that once the nomenclature for a particular demat account has been assigned by the stock broker, then the same shall not be modified.\n\n15.4.3.5. Any non-compliance regarding nomenclature and reporting of bank accounts and nomenclature of demat accounts shall attract penal action as per the provisions of stock exchanges and/or depositories, as the case may be.\n\n15.4.3.6. Depositories shall provide details of all demat accounts opened/closed by a stock broker to the concerned stock exchanges. The periodicity and mechanism of sharing the said details shall be jointly determined by stock exchanges and depositories.\n\n5. Accordingly, Paras 15.3 and 15.4 of Master Circular for Stock Brokers dated June 17, 2025 stand amended to the extent of para 4 as detailed above. All other provisions specified in Master Circular for Stock Brokers dated June 17, 2025 shall continue to remain applicable.\n\n6. The provisions of this circular shall come into force with effect from April 17, 2026.\n\n7. Stock Exchanges/Depositories are directed to:\n\n7.1. bring the provisions of this circular to the notice of their members / participants and also disseminate the same on their websites;\n\nPage 3 of 4",
+  "image_path": "data/pages/sebi-circular-2026-03-23/p0003.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "3c38d831f48033236e3909228b986929890031981609a5ad21cef3729fc9b50c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 414,
+    "seconds": 38.86
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 2,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nSTATEMENT OF PROFIT & LOSS FOR THE YEAR ENDED MARCH 31, 2026\n\n(Rs. In lakhs)\n\n| Particulars | Notes | For the year ended 31.03.2026 | For the period ended 31.03.2025 |\n|---|---|---|---|\n| Income | | | |\n| Revenue from operations | 18 | 124.98 | - |\n| Other Income | 19 | 577.50 | 2.75 |\n| Total Income | | 702.47 | 2.75 |\n| Expenses | | | |\n| Employee Benefits Expense | 20 | 441.76 | 578.56 |\n| Finance Cost | 21 | 49.76 | 8.96 |\n| Depreciation and amortisation expenses | 2 | 2.30 | - |\n| Other Expenses | 22 | 57.06 | 67.83 |\n| Total Expenses | | 550.88 | 655.35 |\n| Profit/(Loss) before tax | | 151.60 | (652.60) |\n| Total tax expense | | - | - |\n| Profit/(Loss) after tax | | 151.60 | (652.60) |\n| Other Comprehensive Income | | | |\n| Items that will not be reclassified to profit or loss | | | |\n| Remeasurements of post-employment benefit obligations | | (22.47) | (13.55) |\n| Preliminary expense | | - | (3.11) |\n| Total Other Comprehensive Income/(Loss), net of taxes | | (22.47) | (16.67) |\n| Total Comprehensive Income/(Loss) | | 129.12 | (669.26) |\n| Earning per equity share : | 23 | | |\n| Basic (in Rs.) | | 15.16 | (65.26) |\n| Diluted (in Rs.) | | 15.16 | (65.26) |\n| Summary of material accounting policies | 1 | | |\n\nThe above statement of profit & loss should be read in conjunction with the accompanying notes.\n\nNotes:\n1. The above audited financial results for the year ended March 31, 2026, have been approved by the Board of Directors in its meeting held on April 27, 2026. The financial results for the year ended March 31, 2026, was reviewed by the Statutory Auditors of the Company.\n\nPrevious period figures are considered from January 09, 2024, to March 31, 2025, as the company was incorporated on January 09, 2024.\n\nPrevious periods/ year figures have been regrouped/ reclassified/ restated wherever necessary to correspond with the current year's classification/ .\n\nThis is the Statement of Profit & Loss referred to in our report of even date\n\nFor GOKHALE & SATHE\nChartered Accountants\nFirm Reg. No : 103264W\n\nAtul Kale\nPartner\nMembership Number: 109947\n\nPlace: Mumbai\nDate: April 27, 2026\n\nFor and on behalf of the Board of Directors\n\nSonali Karnik\nManaging Director & CEO\nDIN: 11327554\n\nPlace: Mumbai\nDate: April 27, 2026\n\nAnkit Sharma\nDirector\nDIN: 10496270\n\nPlace: Mumbai\nDate: April 27, 2026",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0002.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "902d91b5e8272579ef70294d510ed46e0bdf70a5c730d4ad93cca8c04f5ae108",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 748,
+    "seconds": 67.16
+  }
+}

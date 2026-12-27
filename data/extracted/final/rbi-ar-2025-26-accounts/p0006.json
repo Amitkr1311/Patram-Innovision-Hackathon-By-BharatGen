@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 6,
+  "markdown_text": "# THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n## SCHEDULES FORMING PART OF BALANCE SHEET AND INCOME STATEMENT\n\n(Amount in ₹ crore)\n\n| | | 2024-25 | 2025-26 |\n|---|---|---|---|\n| Schedule 1: | Other Reserves | | |\n| | (i) National Industrial Credit (Long Term Operations) Fund | 34.00 | 35.00 |\n| | (ii) National Housing Credit (Long Term Operations) Fund | 208.00 | 209.00 |\n| | Total | 242.00 | 244.00 |\n| Schedule 2: | Deposits | | |\n| | (a) Government | | |\n| | (i) Central Government | 5,000.85 | 5,000.48 |\n| | (ii) State Governments | 42.48 | 43.41 |\n| | Sub total | 5,043.33 | 5,043.89 |\n| | (b) Banks | | |\n| | (i) Scheduled Commercial Banks | 9,26,001.43 | 7,53,866.83 |\n| | (ii) Scheduled State Co-operative Banks | 8,439.50 | 6,922.12 |\n| | (iii) Other Scheduled Co-operative Banks | 11,606.14 | 9,859.62 |\n| | (iv) Non-Scheduled State Co-operative Banks | 6,569.07 | 7,347.63 |\n| | (v) Other Banks | 38,872.35 | 32,128.28 |\n| | Sub total | 9,91,488.49 | 8,10,124.48 |\n| | (c) Financial Institutions Outside India | | |\n| | (i) Repo-Foreign | 1,11,579.53 | 1,61,992.51 |\n| | (ii) Cash Margin-Foreign | 1,092.49 | 2,793.34 |\n| | Sub total | 1,12,672.02 | 1,64,785.85 |\n| | (d) Others | | |\n| | (i) Administrators of RBI Employee PF A/c | 4,902.84 | 5,339.62 |\n| | (ii) Depositor Education and Awareness Fund | 97,545.12 | 1,12,564.29 |\n| | (iii) Balances of Foreign Central Banks | 348.37 | 1,030.26 |\n| | (iv) Balances of Indian Financial Institutions | 10,159.58 | 13,027.35 |\n| | (v) Balances of International Financial Institutions | 501.14 | 579.31 |\n| | (vi) Mutual Funds | 1.32 | 1.32 |\n| | (vii) Others | 4,94,741.82 | 8,04,195.74 |\n| | Sub total | 6,08,200.19 | 9,36,737.89 |\n| | Total | 17,17,404.03 | 19,16,692.11 |\n| Schedule 3: | Revaluation Accounts | | |\n| | (i) Currency and Gold Revaluation Account (CGRA) | 13,02,964.89 | 21,68,530.23 |\n| | (ii) Investment Revaluation Account-Foreign Securities (IRA-FS) | 0.00 | 0.00 |\n| | (iii) Investment Revaluation Account-Rupee Securities (IRA-RS) | 16,843.35 | 0.00 |\n| | (iv) Foreign Exchange Forward Contracts Valuation Account (FCVA) | 6,985.19 | 0.00 |\n| | Total | 13,26,793.43 | 21,68,530.23 |\n| Schedule 4: | Other Liabilities | | |\n| | (i) Provision for Forward Contracts Valuation Account (PFCVA) | 0.00 | 43,403.23 |\n| | (ii) Provision for Payables | 4,088.31 | 7,682.46 |\n| | (iii) Gratuity and Superannuation Fund | 36,470.57 | 39,405.30 |\n| | (iv) Surplus Payable to the Central Government | 2,68,590.07 | 2,86,588.46 |\n| | (v) Bills Payable | 0.09 | 6.80 |\n| | (vi) Miscellaneous | 12,099.75 | 11,988.74 |\n| | Total | 3,21,248.79 | 3,89,074.99 |\n| Schedule 5: | Notes Issued | | |\n| | (i) Notes held in the Banking Department | 11.19 | 11.67 |\n| | (ii) Notes in Circulation | 36,86,799.39 | 41,23,983.55 |\n| | (iii) CBDC-W | 0.00 | 0.00 |\n| | (iv) CBDC-R | 1,016.46 | 771.66 |\n| | Total | 36,87,827.04 | 41,24,766.88 |\n\n175",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "f0434b27db6eabda1b5c999203fe544b0946a601a17e50f917ace02f8c4b9536",
+    "max_new_tokens": 8192,
+    "input_tokens": 6283,
+    "output_tokens": 1185,
+    "seconds": 108.25
+  }
+}

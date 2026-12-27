@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 37,
+  "markdown_text": "11\n\n## Trade Receivables\n\n| | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Trade Receivables from contract with customers- Billed | - | 1,738.24 |\n| Trade Receivables from contract with customers- NSEIL | - | 193.93 |\n| Trade Receivables from contract with customers- TSPL | - | - |\n| Less : Loss Allowances | - | 212.83 |\n| Trade Receivables | - | 1,719.34 |\n\n## Breakup of security details\n\n| | As at 31.03.2026 (Rs. in Lakhs) | As at 31.03.2025 (Rs. in Lakhs) |\n|---|---|---|\n| Trade Receivables considered good -Secured | - | - |\n| Trade Receivables considered good -Unsecured | - | 1,719.34 |\n| Trade Receivables which have significant increase in credit risk | - | - |\n| Trade Receivables - credit impaired | - | 212.83 |\n| Total | - | 1,932.17 |\n| Less : Loss allowance | - | 212.83 |\n| Total Trade Receivables | - | 1,719.34 |\n\n## Trade Receivable Ageing as at March 31, 2026\n(Includes Discontinuing operations)\n\n| Particulars | Unbilled Revenue / Not Due | Less than 6 months | 6 months - 1 year |\n|---|---|---|---|\n| Particulars | | | |\n| Undisputed Trade Receivables - which have significant increase in credit risk | - | 830.28 | 233.45 |\n| Undisputed Trade Receivables - credit impaired | - | 16.23 | 4.67 |\n| Disputed Trade Receivables - considered good | - | - | - |\n| Disputed Trade Receivables - which have significant increase in credit risk | - | - | - |\n| Total | - | 846.51 | 238.12 |\n| Less : Credit Impaired | - | (16.23) | (4.67) |\n| Total | - | 830.28 | 233.45 |\n\n## Trade Receivable Ageing as at March 31, 2026\n(Includes Discontinuing operations)\n\n| Particulars | 1-2 years | 2-3 years | More than 3 years | Total |\n|---|---|---|---|---|\n| Undisputed Trade Receivables - considered good | 31.99 | 20.58 | - | 1,116.30 |\n| Undisputed Trade Receivables - which have significant increase in credit risk | - | - | - | - |\n| Undisputed Trade Receivables - credit impaired | 1.60 | 1.03 | - | 23.52 |\n| Disputed Trade Receivables - considered good | - | - | - | - |\n| Disputed Trade Receivables - which have significant increase in credit risk | - | - | - | - |\n| Total | 33.59 | 21.61 | - | 1,139.82 |\n| Less : Credit Impaired | (1.60) | (1.03) | - | (23.52) |\n| Total | 31.99 | 20.58 | - | 1,116.30 |\n\n## Trade Receivable Ageing as at March 31, 2025\n\n| Particulars | Unbilled Revenue / Not Due | Less than 6 months | 6 months - 1 year |\n|---|---|---|---|\n| Undisputed Trade Receivables - considered good | - | 1,328.54 | 190.79 |\n| Undisputed Trade Receivables - which have significant increase in credit risk | - | - | - |\n| Undisputed Trade Receivables - credit impaired | - | 23.15 | 3.97 |\n| Disputed Trade Receivables - considered good | - | - | - |\n| Disputed Trade Receivables - which have significant increase in credit risk | - | - | - |\n| Total | - | 1,351.69 | 194.76 |\n| Less : Credit Impaired | - | (23.15) | (3.97) |\n| Total | - | 1,328.54 | 190.79 |\n\n## Trade Receivable Ageing as at March 31, 2025\n\n| Particulars | 1-2 years | 2-3 years | More than 3 years | Total |\n|---|---|---|---|---|\n| Undisputed Trade Receivables - considered good | 200.02 | - | - | 1,719.34 |\n| Undisputed Trade Receivables - which have significant increase in credit risk | - | - | - | - |\n| Undisputed Trade Receivables - credit impaired | 12.39 | 173.32 | - | 212.83 |\n| Disputed Trade Receivables - considered good | - | - | - | - |\n| Disputed Trade Receivables - which have significant increase in credit risk | - | - | - | - |\n| Total | 212.41 | 173.32 | - | 1,932.17 |\n| Less : Credit Impaired | (12.39) | (173.32) | - | (212.83) |\n| Total | 200.02 | - | - | 1,719.34 |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0037.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "39a52da593321cb6cbaa393e8ca87224b9e6ac781651f41e4f74524aa12e9456",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1232,
+    "seconds": 0.05
+  }
+}

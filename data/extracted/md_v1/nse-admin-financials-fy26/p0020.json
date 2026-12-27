@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 20,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\n## B) Statement of Profit & Loss\n\n(Rs. In lakhs)\n\n| | Net Interest Cost for Current Period | March 31, 2026 | March 31, 2025 |\n|---|---|---|---|\n| i) | | | |\n| | Interest Cost | 10.56 | 4.82 |\n| | (Interest Income) | - | - |\n| | Net Interest Cost for Current Period | 10.56 | 4.82 |\n| ii) | Expenses Recognized in the Statement of Profit or Loss for Current Period | March 31, 2026 | March 31, 2025 |\n| | Current Service Cost | 10.69 | 13.05 |\n| | Net Interest Cost | 10.56 | 4.82 |\n| | Past Service Cost | 74.73 | - |\n| | Expenses recognised in the Statement of Profit & Loss | 95.98 | 17.87 |\n| iii) | Expenses Recognized in the Other Comprehensive Income (OCI) for Current Period | March 31, 2026 | March 31, 2025 |\n| | Actuarial (Gains)/Losses on Obligation For the Period | 22.47 | 13.55 |\n| | Return on Plan Assets, Excluding Interest Income | - | - |\n| | Net (Income)/Expense For the Period Recognized in OCI | 22.47 | 13.55 |\n\n## C) Sensitivity Analysis\n\n(Rs. In lakhs)\n\n| | Sensitivity Analysis | March 31, 2026 | March 31, 2025 |\n|---|---|---|---|\n| | Defined Benefit Obligation on Current Assumptions | 182.79 | 145.30 |\n| | Delta Effect of +1% Change in Rate of Discounting | (6.89) | (8.35) |\n| | Delta Effect of -1% Change in Rate of Discounting | 7.38 | 8.98 |\n| | Delta Effect of +1% Change in Rate of Salary Increase | 7.12 | 8.62 |\n| | Delta Effect of -1% Change in Rate of Salary Increase | (6.78) | (8.19) |\n| | Delta Effect of +1% Change in Rate of Employee Turnover | (1.09) | (1.15) |\n| | Delta Effect of -1% Change in Rate of Employee Turnover | 1.14 | 1.22 |\n\n## D) Maturity Analysis\n\n(Rs. In lakhs)\n\n| | Maturity Analysis of the Benefit Payments | March 31, 2026 | March 31, 2025 |\n|---|---|---|---|\n| | Projected Benefits Payable in Future Years From the Date of Reporting | | |\n| | 1st Following Year | 17.83 | 16.08 |\n| | 2nd Following Year | 19.86 | 15.28 |\n| | 3rd Following Year | 19.56 | 14.82 |\n| | 4th Following Year | 19.02 | 14.40 |\n| | 5th Following Year | 18.34 | 42.06 |\n| | Sum of Years 6 To 10 | 143.17 | 84.59 |\n| | Sum of Years 11 and above | 12.93 | 9.85 |\n\n## E) Significant Actuarial Assumptions\n\n| | Assumptions (Current Period) | March 31, 2026 | March 31, 2025 |\n|---|---|---|---|\n| | Expected Return on Plan Assets | N.A. | N.A. |\n| | Rate of Discounting | 7.14% | 6.61% |\n| | Rate of Salary Increase | 10.00% | 10.00% |\n| | Rate of Employee Turnover | 12.00% | 12.00% |",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0020.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d5d1cc2109c06b3a4ff001cb986c421879f3a0ffd3d880e4fba545dd23c3d3c6",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 896,
+    "seconds": 79.79
+  }
+}

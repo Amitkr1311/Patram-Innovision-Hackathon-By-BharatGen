@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 12,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n## Communication Network\n\nIX.43 During the year, the Reserve Bank, through IFTAS, successfully executed the transition from INFINET 2.0 to 3.0 and INTERNET 1.0 to 2.0 upgrading technology, bandwidth, and overall service delivery using SD-WAN⁹ technology for better traffic engineering, application visibility and enhanced security.\n\n## Payment and Messaging Systems\n\nIX.44 IFTAS commenced development of the alternate payment system (APS), integrating NEFT, RTGS, and SFMS, which is currently undergoing functional and performance testing. Concurrently, IFTAS developed Global SFMS Hub, a secure, ISO 20022 standard-compliant cross-border messaging platform, which is presently in closed user group (CUG) testing with member banks in India and designated central banks of other countries. Further, as technology partner for CCIL IFSC Limited¹⁰, IFTAS launched the foreign currency settlement system (FCSS) in October 2025, enabling near real-time foreign currency settlement in GIFT¹¹-IFSC, bolstering India's global financial competitiveness and autonomy.\n\n## Indian Financial Sector Cloud\n\nIX.45 IFTAS was entrusted with building the Indian Financial Sector (IFS) cloud to provide secure, cost-effective cloud-based services and address challenges related to modern technology adoption, governance and data localisation. The work on phase I of the IFS cloud services was initiated during the year. Beta version of IFS cloud with minimum viable product services was launched, and nine entities have since been onboarded to the system.\n\n## Agenda for 2026-27\n\nIX.46 IFTAS will implement phase I of the IFS cloud with basic services and initiate work on phase II, which will introduce advanced capabilities. IFTAS, in collaboration with the Reserve Bank, will work towards the launch of the alternate payment system (APS) and Global SFMS Hub, further strengthening India's financial infrastructure and global integration.\n\n## 4. CONCLUSION\n\nIX.47 During 2025-26, the Reserve Bank continued to enhance the efficiency, security and accessibility of payment systems, while expanding global outreach, promoting digital adoption and strengthening cyber resilience. Efforts to foster innovation, mitigate operational risks and maintain a robust ICT infrastructure for seamless IT operations were sustained. Going forward, the focus will be on reducing settlement risk and expedite transactions, developing an institution-grade AI platform to provide a secure and scalable backbone for AI applications, operationalising e-Kuber 3.0 and extending the exclusive 'fin.in' domain to non-bank entities.\n\n9 Software-Defined Wide Area Network.\n10 CCIL IFSC Limited is a company registered under Companies Act 2013, which operates at International Financial Services Centre (IFSC) at GIFT City, Gujarat.\n11 Gujarat International Financial Tech-City.\n\n138",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e063228ad9c5e76fb5d858a624244aeab41f21098e65b5e06f70290f3191f28c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 589,
+    "seconds": 0.05
+  }
+}

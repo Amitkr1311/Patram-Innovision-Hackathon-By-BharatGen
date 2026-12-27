@@ -1,0 +1,148 @@
+[
+  {
+    "doc_id": "sbi-results-q4-fy26",
+    "title": "State Bank of India: audited financial results, quarter and year ended 31 March 2026",
+    "short": "SBI results",
+    "publisher": "State Bank of India",
+    "source_url": "https://nsearchives.nseindia.com/corporate/SBIN_08052026140049_Results_Q4_080526.pdf",
+    "file": "sbi-results-q4-fy26.pdf",
+    "pages": "2-17",
+    "sha256": "7c29c7c5be633b14b0ebbf829a718d3091e65fded6ef16b854da6b480b0fb1bf"
+  },
+  {
+    "doc_id": "nse-admin-financials-fy26",
+    "title": "NSE Administration and Supervision Limited: signed financial statements 2025-26",
+    "short": "NSE Administration accounts",
+    "publisher": "NSE",
+    "source_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-07/Signed_Financials_FY_2025-26_20260707170104.pdf",
+    "file": "nse-admin-financials-fy26.pdf",
+    "sha256": "b0cf33274f8211f05920b07979a62fd8ae50d840bfabd71ec086a14ff9732d7f"
+  },
+  {
+    "doc_id": "nal-academy-financials-fy26",
+    "title": "NAL Academy Limited (formerly NSE Academy Limited): standalone financial statements, March 2026",
+    "short": "NAL Academy accounts",
+    "publisher": "NSE",
+    "source_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-07/NAL-financials-Mar2026_20260722151048.pdf",
+    "file": "nal-academy-financials-fy26.pdf",
+    "pages": "12-17,37-47",
+    "sha256": "ad619984346587852fa0e911431ac672dc9adfc8420816df38f7ca5952d70ed7"
+  },
+  {
+    "doc_id": "sebi-bulletin-2026-03",
+    "title": "SEBI Monthly Bulletin, March 2026",
+    "short": "SEBI Bulletin, Mar 2026",
+    "publisher": "SEBI",
+    "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/apr-2026/1775034592968.pdf",
+    "file": "sebi-bulletin-2026-03.pdf",
+    "pages": "4-18",
+    "sha256": "fcba38b476c60ed3e9adf3d590bec985aeb118ae0f9d02e586fd24f36b3420c9"
+  },
+  {
+    "doc_id": "sebi-bulletin-2026-02",
+    "title": "SEBI Monthly Bulletin, February 2026",
+    "short": "SEBI Bulletin, Feb 2026",
+    "publisher": "SEBI",
+    "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1771916844403.pdf",
+    "file": "sebi-bulletin-2026-02.pdf",
+    "pages": "4-18",
+    "sha256": "7874641759d221e4462dd4a736d91a07102dfe84441953673b7e6fbb9ed19269"
+  },
+  {
+    "doc_id": "sebi-ar-2025-26-primary-markets",
+    "title": "SEBI Annual Report 2025-26, Chapter 3: Primary Markets",
+    "short": "SEBI Annual Report",
+    "publisher": "SEBI",
+    "source_url": "https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2003.pdf",
+    "file": "sebi-ar-2025-26-primary-markets.pdf",
+    "sha256": "483d860277d46f23981e4a1fc1c070767b4eb6eb7faf3d67181aa9a9fcffa752"
+  },
+  {
+    "doc_id": "sebi-circular-2026-03-23",
+    "title": "SEBI circular, 23 March 2026: relaxations in reporting requirements for stock brokers",
+    "short": "SEBI circular, 23 Mar 2026",
+    "publisher": "SEBI",
+    "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774264133189.pdf",
+    "file": "sebi-circular-2026-03-23.pdf",
+    "sha256": "1ca6ac0a0b5f52cc89756137c106ff10f5b821e2c78417fd6a55884c208782a5"
+  },
+  {
+    "doc_id": "sebi-circular-2026-07-21",
+    "title": "SEBI circular to mutual funds, 21 July 2026",
+    "short": "SEBI circular, 21 Jul 2026",
+    "publisher": "SEBI",
+    "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784633350069.pdf",
+    "file": "sebi-circular-2026-07-21.pdf",
+    "sha256": "ace9061d6d8417f8cf0569affa640f4d45e9b913e3ec8813f3ecf8c17bd47c92"
+  },
+  {
+    "doc_id": "budget-glance-2026-27",
+    "title": "Union Budget 2026-27: Budget at a Glance",
+    "short": "Budget at a Glance",
+    "publisher": "Ministry of Finance",
+    "source_url": "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf",
+    "file": "budget-glance-2026-27.pdf",
+    "pages": "5-15",
+    "sha256": "c64dde0951fa592b3b3948a4686a610bf902b77f7ada1a8eb3c9a9b2c53b5789"
+  },
+  {
+    "doc_id": "frbm-statements-2026-27",
+    "title": "Statements of Fiscal Policy under the FRBM Act, February 2026",
+    "short": "FRBM statements",
+    "publisher": "Ministry of Finance",
+    "source_url": "https://www.indiabudget.gov.in/doc/frbm1.pdf",
+    "file": "frbm-statements-2026-27.pdf",
+    "pages": "5,7-16",
+    "sha256": "77f2427c4d55d555458dd0a9c7d439fa789738595e749aaf4edb1527e10e7302"
+  },
+  {
+    "doc_id": "rbi-fsr-2026-06-overview",
+    "title": "RBI Financial Stability Report, June 2026: Overview",
+    "short": "RBI Stability Report",
+    "publisher": "RBI",
+    "source_url": "https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/04OVERVIEW_300626B90FD1D7E2084BA5A13C1A3759E258BB.PDF",
+    "file": "rbi-fsr-2026-06-overview.pdf",
+    "browser_only": true,
+    "sha256": "e60eb59b0946752cee7afd0653e68f1669ca445099046857e693daf22b26d7a9"
+  },
+  {
+    "doc_id": "rbi-ar-2025-26-currency",
+    "title": "RBI Annual Report 2025-26: Currency Management",
+    "short": "RBI Report: Currency",
+    "publisher": "RBI",
+    "source_url": "https://rbidocs.rbi.org.in/rdocs/AnnualReport/PDFs/08CURRENCYM290526BE4313A8EAE949118A379476CA7DAAB3.PDF",
+    "file": "rbi-ar-2025-26-currency.pdf",
+    "browser_only": true,
+    "sha256": "0c5cd8c4c0e58f9a59b46cf3d964461548154df4e8711bb58429dcef4bac06e1"
+  },
+  {
+    "doc_id": "rbi-ar-2025-26-payments",
+    "title": "RBI Annual Report 2025-26: Payment and Settlement Systems",
+    "short": "RBI Report: Payments",
+    "publisher": "RBI",
+    "source_url": "https://rbidocs.rbi.org.in/rdocs/AnnualReport/PDFs/09PAYMENT290526C6588B796E664822A2BD0DEB6452CAD4.PDF",
+    "file": "rbi-ar-2025-26-payments.pdf",
+    "browser_only": true,
+    "sha256": "925bc8395a45f5fe57b7db40a86ad28c375cc4face7c910a1720c4dbc6f494b6"
+  },
+  {
+    "doc_id": "rbi-ar-2025-26-accounts",
+    "title": "RBI Annual Report 2025-26: The Reserve Bank's Accounts",
+    "short": "RBI Report: Accounts",
+    "publisher": "RBI",
+    "source_url": "https://rbidocs.rbi.org.in/rdocs/AnnualReport/PDFs/12ACCOUNTS290520267DCFE3C4E9DA4C808B5779DCC11AAEE4.PDF",
+    "file": "rbi-ar-2025-26-accounts.pdf",
+    "browser_only": true,
+    "sha256": "0e953911d4482d187609f96cfbc57b813e460033c2156e6eda7c640429c699c8"
+  },
+  {
+    "doc_id": "rbi-kyc-amendment-2024-11",
+    "title": "RBI: Amendment to the Master Direction on KYC, 6 November 2024",
+    "short": "RBI KYC amendment",
+    "publisher": "RBI",
+    "source_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI87296ED881E788420F971BE7ACDD35EAFE.PDF",
+    "file": "rbi-kyc-amendment-2024-11.pdf",
+    "browser_only": true,
+    "sha256": "c050b05cae9719159bbc0a5056d75466cb9723b77ee81ae313709317fbe8641d"
+  }
+]

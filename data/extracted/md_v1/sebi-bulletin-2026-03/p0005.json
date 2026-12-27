@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 5,
+  "markdown_text": "March 26 SEBI BULLETIN 2025-26\n\n- Sectoral Analysis of Mainboard IPO up to Feb 2026 indicates a selective, concentrated and domestically oriented issuance cycle with **financial services** (35 per cent) acting as the primary driver of capital mobilization as **six out of top ten** issuances till now has been from this sector. **Consumption-oriented sectors:** **Consumer services** (15 per cent) and **Consumer durables** (10 per cent) form the second major pillar of issuance activity, underscoring continued investor preference for **domestic demand driven business**. Capital-intensive sectors such as **Capital Goods** (8 per cent) and **Automobiles** (5 per cent) exhibited moderate and selective fundraising activity. Consistent with its defensive profile **Healthcare** (five per cent) showed its steady presence. While **export oriented and globally sensitive sectors** like **Services** (4 per cent) and **IT** (4 per cent) witnessed muted mobilization indicating a subdued IPO pipeline in these sectors.\n- Overall, the sectoral composition of mainboard IPO reflects a market characterized by cautious optimism, as continued market activity co-exists with a measured capital raising amid prevailing global uncertainties.\n\n## Chart 1: Mainboard IPO Sectoral Trends FY 2025-26 (up to February 2026)\n\n| Financial Services, ₹ 59,822 | Consumer Services, ₹ 25,891 | Consumer Durables, ₹ 16,498 | Capital Goods, ₹ 14,027 | Others, ₹ 20,209 | Automobile, ₹ 9,186 | Healthcare, ₹ 9,007 | Services, ₹ 7,303 | IT, ₹ 7,021 |\n|---|---|---|---|---|---|---|---|---|\n\nSource: BSE and NSE\n\n- **Rights issues** remained subdued in February 2026, with **seven** issuances mobilizing **₹299 crore**. As rights issue are typically preferred for maintaining promoter control, the muted activity suggest that issuers may be deferring it amid uncertain market conditions.\n- **QIP** witnessed notable contraction with one issuance raising **₹30 crore**, highlighting a significant pullback in institutional capital raising. Given that, QIPs are generally favoured for their speed and flexibility in capital raising, the decline indicates to a weaker institutional risk appetite and a\n\n5",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0005.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "188cb353a65953eacb1fabe1b02391af527165e2f43bcfdf74bb8c5779c78dbb",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 499,
+    "seconds": 46.01
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 14,
+  "markdown_text": "10\n\n# पूंजीगत व्यय की प्रवृत्ति (₹ लाख करोड़ में)\n## TREND IN CAPITAL EXPENDITURE (₹ in lakh crore)\n\n| | 2017-18 | 2018-19 | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 RE | 2026-27 BE |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Capital Expenditure | 2.6 | 3.1 | 3.4 | 4.3 | 5.9 | 7.4 | 9.5 | 10.5 | 11.0 | 12.2 |\n| Grant in Aid Capex | 1.9 | 1.9 | 1.9 | 2.3 | 2.4 | 3.1 | 3.0 | 2.7 | 3.1 | 4.9 |\n| Effective Capex | 4.5 | 5.0 | 5.2 | 6.6 | 8.4 | 10.5 | 12.5 | 13.2 | 14.0 | 17.1 |\n\n# पूंजीगत व्यय (जीडीपी का %)\n## CAPITAL EXPENDITURE (% of GDP)\n\n| | 2017-18 | 2018-19 | 2019-20 | 2020-21 | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 RE | 2026-27 BE |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Capital Expenditure | 1.5% | 1.6% | 1.7% | 2.1% | 2.5% | 2.8% | 3.2% | 3.2% | 3.1% | 3.1% |\n| Grant in Aid Capex | 1.1% | 1.0% | 0.9% | 1.2% | 1.0% | 1.1% | 1.0% | 0.8% | 0.9% | 1.3% |\n| Effective Capex | 2.7% | 2.6% | 2.6% | 3.3% | 3.5% | 3.9% | 4.2% | 4.0% | 3.9% | 4.4% |",
+  "image_path": "data/pages/budget-glance-2026-27/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "31da4d668e04edc4bfddb64d9a8764a1f61ed0ff6335a57fe4357fbcb876c91f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 646,
+    "seconds": 58.56
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 6,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n## Global Outreach of Payment Systems\n\nIX.20 The Fast Payment System (FPS) bilateral linking of India's UPI with Singapore's PayNow for enabling real time cross-border personal remittances has been operational since February 2023. A few more collaborations for linking UPI with FPS of other countries are in progress. The multilateral FPS linking project for cross-border remittances under Project Nexus is also ongoing. The Reserve Bank continued to facilitate such bilateral and multilateral linkages between UPI and payment systems of other countries for cross-border remittances. The acceptance of UPI for QR-code based merchants is operational in Bhutan, France, Mauritius, Nepal, Qatar, Singapore, Sri Lanka, and the UAE. The scope of UPI accessibility varies across jurisdictions, with some implementations being nationwide and some currently enabled at specific locations. Efforts are ongoing to further expand UPI's interoperability with comparable systems for enabling cross-border remittances and merchant payments. Deployment work of UPI like infrastructure is ongoing in Namibia and Peru, whereas the RuPay stack deployment for development of domestic card scheme has been completed in Mauritius and the UAE. This international expansion is being driven through strategic collaborations between NPCI⁴ International Payments Limited (NIPL) and overseas partners, including FPS operators, international network partners, and payment aggregators.\n\n## Digital Payments Index (DPI)\n\nIX.21 The Reserve Bank's DPI (RBI-DPI), computed semi-annually, continued to exhibit strong growth, reflecting rapid adoption, and deepening of digital payments across the country (Chart IX.1).\n\n## Inspection of PSOs\n\nIX.22 During 2025-26, the Reserve Bank, under Section 16 of the Payment and Settlement Systems Act, 2007, carried out onsite inspections of 90 PSOs, viz., one financial market infrastructure (CCIL⁵), one retail payment organisation [NPCI which includes NPCI Bharat BillPay Ltd. (NBBL), RuPay Cards, NPCI BHIM Services Ltd. (NBSL), and NIPL], thirty six non-bank PPI issuers, thirty PAs, ten Bharat Bill Payment Operating Units (BBPOUs), four Card Payment Networks, four White Label ATM Operators (WLAOs), three Trade Receivables E-Discounting System (TReDS) platform providers and one ATM network provider.\n\n### Chart IX.1: Digital Payments Index\nIndex (March 2018 = 100)\n\n| Sep-20 | Mar-21 | Sep-21 | Mar-22 | Sep-22 | Mar-23 | Sep-23 | Mar-24 | Sep-24 | Mar-25 | Sep-25 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 217.74 | 270.59 | 304.06 | 349.30 | 377.46 | 395.57 | 418.77 | 445.50 | 465.33 | 493.22 | 516.76 |\n\nSource: RBI.\n\n4 National Payments Corporation of India.\n5 The Clearing Corporation of India Ltd.\n\n132",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d5261630963d0dbf388732404bd6d651174d62f0fb17c1d7271d607c0d84c453",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 663,
+    "seconds": 60.07
+  }
+}

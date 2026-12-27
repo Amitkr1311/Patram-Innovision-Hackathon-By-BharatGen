@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 11,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\nd) Repurchase Transactions\n\nThe Reserve Bank participates in foreign Repurchase transactions (Repo and Reverse Repo) as part of Reserve Management operations. Repo transactions are treated as borrowing of foreign currencies and are shown under 'Deposits'. Reverse Repo transactions are treated as lending of foreign currencies and are shown under 'Loans and Advances'.\n\ne) Transactions in Derivatives\n\nTransactions in derivatives like Interest Rate Futures, Currency Futures, Interest Rate Swaps and Overnight Indexed Swaps undertaken as part of Reserve Management operations are marked-to-market periodically and resultant gain/loss is booked in income account.\n\nf) Security Lending Transactions\n\nThe Reserve Bank participates in Security Lending transactions as part of Reserve Management operations. The securities lent remain a part of the Reserve Bank's Investments and continue to be amortised, accrue interest and are marked-to-market.\n\n2.4 Transactions in Exchange Traded Currency Derivatives (ETCD)\n\nETCD transactions undertaken by the Reserve Bank, as part of its intervention operations, are marked-to-market on a daily basis and resultant gain/ loss is booked in income account.\n\n2.5 Domestic Investments\n\na) Rupee Securities and Oil Bonds, except T-Bills and those mentioned in (d), are marked-to-market as on the last business day of each week ending Friday and the last business day of each month. Unrealised gains/losses on revaluation are recorded in 'Investment Revaluation Account-Rupee Securities' (IRA-RS). Credit balance in IRA-RS is carried forward to the subsequent accounting year. Debit balance in IRA-RS, if any, on the balance sheet date, is charged to CF and the same is reversed on the first working day of the following accounting year. On sale/redemption of Rupee Securities/Oil Bonds, valuation gain/loss thereof, lying in IRA-RS, is transferred to income account. Rupee Securities and Oil Bonds are also subjected to daily amortisation.\n\nb) T-Bills are carried at cost as adjusted by daily amortisation of discount/premium.\n\nc) Investments in shares of subsidiaries are valued at cost.\n\nd) Rupee Securities and Oil Bonds earmarked for various staff funds [like Gratuity and Superannuation Fund, Provident Fund, Leave Encashment Fund, Medical Assistance Fund (MAF)], Depositor Education and Awareness (DEA) Fund and Payments Infrastructure Development Fund (PIDF) are treated as 'Held to Maturity' and held at amortised cost.\n\ne) Transactions in domestic investment are accounted for on settlement date basis.\n\n2.6 Liquidity Adjustment Facility (LAF) Repo/Reverse Repo, Marginal Standing Facility (MSF) and Standing Deposit Facility (SDF)\n\nLAF Repo and MSF are treated as lending and shown under 'Loans and Advances'. LAF Reverse Repo and SDF are treated as deposits and shown under 'Deposits-Others'.\n\n180",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0011.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "c21a02bac08f661011a12e67ee794e1f2d5d74c5d724c3976f252acec8afe4da",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 600,
+    "seconds": 0.04
+  }
+}

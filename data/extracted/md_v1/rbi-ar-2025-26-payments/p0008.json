@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 8,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\n## Agenda for 2025-26\n\nIX.25 The Department had set out the following goals for 2025-26:\n\n- *Cloud Facility for the Financial Sector:* Phase I of the Indian Financial Sector (IFS) cloud with basic services such as Infrastructure-as-a-Service (IaaS), Platform-as-a-Service (PaaS), Software-as-a-Service (SaaS), Container-as-a-Service (CaaS), Storage-as-a-Service (STaaS), and Public Internet Protocol-as-a-Service (IPaaS) would be initiated. Subsequently, work on Phase II of the cloud with advanced services like Application Programming Interface (API) management, application performance management, availability zone, and Development, Security and Operations (DevSecOps) will be initiated (Paragraph IX.26);\n- *e-Kuber 3.0:* Development of future modules relating to functionalities such as primary auction, public debt management, Central Accounts Section and Centre for Financial Literacy (CFL) have been planned (Paragraph IX.27);\n- *Alternate Mechanism for Digital Payment System:* The Reserve Bank will continue further innovation and development of alternate payment and messaging systems. The vision will be to develop payment and messaging solutions based on modern standards with advanced capabilities (Paragraph IX.28); and\n- *Enhancing Trust in the Financial Sector Through ‘.bank.in’ and ‘.fin.in’ Domains:* To combat increased instances of fraud in digital payments, the Reserve Bank had announced introducing the ‘.bank.in’ exclusive internet domain for Indian banks. This initiative aims to reduce cybersecurity threats and malicious activities like phishing; and streamline secure financial services, thereby enhancing trust in digital banking and payment services. The Institute for Development and Research in Banking Technology (IDRBT) will act as the exclusive registrar. The registration process for the banks will be initiated (Paragraph IX.29).\n\n## Implementation Status\n\nIX.26 Beta phase of the IFS cloud was made live during the year, and nine entities have been onboarded onto the cloud. The work on phase I of the IFS cloud services is in advanced stage.\n\nIX.27 Development of CFL module was completed during the year. The development of other functionalities such as primary auction, public debt management and Central Accounts Section are underway.\n\nIX.28 The Reserve Bank has undertaken in-house development of an alternate payment and messaging system to support domestic as well as cross-border financial and non-financial messages. While the development of the Global Structured Financial Messaging System (SFMS) Hub for cross-border messaging has been completed, the development of the domestic messaging system is underway. The said system would be based on globally accepted ISO 20022 messaging standard and include all the functionalities offered by the existing centralised payment systems (CPS) along with other advanced functionalities.\n\n134",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0008.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "3fa1074a84bc4907cf3c7899539109fb399ce640d342c1c8255199277839688c",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 577,
+    "seconds": 52.68
+  }
+}

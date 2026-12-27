@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 11,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\nprimarily by robust participation under the Fully Accessible Route (FAR), which attracted ₹13,261 crore. However, the debt-general limit category recorded net outflows of ₹7,308 crore, partially offsetting the gains in the FAR segment.\n\n- Amid sustained FPI outflows, domestic institutional investors (DIIs)² continued to act as a resilient market pillar, counteracting persistent FPI selling with monthly net inflows of ₹69,301 crore during January 2026. This robust participation, driven by record SIP flows, has resulted in a cumulative net inflow of ₹6.9 lakh crore during the first ten months of FY26, significantly cushioning the impact of foreign divestment.\n- As a result, the share of DIIs in total market capitalization of NSE listed companies climbed to a record 18.4 per cent at end of December 2025, anchored by domestic mutual funds, whose ownership touched an all-time high of 11.1 per cent ownership during the same period. While, the FPI ownership in NSE listed companies declined further to a 15.5-year low of 16.7 per cent at the end of December 2025.\n- Notably, DIIs continued to outpace FPIs across the NSE listed universe, Nifty 50 and Nifty 500 this year- a position last seen in 2003, reflecting a significant shift in market ownership in favour of DIIs.\n\n## Chart 11: Trends in FPIs' Investments (₹crore)\n\n| | FPI -Equity (+Hybrid) | FPI-Debt (Debt +VRR +FAR) | DII |\n|---|---|---|---|\n| 1,20,000 | | | |\n| 80,000 | | | |\n| 40,000 | | | |\n| - | | | |\n| -40,000 | | | |\n| -80,000 | | | |\n\nSource: NSDL, NSE and BSE\n\n²Includes Domestic Mutual Funds, Banks, Financial Institutions, Insurance and Corporates\n\n11",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0011.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e5d707c95c726943eba1e9f744477a2836fdc2f1f85532d242d30c14a44ba56e",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 453,
+    "seconds": 41.68
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 7,
+  "markdown_text": "# ANNUAL REPORT 2025-26\n\n| | | 2024-25 | 2025-26 |\n|---|---|---|---|\n| **Schedule 6:** | **Notes, Rupee Coin, Small Coin** | | |\n| | (i) Notes | 11.19 | 11.67 |\n| | (ii) Rupee Coin | 0.06 | 0.04 |\n| | (iii) Small Coin | 0.01 | 0.01 |\n| | **Total** | **11.26** | **11.72** |\n| **Schedule 7:** | **Gold** | | |\n| | **(a) Banking Department** | | |\n| | (i) Gold | 4,17,205.49 | 7,02,679.17 |\n| | (ii) Gold Deposit | 14,419.31 | 3,483.19 |\n| | *Sub total* | **4,31,624.80** | **7,06,162.36** |\n| | **(b) Issue Department** | | |\n| | | 2,36,537.54 | 3,88,147.13 |\n| | **Total** | **6,68,162.34** | **10,94,309.49** |\n| **Schedule 8:** | **Investments-Foreign** | | |\n| | (i) Investments-Foreign-BD | 14,32,572.10 | 15,32,082.73 |\n| | (ii) Investments-Foreign-ID | 34,50,960.74 | 37,36,151.53 |\n| | **Total** | **48,83,532.84** | **52,68,234.26** |\n| **Schedule 9:** | **Investments-Domestic** | | |\n| | (i) Investments-Domestic-BD | 15,58,573.83 | 22,58,591.14 |\n| | (ii) Investments-Domestic-ID | 0.00 | 0.00 |\n| | **Total** | **15,58,573.83** | **22,58,591.14** |\n| Schedule 10: | Loans and Advances | | |\n| (a) | Loans and Advances to: | | |\n| (i) | Central Government | 0.00 | 0.00 |\n| (ii) | State Governments | 32,688.09 | 32,506.59 |\n| | Sub total | 32,688.09 | 32,506.59 |\n| (b) | Loans and Advances to: | | |\n| (i) | Scheduled Commercial Banks | 2,53,663.00 | 2,56,062.00 |\n| (ii) | Scheduled State Co-operative Banks | 0.00 | 0.00 |\n| (iii) | Other Scheduled Co-operative Banks | 0.00 | 0.00 |\n| (iv) | Non-Scheduled State Co-operative Banks | 0.00 | 0.00 |\n| (v) | NABARD | 0.00 | 0.00 |\n| (vi) | Others | 36,426.09 | 26,190.46 |\n| | Sub total | 2,90,089.09 | 2,82,252.46 |\n| (C) | Loans and Advances to Financial Institutions Outside India | | |\n| (i) | Reverse Repo-Foreign | 1,11,579.53 | 1,61,992.51 |\n| (ii) | Cash Margin-Foreign | 353.53 | 467.13 |\n| | Sub total | 1,11,933.06 | 1,62,459.64 |\n| | Total | 4,34,710.24 | 4,77,218.69 |\n| Schedule 11: | Investment in Subsidiaries/Associates | | |\n| (i) | Deposit Insurance and Credit Guarantee Corporation (DICGC) | 50.00 | 50.00 |\n| (ii) | Bharatiya Reserve Bank Note Mudran (P) Ltd. (BRBNMPL) | 1,800.00 | 1,800.00 |\n| (iii) | Reserve Bank Information Technology (P) Ltd. (ReBIT) | 50.00 | 50.00 |\n| (iv) | National Centre for Financial Education (NCFE) | 30.00 | 30.00 |\n| (v) | Indian Financial Technology & Allied Services (IFTAS) | 33.60 | 33.60 |\n| (vi) | Reserve Bank Innovation Hub (RBIH) | 100.00 | 100.00 |\n| | Total | 2,063.60 | 2,063.60 |\n\n176",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0007.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "b0417c7f66b5e8f9735e8c64a478da9fa558b1b0e8cbb84c0f96d47635020366",
+    "max_new_tokens": 8192,
+    "input_tokens": 6283,
+    "output_tokens": 1078,
+    "seconds": 98.02
+  }
+}

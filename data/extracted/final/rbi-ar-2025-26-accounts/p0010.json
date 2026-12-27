@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 10,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\ngold price in US dollar and Rupee-US dollar market exchange rate. Unrealised valuation gains/ losses are accounted for in Currency and Gold Revaluation Account (CGRA).\n\n## b) Foreign Currency Assets and Liabilities\n\nAll foreign currency assets and liabilities (excluding foreign currency received under swaps that are in the nature of repos and contracts where the rates are fixed contractually) are translated on a daily basis at the prevailing market exchange rates. Unrealised gains/losses arising from such translation of foreign currency assets and liabilities are accounted for in CGRA.\n\nForeign securities, other than Treasury Bills (T-Bills), Commercial Papers and certain 'Held to Maturity' securities [such as investments in notes issued by the International Monetary Fund and bonds issued by India Infrastructure Finance Company (IIFC), UK which are valued at cost] are marked-to-market on a daily basis. Unrealised gains/losses on revaluation are recorded in 'Investment Revaluation Account-Foreign Securities' (IRA-FS). Credit balance in IRA-FS is carried forward to subsequent accounting year. Debit balance in IRA-FS, if any, on the balance sheet date, is charged to Contingency Fund (CF) and the same is reversed on the first working day of the following accounting year.\n\nForeign T-Bills and Commercial Papers are carried at cost as adjusted by daily amortisation of discount/premium. Premium/ discount on foreign securities is amortised daily. Profit/loss on sale of foreign securities is recognised with respect to the amortised book value.\n\n## c) Forward/ Swap Contracts\n\nForward contracts entered into by the Reserve Bank are revalued on a half-yearly basis. Mark-to-market net gain is credited to 'Foreign Exchange Forward Contracts Valuation Account' (FCVA) with contra debit to 'Revaluation of Forward Contracts Account' (RFCA) and mark-to-market net loss is debited to FCVA with contra credit to 'Provision for Forward Contracts Valuation Account' (PFCVA). On maturity of the contract, actual gain or loss is recognised in the income account and unrealised gains/ losses previously recorded in FCVA, RFCA and PFCVA are reversed. At the time of half-yearly revaluation, balance in FCVA and RFCA or PFCVA as on that day is reversed and fresh revaluation is done for all outstanding forward contracts.\n\nDebit balance in FCVA, if any, on the balance sheet date, is charged to the CF and reversed on the first working day of the following year. The balance in RFCA and PFCVA represents net unrealised gains and losses, respectively, on valuation of forward contracts.\n\nIn case of swaps at off-market rates that are in the nature of repo, the difference between future contract rate and the rate at which the contract is entered into is amortised over the period of the contract and recorded in income account with contra entry in 'Swap Amortisation Account' (SAA). Amounts recorded in SAA are reversed on maturity of underlying contracts, the amounts received under these swaps are not subject to periodic revaluation.\n\nFCVA forms part of 'Revaluation Accounts', PFCVA forms part of 'Other Liabilities' and RFCA and SAA form part of 'Other Assets'.\n\n179",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "455ada89e5d0cec774ca451752896e7a53d5e094aabec631ec7a6cc74011c0fc",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 680,
+    "seconds": 0.04
+  }
+}

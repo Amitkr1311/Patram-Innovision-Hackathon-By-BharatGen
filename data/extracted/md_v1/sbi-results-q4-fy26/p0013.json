@@ -1,0 +1,24 @@
+{
+  "doc_id": "sbi-results-q4-fy26",
+  "page_num": 13,
+  "markdown_text": "22. Previous period/year figures have been regrouped/reclassified, wherever necessary, to conform to current period classification.\n\nRavi Ranjan\nManaging Director\n(R, C & SARG)\n\nRama Mohan Rao Amara\nManaging Director\n(RB & O)\n\nRana Ashutosh Kumar Singh\nManaging Director\n(IB, GM & T)\n\nAshwini Kumar Tewari\nManaging Director\n(CB & Subsidiaries)\n\nChalla Sreenivasulu Setty\n(Chairman)\n\nFor R G N Price & Co.\nChartered Accountants\nFRN: 002785S\n\nCA P.M. Veeramani\nPartner: M. No. 023933\n\nFor Vinod Kumar & Associates\nChartered Accountants\nFRN: 002304N\n\nCA Vinod Jain\nPartner: M. No.081263\n\nFor Rama K Gupta & Co.\nChartered Accountants\nFRN: 005005C\n\nCA Ramakant Gupta\nPartner: M. No. 073853\n\nFor Varma & Varma\nChartered Accountants\nFRN: 004532S\n\nCA P R Prasanna Varma\nPartner: M. No. 025854\n\nFor Gopal Sharma & Co.\nChartered Accountants\nFRN: 002803C\n\nCA Gautam Sharma\nPartner: M. No. 079225\n\nFor B C Jain & Co.\nChartered Accountants\nFRN: 007099C\n\nCA Dr. Rishabh Jain\nPartner: M. No.400912\n\nFor O P Bagla & Co. LLP\nChartered Accountants\nFRN: 000018N/N500091\n\nCA Rakesh Kumar\nPartner: M. No. 087537\n\nFor S G C O & Co. LLP\nChartered Accountants\nFRN: 112081W/W100184\n\nCA Suresh Murarka\nPartner: M. No. 044739\n\nFor Ashwani & Associates\nChartered Accountants\nFRN: 000497N\n\nCA Sanjeeva Narayan\nPartner: M. No. 084205\n\nFor M Bhaskara Rao & Co.\nChartered Accountants\nFRN: 000459S\n\nCA K.S. Mahidhar\nPartner: M. No. 220881\n\nPlace: Mumbai\nDate: 08th May 2026",
+  "image_path": "data/pages/sbi-results-q4-fy26/p0013.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "8878dd4061d4a0d06cc34a039706f490976c219a5700907b4cfc19c6d4c622d9",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 503,
+    "seconds": 45.94
+  }
+}

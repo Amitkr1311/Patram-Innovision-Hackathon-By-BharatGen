@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 1,
+  "markdown_text": "# IX PAYMENT AND SETTLEMENT SYSTEMS AND INFORMATION TECHNOLOGY\n\n*During 2025-26, the Reserve Bank continued its efforts to provide secure, accessible, affordable, and efficient payment systems across the country. It strengthened the resilience and inclusiveness of the digital payments ecosystem while expanding the global footprint of India's domestic payment platforms, particularly Unified Payments Interface (UPI) and RuPay cards. The Reserve Bank remained focused on maintaining a robust and secure information and communication technology (ICT) infrastructure to ensure the smooth functioning of its information technology (IT) systems and applications in the Reserve Bank.*\n\nIX.1 Building on the foundations laid by earlier Payment Vision documents¹, the Reserve Bank focused on expanding the adoption of digital payments across all segments of society through promotion of innovation and a supportive regulatory framework. The Reserve Bank released Payments Vision 2028 during the year, outlining the roadmap for digital payments up to December 2028. On the international front, efforts to expand the global outreach of UPI and RuPay cards continued.\n\nIX.2 The Department of Information Technology (DIT) made significant advancements during the year in leveraging technology to enhance its operations, including the upgradation of NGRTGS² - which provides an upgraded payment system with richer web user interface and enhanced performance and security.\n\nIX.3 Against this backdrop, section 2 covers developments in the area of payment and settlement systems during 2025-26 and also assesses the implementation status of the agenda for the year. Section 3 provides various measures undertaken by DIT vis-à-vis the agenda set for 2025-26. Developments with regard to Reserve Bank Information Technology (ReBIT) and Indian Financial Technology and Allied Services (IFTAS), wholly owned subsidiaries of the Reserve Bank, are also presented. The agenda of these departments for 2026-27 are covered in their respective sections. Concluding observations are set out in the last section.\n\n## 2. DEPARTMENT OF PAYMENT AND SETTLEMENT SYSTEMS (DPSS)\n\nIX.4 During the year, DPSS undertook several initiatives in line with Payments Vision 2025 across the pillars of integrity, inclusion, innovation, institutionalisation, and internationalisation.\n\n*Payment Systems*\n\nIX.5 Cashless transactions³ recorded a robust growth of 26.8 per cent in terms of transaction volume during 2025-26, following an expansion\n\n---\n\n¹ Payments Vision documents were released by the Reserve Bank in 2001, 2005, 2009, 2010, 2012, 2016, 2019, 2022 and 2025 to provide strategic direction along with implementation roadmap to drive structured development of the payments ecosystem.\n\n² Next Generation Real Time Gross Settlement.\n\n³ Total payments, including digital payments and paper-based instruments.\n\n127",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0001.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d42adf0f29e834b0692041f2f8c42447bb0c1bad452daf235650a85f9d09b593",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 570,
+    "seconds": 51.54
+  }
+}

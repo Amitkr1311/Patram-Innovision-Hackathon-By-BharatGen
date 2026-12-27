@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 24,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n## Earnings from Foreign Sources\n\nXII.8 The income from foreign sources increased by 26.6 per cent, from ₹2,58,837.55 crore in the year 2024-25 to ₹3,27,655.54 crore in the year 2025-26. The rate of earnings on foreign currency assets was 6.4 per cent in the year 2025-26 as compared to 5.3 per cent in the year 2024-25 (Table XII.8).\n\n## Earnings from Domestic Sources\n\nXII.9 Net income from domestic sources increased by 25.9 per cent from ₹79,470.54 crore in the year 2024-25 to ₹1,00,028.61 crore in the year 2025-26 mainly on account of increase in interest on holding of Rupee Securities (Table XII.9).\n\nXII.10 Interest income on holding of Rupee Securities (including Oil Bonds) increased from ₹85,524.67 crore in the year 2024-25 to ₹1,17,739.57 crore in the year 2025-26.\n\nXII.11 Net Interest Income from Liquidity Adjustment Facility (LAF)/ Marginal Standing Facility (MSF)/ Standing Deposit Facility (SDF) operations decreased from ₹(-)10,120.25 crore in the year 2024-25 to ₹(-)19,162.97 crore in the year 2025-26.\n\nXII.12 Profit on sale and redemption of Rupee Securities decreased from ₹1,105.16 crore in the year 2024-25 to ₹886.45 crore in the year 2025-26.\n\nXII.13 Amortisation of Premium/Discount on Rupee Securities (including Oil Bonds) resulted in net income of ₹(-)5,024.58 crore in the year 2025-26 which is lower than ₹(-)2,681.71 crore in the year 2024-25.\n\nXII.14 There was no income from holding of discounted instruments (T-Bills) in the year 2025-26, same as the year 2024-25.\n\n### XII.15 Interest on loans and advances\n\na. *Central and State Governments:*\n\nInterest income on loans and advances extended to Central and State Governments, taken together, decreased by 8.4 per cent from ₹1,259.20 crore in the year 2024-25 to ₹1,153.80 crore in the year 2025-26. The interest income from the Central Government decreased by 98.6 per cent from ₹20.16 crore in the year 2024-25 to ₹0.28 crore in the year 2025-26. Interest income from State Governments decreased by 6.9 per cent from ₹1,239.04 crore in the year 2024-25 to ₹1,153.52 crore in the year 2025-26. The decline in overall interest income is attributed to decrease in Repo Rate, and less availment of financial accommodation by the Central and State Governments through WMA/ OD.\n\n**Table XII.8: Earnings from Foreign Sources**\n\n(₹ crore)\n\n| Item | 2024-25 | 2025-26 | Variation Absolute | Variation Per cent |\n|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 |\n| Foreign Currency Assets (FCA) | 48,83,532.84 | 52,68,234.26 | 3,84,701.42 | 7.9 |\n| Average FCA | 48,73,053.30 | 50,99,520.01 | 2,26,466.71 | 4.6 |\n| Earnings from FCA (interest, discount, exchange gain/loss, capital gain/ loss on securities, etc.) | 2,58,837.55 | 3,27,655.54 | 68,817.99 | 26.6 |\n| Earnings from FCA as per cent of average FCA | 5.3 | 6.4 | 1.1 | 20.8 |\n\n193",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0024.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "ec8772e1b414d08d301dcb1595608b4801b765df02404f467b2520a55b9b124b",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 903,
+    "seconds": 80.91
+  }
+}

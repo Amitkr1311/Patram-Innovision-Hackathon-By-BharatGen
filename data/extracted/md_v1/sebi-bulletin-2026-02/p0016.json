@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 16,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n- The sectoral analysis of IPO activity in January 2026 indicates a clear concentration of capital in strategic and technology-driven industries. **Aerospace/ Defense** emerged as the leading sector, followed by **Software** and **Semiconductors**. Together, these sectors accounted for 69 per cent of total capital raised during the month, reflecting a strong investor preference for innovation-led, high growth, and strategically aligned industries.\n- In contrast, mid-sized and traditional sectors such as Commercial Services, Biotechnology and Food recorded moderate capital mobilization. Cyclical industries like Mining, Chemicals, Machinery, Coal, Transportation and Auto parts saw minimal IPO issuance.\n- Overall, the global sectoral distribution suggests that **primary activity in the month of January was concentrated and theme driven, rather than broad based across industrial segments.**\n\nChart 18: Global IPO market sector distribution for the Month (USD Mn)\n\n| Sector | Amount |\n|---|---|\n| Aerospace/Defense | $5,088 |\n| Software | $3,169 |\n| Semiconductors | $1,918 |\n| Others | $1,707 |\n| Comm. Serv. | $923 |\n| Bio Tech. | $601 |\n| Food | $510 |\n| Misc. Mfg. | $408 |\n\nSource: Bloomberg, Industry group and sector classification as per Bloomberg\n\n- **Weaker Dollar and Capital Inflows to High-Beta Emerging Asia:** In January 2026, the US Dollar Index declined by 1.35 per cent, easing global liquidity conditions and supporting capital flows into emerging markets. This shift was reflected in strong monthly absolute returns across several high-beta markets, including Korea's KOSPI (24 per cent), Brazil's IBOVESPA (13 per cent) and Taiwan's TWSE (11 per cent).\n- Asian Equity markets rallied despite rising government bond yields, indicating that investors were pricing in improved growth expectations rather than heightened financial stress. In\n\n16",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0016.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "95a16433df8e35ffbc066c1e40d9dd0fabf680a6c0cf7ce8eccf5edbaf3fdc62",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 413,
+    "seconds": 38.74
+  }
+}

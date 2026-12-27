@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 2,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\nof 34.8 per cent in the previous year (Table IX.1). per cent in 2025-26 from 17.3 per cent in the\nIn value terms, the growth moderated to 13.2 previous year.\n\n## Table IX.1: Payment System Indicators - Annual Turnover (April-March)\n\n| Item | Volume (lakh) 2023-24 | Volume (lakh) 2024-25 | Volume (lakh) 2025-26 | Value (₹ lakh crore) 2023-24 | Value (₹ lakh crore) 2024-25 | Value (₹ lakh crore) 2025-26 |\n|---|---|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n| **A. Settlement Systems** | | | | | | |\n| CCIL Operated Systems | 43 | 47 | 57 | 2,592.1 | 2,962.2 | 3,670.1 |\n| **B. Payment Systems** | | | | | | |\n| 1. Large Value Credit Transfers - RTGS | 2,700 | 3,025 | 3,500 | 1,708.9 | 2,013.9 | 2,273.7 |\n| *Retail Segment (2 to 6)* | | | | | | |\n| 2. Credit Transfers | 14,86,107 | 20,61,015 | 26,18,738 | 675.4 | 798.8 | 919.4 |\n| 2.1 AePS (Fund Transfers) | 4 | 4 | 3 | - | - | 0.002 |\n| 2.2 APBS | 25,888 | 32,964 | 33,854 | 3.9 | 5.5 | 7.2 |\n| 2.3 ECS Cr | - | - | - | - | - | - |\n| 2.4 IMPS | 60,053 | 56,250 | 49,431 | 65.0 | 71.4 | 76.7 |\n| 2.5 NACH Cr | 16,227 | 16,939 | 18,284 | 15.3 | 16.7 | 19.0 |\n| 2.6 NEFT | 72,640 | 96,198 | 1,00,996 | 391.4 | 444.6 | 502.3 |\n| 2.7 UPI | 13,11,295 | 18,58,660 | 24,16,169 | 200.0 | 260.6 | 314.2 |\n| 3. Debit Transfers and Direct Debits | 18,250 | 21,660 | 23,471 | 16.9 | 22.1 | 27.0 |\n| 3.1 BHIM Aadhaar Pay | 194 | 230 | 232 | 0.1 | 0.1 | 0.1 |\n| 3.2 ECS Dr | - | - | - | - | - | - |\n| 3.3 NACH Dr | 16,426 | 19,762 | 21,614 | 16.8 | 22.0 | 26.9 |\n| 3.4 NETC (Linked to Bank Account) | 1,629 | 1,668 | 1,625 | - | - | 0.02 |\n| 4. Card Payments | 58,470 | 63,861 | 73,040 | 24.2 | 26.1 | 28.1 |\n| 4.1 Credit Cards | 35,610 | 47,741 | 60,238 | 18.3 | 21.1 | 23.6 |\n| 4.2 Debit Cards | 22,860 | 16,120 | 12,802 | 5.9 | 5.0 | 4.5 |\n| 5. Prepaid Payment Instruments | 78,775 | 70,254 | 98,699 | 2.8 | 2.2 | 2.9 |\n| 6. Paper-based Instruments | 6,632 | 6,095 | 5,588 | 72.1 | 71.1 | 71.5 |\n| Total Retail Payments (2+3+4+5+6) | 16,48,234 | 22,22,885 | 28,19,536 | 791.5 | 920.3 | 1,048.8 |\n| Total Payments (1+2+3+4+5+6) | 16,50,934 | 22,25,910 | 28,23,036 | 2,500.4 | 2,934.1 | 3,322.5 |\n| **Total Digital Payments (1+2+3+4+5)** | **16,44,302** | **22,19,815** | **28,17,448** | **2,428.2** | **2,863.0** | **3,251.0** |\n\nCCIL : Clearing Corporation of India Ltd. AePS : Aadhaar Enabled Payment System. Cr : Credit.\nAPBS : Aadhaar Payment Bridge System. ECS : Electronic Clearing Service. Dr : Debit.\nIMPS : Immediate Payment Service. NACH : National Automated Clearing House. - : Nil/Negligible.\nNEFT : National Electronic Funds Transfer. BHIM : Bharat Interface for Money.\nNETC : National Electronic Toll Collection. RTGS : Real Time Gross Settlement.\n\nNotes : 1. RTGS system includes customer and inter-bank transactions only.\n2. Settlements of government securities and forex transactions are through CCIL. Government securities include outright trades and both legs of repo transactions and triparty repo transactions.\n3. The figures for cards are for payment transactions at Point of Sale (PoS) terminals and online.\n4. Figures in the columns might not add up to the total due to rounding off of numbers.\n\nSource: RBI.\n\n128",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0002.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d764b260e04d7b33f87a44610c10928829f3786de744405bc5c6a649d1a36e6d",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1358,
+    "seconds": 121.54
+  }
+}

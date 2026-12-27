@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-payments",
+  "page_num": 10,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\nplanned. All new application development initiatives will be based on core platform components augmented by specific functional requirements;\n\n- *Implementation of Recommendations of the Working Group to Study Mechanism for Sharing Data between Reserve Bank and State Governments:* A Working Group (WG) was constituted as part of the 34th Conference of State Finance Secretaries (SFS), to study the mechanism of data sharing between Reserve Bank and state governments. The implementation of the recommendations of the WG is underway;\n\n- *Operationalisation of Global SFMS Hub:* To further internationalisation of the Indian Rupee (INR) and facilitate cross-border payments in local currencies, the Reserve Bank has developed Global SFMS Hub – a cross-border messaging system, built on globally accepted ISO 20022 standards. Bilateral collaborations are underway with the United Arab Emirates (UAE) for interlinking their financial messaging systems with Global SFMS Hub. Further steps will be taken to increase its adoption by onboarding more domestic/foreign participants;\n\n- *Development and Operationalisation of the Alternate Payment System (Utkarsh 2029):* To reduce external dependencies and provide increased flexibility in carrying out system related changes/enhancements, the Reserve Bank has started development of an in-house alternate payment system - a comprehensive solution encompassing all the functionalities of the existing centralised payment systems along with other advanced functionalities;\n\n- *Building the Foundations of a Future-Ready AI Ecosystem in Reserve Bank (Utkarsh 2029):* The Reserve Bank will embark on development of an institution-grade AI platform, designed to serve as a scalable, interoperable and secure technological backbone for AI applications across the organisation. The platform will feature purpose-built large and small language models that are trained for the specialised needs of central-banking functions;\n\n- *Unified Workflow Portal:* Over the years, the Reserve Bank has ensured digital transformation through multiple web-facing and internal portals/applications to support its various functions. While these portals have enabled convenience and accessibility, they largely function in silos, resulting in fragmented user experience, duplication of data and processes, integration challenges and higher maintenance overheads. To address these challenges, consolidation of the portals/applications will be taken up through the development of a unified workflow portal that will standardise user experience, authentication, data integration and workflow capabilities; and\n\n- *Enhancing Trust in the Financial Sector through ‘fin.in’ Domain:* To further strengthen efforts in combating digital\n\n136",
+  "image_path": "data/pages/rbi-ar-2025-26-payments/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "f6a6f0b28d55a7805af14117f9b5c61f9fb52ec696b16835f8791ce19a5e57de",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 501,
+    "seconds": 46.19
+  }
+}

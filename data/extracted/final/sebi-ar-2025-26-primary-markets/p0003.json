@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 3,
+  "markdown_text": "Annual Report 2025-26\n\ncategories I (up to ₹10 crore) and II (₹10 crore to ₹250 crore) were merged into a single category for allocations up to ₹250 crore, which allows 2 to 15 allottees with a minimum investment of ₹5 crore per investor. For allocations exceeding ₹250 crore, a minimum of 5 and a maximum of 15 investors are permitted, with an additional 15 investors allowed for every extra ₹250 crore or part thereof, subject to the same ₹5 crore minimum allotment. Further, IRDAI-registered life insurance companies and PFRDA-registered pension funds have been included alongside domestic mutual funds in the reserved anchor portion, expanding the total anchor reservation to 40 per cent, with 33.33 per cent for mutual funds and 6.67 per cent for life insurance/pension funds.\n\nD. **Revamped framework for MPO and MPS norms:** The framework for minimum public offer and minimum public shareholding norms was revamped into a six-tier post-issue capital-based structure. This reform permitted large issuers to undertake smaller IPOs, thereby reducing the initial dilution burden requirements and providing extended, flexible timelines to meet the 25 per cent MPS threshold.\n\nE. **Rationalized related party transaction framework:** Related party transaction (RPT) framework was rationalized by replacing the flat ₹1,000 crore materiality threshold with a scale-based cap of up to ₹5,000 crore linked to a listed entity's annual consolidated turnover (and a ₹50 crore or 10 per cent limit for SMEs effective from April 1, 2025). The revised rules streamline subsidiary RPTs by requiring audit committee approval only if transactions exceed ₹1 crore and 10 per cent of the subsidiary's turnover, while simplifying disclosure mandates by exempting smaller transactions under ₹1 crore from detailed reporting. Additionally, the framework codifies shareholder omnibus approval validity periods directly into the regulations and clarifies that holding company strictly refers to a listed holding company.\n\nF. **Review of SSE framework:** To enhance the efficiency and reach of the Social Stock Exchange (SSE), following measures were implemented vide amendments to ICDR Regulations and LODR Regulations:\n\ni. Inclusion of additional legal structures, such as trusts registered under the Indian Registration Act, 1908, and alignment of eligible social activities with Schedule VII of the Companies Act.\n\nii. Disclosure requirements for not-for-profit organizations (NPOs) were bifurcated into separate financial and non-financial aspects, with distinct timelines.\n\niii. NPOs were permitted to self-report their annual impact reports for projects that were not funded through the SSE mechanism.\n\niv. To make individual investing more accessible, the minimum investment for Social Impact Funds was slashed from ₹2 lakh to ₹1,000, aligning it with the minimum application size for subscribing to zero coupon zero principal instruments.\n\nG. **Facilitating ease of doing business:** In order to facilitate ease of doing business, enhance retail participation and to streamline the listing process, SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, and SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018 were amended to bring in the following measures:\n\ni. The lock-in requirements for pre-issue capital held by non-promoters were amended to allow for pledged securities. Depositories are now mandated to mark such pledged shares as non-transferable for the lock-in duration, ensuring that any invocation or release of the pledge automatically maintains the lock-in for the remaining period.\n\n28",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0003.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "6ea657f0a59022796696f223ecde508388a3aed413989f1817a55d6a2c9f4693",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 725,
+    "seconds": 0.04
+  }
+}

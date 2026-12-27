@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 2,
+  "markdown_text": "Chapter 3 » Primary Markets\n\n## Box 3.1: Introduction of a Special Framework for Voluntary Delisting of PSUs\n\n### Overview of SEBI (Delisting of Equity Shares) Regulations\n\nUnder Delisting Regulations, delisting of a company is considered successful only if the post-offer shareholding of the promoter/promoter group along with the shares tendered/offered by public shareholders reaches at least 90 per cent of the company's issued capital. Additionally, Regulation 19A stipulates that the final exit price offered to shareholders cannot be lower than the stipulated floor price. While these safeguards protect investor interests, certain institutional challenges necessitated a more nuanced approach for PSUs.\n\n### The PSU Challenge: Valuation Disconnect\n\nIn certain PSUs with low public float, share prices often trade at levels that do not reflect the company's actual financial performance, net worth, or operations. Because these entities are government-backed, they are perceived as lower risk, leading to inflated market prices that far exceed their book value. Under the erstwhile framework, the floor price was determined using a 60-day volume-weighted average market price. For frequently traded PSUs, this methodology often resulted in an inflated floor price that did not reflect intrinsic value, thereby imposing a disproportionate budgetary burden on the Government.\n\n### Special Measures for PSU Delisting\n\nTo address these challenges and facilitate the ease of doing business, SEBI introduced a dedicated carve-out for eligible PSUs as below:\n\ni. **Eligibility Criteria:** PSUs (other than banks, NBFCs and insurance companies) in which aggregate shareholding of Government of India and/or any PSUs equals or exceeds 90 per cent of total issued shares.\n\nii. **Procedural Relaxations:** The requirement for a two-thirds majority approval in favour of the delisting from public shareholders is waived. Delisting will occur through a fixed price delisting process which shall be at least 15 per cent premium over the floor price.\n\niii. **Enhanced Floor Price Methodology:** The floor price under this route should be at least the highest of:\n\n- The volume-weighted average price paid or payable for acquisitions by the acquirer during the 52 weeks immediately preceding the reference date;\n- The highest price paid or payable for any acquisition by the acquirer during the 26 weeks immediately preceding the reference date;\n- The price determined by a joint valuation report from two independent registered valuers, taking into account various financial parameters as on reference date.\n\niv. **Post-Delisting Voluntary Strike-Off:** If an eligible PSU undergoes a voluntary strike-off within 30 days from the expiry of the one-year period subsequent to delisting:\n\n- Any amount due to the public shareholders who did not tender their shares during the period of one year from the date of delisting shall be transferred to an appropriate account of designated stock exchange. The amount would be held for a period of seven years during which investors can claim their dues from the exchange.\n- After seven years, the remaining amount, if any, shall be transferred to the IEPF for entities established under Companies Act, 2013 or SEBI's IPEF. For any claims to be made subsequent to such transfer, the investors can approach the designated stock exchange, which will be reimbursed by IEPF or IPEF as applicable.\n\nshares from converted CCS. Further, founders who transitioned into official promoter roles were legally permitted to retain their existing ESOPs and share-based benefits, provided those options were granted at least one year before filing the draft red herring prospectus, removing the previous requirement to liquidate them.\n\nC. **Reforms on anchor investor allocation framework in IPOs:** Anchor investor allocations were modified to enhance the participation of long-term institutional investors in IPOs,\n\n27",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0002.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e19ba94e8a8652faaa32c37cfd9da56edebc92faa64196e19ddbcb07fef4166f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 769,
+    "seconds": 0.04
+  }
+}

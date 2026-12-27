@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 16,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\n| Shares of the company held by holding/ultimate | As at 31.03.2026 | | As at 31.03.2025 | |\n|---|---|---|---|---|\n| Name of the Company | Number of Shares | % of holding | Number of Shares | % of holding |\n| National Stock Exchange of India Limited | 10,00,000 | 100% | 10,00,000 | 100% |\n\n| Details of Shareholders holding more than 5% share in the Company | As at 31.03.2026 | | As at 31.03.2025 | |\n|---|---|---|---|---|\n| Name of the Shareholder | Number of Shares | % of holding | Number of Shares | % of holding |\n| National Stock Exchange of India Limited | 10,00,000 | 100% | 10,00,000 | 100% |\n\n| Details of Shareholding of Promoters | As at 31.03.2026 | | As at 31.03.2025 | |\n|---|---|---|---|---|\n| Name of the Promoters | Number of Shares | % of holding | Number of Shares | % of holding |\n| National Stock Exchange of India Limited | 10,00,000 | 100% | 10,00,000 | 100% |\n| Total | 10,00,000 | 100% | 10,00,000 | 100% |\n\n11 Other equity\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Opening balance | (669.26) | - |\n| Profit/(Loss) for the period | 151.60 | (652.60) |\n| Other comprehensive income | (22.47) | (16.67) |\n| Closing Balance | (540.14) | (669.26) |\n\n12 Borrowings\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Loan from holding company | 804.78 | 183.06 |\n| Total | 804.78 | 183.06 |\n\n13 Other financial liabilities (Current)\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Payable - related party | 427.95 | 167.84 |\n| Other liabilities | 0.00 | - |\n| Total | 427.95 | 167.84 |\n\n14 Provisions (Non Current)\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Provision for gratuity | 164.96 | 129.22 |\n| Provision for variable pay and other allowances | 29.22 | 29.22 |\n| Total | 194.18 | 158.44 |\n\n15 Provisions (Current)\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| Provision for gratuity | 17.83 | 16.08 |\n| Provision for variable pay and other allowances | 52.02 | 111.28 |\n| Provision for leave encashment | 37.03 | 88.94 |\n| Provision for expenses | 10.84 | 52.46 |\n| Total | 117.73 | 268.76 |",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0016.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "17641c3019f6f870bf300d6828807e67b19c9ae8ba7252f4bc9bba2f53962874",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 801,
+    "seconds": 0.05
+  }
+}

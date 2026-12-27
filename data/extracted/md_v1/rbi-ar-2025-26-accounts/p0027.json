@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 27,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\nc. *Sundries*\n\nThis includes expenses incurred on handling charges, turnover commission paid to banks for Relief/ Savings Bonds subscriptions/ repayments and commission paid on Securities Borrowing and Lending Arrangement (SBLA), etc. The commission paid under this head increased from ₹6.47 crore in the year 2024-25 to ₹11.18 crore in the year 2025-26.\n\nd. *Fees paid to the External Asset Managers, Custodians, Brokers, etc.*\n\nExpenditure under the head increased from ₹115.55 crore in the year 2024-25 to ₹176.72 crore in the year 2025-26.\n\niv) *Printing of Notes*\n\nThe expenditure incurred on note printing during the year 2025-26 was ₹4,875.20 crore as against ₹6,372.82 crore during the previous year due to reduced indent of bank notes for the year 2025-26.\n\nv) *Provisions*\n\nThe ECF requires Contingent Risk Buffer (CRB) to be maintained in the range of 4.5 per cent to 7.5 per cent of the size of the balance sheet. The Central Board approved that CRB may be maintained at 6.5 per cent of the size of the balance sheet of the Reserve Bank for the year 2025-26. Accordingly, a provision of ₹1,09,379.64 crore was made and transferred to CF during the year (Table XII.2).\n\nvi) *Others*\n\nOther expenses comprise expenditure on remittance of currency, printing and stationery, audit fees and related expenses, miscellaneous expenses, etc., which increased by 108.8 per cent from ₹5,660.79 crore in the year 2024-25 to ₹11,817.78 crore in the year 2025-26.\n\n## Contingent Liabilities\n\nXII.19 Total contingent liabilities of the Reserve Bank amounted to ₹1,159.19 crore, the main component of it being partly paid shares of Bank for International Settlements (BIS), denominated in SDR, held by the Reserve Bank. The uncalled liability on these shares was ₹1,148.95 crore as on March 31, 2026. The balances are callable at three months' notice by a decision of the BIS Board of Directors.\n\n## Prior Period Transactions\n\nXII.20 For the purpose of disclosure, prior period transactions of ₹1 lakh and above only have been considered. The prior period transactions under expenditure and income amounted to ₹460.44 crore and ₹0.19 crore, respectively.\n\n## Payment to Micro and Small Enterprises under the Micro, Small & Medium Enterprises Development Act, 2006\n\nXII.21 The following table sets forth the cases of delayed payments of the principal amount or interest due thereon to Micro and Small Enterprises:\n\n## Previous Year's Figures\n\nXII.22 Figures for the previous year have been rearranged, wherever necessary to make them comparable with the current year.\n\n196",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0027.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d55dd3592aae44d6a66a4056913b6c9663e4f4bb70a6ae5cd6fb066e3b260fd6",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 636,
+    "seconds": 57.2
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 13,
+  "markdown_text": "Annual Report 2025-26\n\n# Box 3.4: Expansion of the Sustainable Finance Ecosystem- Framework for ESG Debt Securities\n\n## Overview\n\nSEBI has introduced a comprehensive operational framework for Environment, Social, and Governance (ESG) Debt Securities. The Government's focus on enhancing capital availability for climate adaptation and mitigation directly complements SEBI's efforts to broaden the sustainable finance landscape. While the regulatory landscape for green debt securities was already established, this new framework expands the sustainable finance frontier to include social, sustainability, and sustainability-linked bonds, providing corporate issuers a structured and transparent pathway to mobilize capital for both social impact and environmental resilience.\n\n## Scope and Taxonomy of ESG Instruments\n\nThe framework defines three primary categories of ESG debt securities (excluding green debt securities) which are listed or proposed to be listed on a recognized stock exchange. The definitions of these bonds as per SEBI NCS Regulations and SEBI LODR regulations are given below:\n\ni. **Social bonds:** Securities raised for social projects aiming to mitigate specific social issues or achieve positive outcomes for target populations. Eligible projects include affordable housing, clean drinking water, healthcare, education, and employment generation.\n\nii. **Sustainability bonds:** Securities where proceeds are utilized for a combination of eligible green and social projects.\n\niii. **Sustainability-linked bonds:** Securities with financial or structural characteristics linked to predefined sustainability objectives, measured through key performance indicators (KPIs) and sustainability performance targets.\n\n## Disclosure Requirements\n\nTo ensure transparency and market integrity, issuers are required to adhere to following stringent disclosure standards:\n\ni. **Initial disclosures:** Offer documents must detail social/sustainability objectives, project selection processes, tracking procedures for funds, and perceived social or achievement risks.\n\nii. **Continuous disclosures:** Annual reports must include the utilization of proceeds (verified by an external auditor), the performance of selected KPIs and the qualitative/quantitative impact of the projects.\n\niii. **Impact reporting:** Issuers of social bonds must report social impacts on a project-by-project basis, following recognized standards or taxonomies.\n\n## Independent review and oversight\n\ni. **Mandatory external review:** Issuers have to appoint an independent third-party reviewer or certifier to verify alignment with recognized international or Indian standards.\n\nii. **Eligible entities:** Reviewers are independent of the issuer's management and possess ESG expertise. SEB registered ERPs are also eligible for this role.\n\niii. **Review scope:** The reviewers are required to assess the relevance and reliability of KPIs, the ambition level of sustainability targets, and the credibility of the strategy to achieve them.\n\n## Mitigating \"Purpose-Washing\"\n\nTo prevent misleading claims and ensure market credibility, the framework mandates:\n\ni. Issuers to continuously monitor operations to ensure they reduce the adverse social/sustainable impacts as mentioned in the offer documents.\n\nii. Funds should only be used for the specific social or sustainability categories defined in the framework.\n\niii. If an issuer fails to meet these standards, they have to inform investors and, if required, by a majority of debenture holders, they have to undertake early redemption of the securities.\n\niv. Issuers are prohibited from using misleading labels, hiding negative trade-offs, or cherry-picking data from research to highlight social practices/sustainable practices better than they are.\n\nv. Issuers to maintain the highest standards associated with their bond labels while adhering to their assigned credit ratings.\n\nvi. The issuers to quantify negative externalities associated with the use of funds.\n\nvii. Issuers should not make untrue statements about being certified by a third party if they are not.\n\n38",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0013.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d8f91908bbc03f272e0a1ef589a3ca7c04d78a985a8819b0c5a2b230b577e043",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 735,
+    "seconds": 65.69
+  }
+}

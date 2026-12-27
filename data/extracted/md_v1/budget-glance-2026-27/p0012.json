@@ -1,0 +1,24 @@
+{
+  "doc_id": "budget-glance-2026-27",
+  "page_num": 12,
+  "markdown_text": "8\n\n# भारत सरकार का व्यय\n## Expenditure of Government of India\n\n(₹ करोड़) (In ₹ crore)\n\n| | | 2024-2025<br>वास्तविक<br>Actuals | 2025-2026<br>बजट<br>अनुमान<br>Budget<br>Estimates | 2025-2026<br>संशोधित<br>अनुमान<br>Revised<br>Estimates | 2026-2027<br>बजट<br>अनुमान<br>Budget<br>Estimates |\n|---|---|---|---|---|---|\n| क. केंद्र का व्यय | A. Centre's Expenditure | | | | |\n| I स्थापना व्यय | I Establishment Expenditure | 829423 | 868096 | 782701 | 824114 |\n| II केंद्रीय क्षेत्र की योजनाएं/परियोजनाएं | II Central Sector Schemes/Projects | 1494392 | 1621899 | 1637156 | 1771928 |\n| III केंद्रीय क्षेत्र का अन्य व्यय | III Other Central Sector Expenditure | 1420966 | 1526008 | 1699445 | 1761387 |\n| जिसमें से ब्याज भुगतान | of which Interest Payments | 1115575 | 1276338 | 1274338 | 1403972 |\n| ख. अंतरण | B. Transfers | | | | |\n| IV केंद्रीय प्रायोजित योजनाएं | IV Centrally Sponsored Schemes | 402368 | 541850 | 420078 | 548798 |\n| V वित्त आयोग के अनुदान | V Finance Commission Grants | 120858 | 132767 | 152953 | 129397 |\n| VI अन्य अनुदान/ऋण/अंतरण | VI Other Grants/Loans/Transfers | 384860 | 374725 | 272510 | 311691 |\n| कुल जोड़ | Grand Total | 4652867 | 5065345 | 4964842 | 5347315 |\n\n# सरकार का प्रभावी पूंजीगत व्यय\n## Effective Capital Expenditure of Government\n\n(₹ करोड़) (In ₹ crore)\n\n| | | 2024-2025<br>वास्तविक<br>Actuals | 2025-2026<br>बजट<br>अनुमान<br>Budget<br>Estimates | 2025-2026<br>संशोधित<br>अनुमान<br>Revised<br>Estimates | 2026-2027<br>बजट<br>अनुमान<br>Budget<br>Estimates |\n|---|---|---|---|---|---|\n| पूंजीगत व्यय | Capital Expenditure | 1051953 | 1121090 | 1095755 | 1221821 |\n| | | 272656 | 427192 | 308151 | 492702 |\n| पूंजीगत आस्तियों के सृजन हेतु सहायता अनुदान | Grants in Aid for creation of capital assets ¹ | | | | |\n| जोड़ | Total | 1324609 | 1548282 | 1403906 | 1714523 |\n\n¹ पूंजीगत आस्तियों के सृजन के अनुदान के उपबंधों में मांग आधारित/पात्रता आधारित मनरेगा के अंतर्गत आबंटन शामिल है, जो मांग के आधार पर भिन्न हो सकता है।\n¹ Provisions of Grants for creations of capital assets also includes allocations under demand driven/entitlement-based scheme MGNREGS, which would vary based on demand.",
+  "image_path": "data/pages/budget-glance-2026-27/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "91a477eae41b36d9bd0ec84441df8e8660afd66206a03e4278201dd9945f46e3",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1174,
+    "seconds": 104.96
+  }
+}

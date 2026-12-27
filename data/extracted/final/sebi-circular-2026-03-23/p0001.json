@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-circular-2026-03-23",
+  "page_num": 1,
+  "markdown_text": "# SEBI भारतीय प्रतिभूति और विनिमय बोर्ड\n## Securities and Exchange Board of India\n\n### CIRCULAR\n\nHO/38/11/(1)2026-MIRSD-POD/I/7656/2026 March 23, 2026\n\nTo,\nAll recognized Stock Exchanges\nAll Depositories\n\nMadam / Sir,\n\n**Sub: Ease of doing business measures – Relaxations in certain reporting requirements for certain Stock Brokers and doing away with the requirement of reporting of demat account**\n\n1. SEBI has specified provisions pertaining to enhanced supervision of Stock Brokers (\"brokers\")/Depository Participants (\"DPs\") under para 15 of Master Circular for Stock Brokers dated June 17, 2025 (hereinafter mentioned as \"Master Circular\").\n2. In terms of para 15.3 of Master Circular, all demat accounts maintained by brokers should be appropriately tagged. However, the said requirement is not applicable for the demat accounts which are used exclusively for banking activities by brokers which are also banks.\n3. Further, as per para 15.4 of Master Circular, brokers are required to inform Stock Exchanges of their existing and new bank accounts. However, broker which is also bank may be required to report to Stock Exchange only those bank accounts that are used for their stock broking activities. Further, brokers are required to inform Stock Exchange of existing and new demat accounts.\n4. In this regard, representation has been received from exchanges to relax the reporting requirement of demat account for brokers and to align the reporting framework of brokers which are primary dealers with the exemptions provided to brokers which are banks. In view of the same and to enhance regulatory efficiency\n\nPage 1 of 4",
+  "image_path": "data/pages/sebi-circular-2026-03-23/p0001.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "b213336ec2c54ef18ac4f38d58fdc1edff118f625319362aef382943ca17789f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 382,
+    "seconds": 0.05
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 14,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\ncontributed each year to the Fund. The balance in the Fund is ₹35 crore as on March 31, 2026.\n\nb) *National Housing Credit (Long Term Operations) Fund*\n\nThis Fund was set up in January 1989, in terms of Section 46D of the RBI Act, 1934 for extending financial accommodation to the National Housing Bank (NHB). The initial corpus of ₹50 crore has been enhanced by subsequent annual contributions by the Reserve Bank. Since 1992-93, ₹1 crore is being contributed each year to the Fund. The balance in the Fund is ₹209 crore as on March 31, 2026.\n\n*Note: Contribution to other Funds*\n\nTwo other Funds constituted in terms of Section 46A of the RBI Act, 1934, viz., National Rural Credit (Long Term Operations) Fund and National Rural Credit (Stabilisation) Fund are maintained by the National Bank for Agriculture and Rural Development (NABARD) for which, ₹1 crore each is transferred to NABARD every year.\n\n## XII.4.4 Deposits\n\nThese represent balances maintained with the Reserve Bank by banks, the Central and State Governments, All India Financial Institutions such as, Export Import Bank (EXIM Bank), NABARD, etc., Foreign Central Banks, International Financial Institutions, balances in Administrators of RBI Employee Provident Fund, DEA Fund, amount outstanding against Reverse Repo, SDF, MAF, PIDF, etc. Total deposits increased by 11.6 per cent from ₹17,17,404.03 crore as on March 31, 2025, to ₹19,16,692.11 crore as on March 31, 2026.\n\na. *Deposits-Government*\n\nThe Reserve Bank acts as the banker to the Central Government in terms of Sections 20 and 21, and as banker to State Governments by mutual agreement in terms of Section 21A of the RBI Act, 1934. Accordingly, the Central and State Governments maintain deposits with the Reserve Bank. The balances held by the Central and State Governments were ₹5,000.48 crore and ₹43.41 crore, respectively, as on March 31, 2026, as compared to ₹5,000.85 crore and ₹42.48 crore, respectively, as on March 31, 2025.\n\nb. *Deposits-Banks*\n\nBanks maintain balances with the Reserve Bank as Cash Reserve Ratio (CRR) and for meeting payment and settlement obligations. Deposits-banks declined by 18.3 per cent from ₹9,91,488.49 crore as on March 31, 2025 to ₹8,10,124.48 crore as on March 31, 2026, mainly on account of CRR reduction from 4 per cent to 3 per cent of Net Demand and Time Liabilities during the year.\n\nc. *Deposits-Financial Institutions Outside India*\n\nThe balance under the head increased by 46.3 per cent from ₹1,12,672.02 crore as on March 31, 2025 to ₹1,64,785.85 crore as on March 31, 2026, reflecting the outstanding repo transactions.\n\nd. *Deposits-Others*\n\n'Deposits-Others' consist of balances of Administrators of RBI Employee Provident Fund, DEA Fund, Foreign Central Banks, Indian and International Financial Institutions, MAF, PIDF, amount outstanding under Reverse Repo, SDF, etc. 'Deposits-Others' increased by 54 per cent from ₹6,08,200.19 crore as on March 31, 2025 to ₹9,36,737.89\n\n183",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0014.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "6918f9d6e3ec9a5c347c47ce7c55e67c98b5ff6f0a98b2f09fe6348c7345e495",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 787,
+    "seconds": 0.05
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 28,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n(₹ crore)\n\n| Particulars | 2024-25 Principal | 2024-25 Interest | 2025-26 Principal | 2025-26 Interest |\n|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 |\n| i. the principal amount and the interest due thereon remaining unpaid to any supplier as at March 31; | - | - | - | - |\n| ii. the amount of interest paid by the buyer in terms of Section 16, along with the amount of the payment made to the supplier beyond the appointed day during the accounting year; | 0.0057 | 0.0004 | 1.61 | 0.01 |\n| iii. the amount of interest due and payable for the period of delay in making payment (which have been paid but beyond the appointed day during the year) but without adding the interest specified under the Act; | - | - | - | - |\n| iv. the amount of interest accrued and remaining unpaid at the end of the accounting year; | - | - | - | - |\n| v. the amount of further interest remaining due and payable even in the succeeding years, until such date when the interest dues as above are actually paid to the small enterprise, for the purpose of disallowance as a deductible expenditure under Section 23. | NA | NA | NA | NA |\n\n-: Nil. NA: Not Applicable.\n\n## Auditors\n\nXII.23 The Statutory Auditors of the Reserve Bank are appointed by the Central Government in terms of Section 50 of the RBI Act, 1934. The accounts of the Reserve Bank for the year 2025-26 were audited by M/s Sorab S. Engineer & Co., Mumbai and M/s Kalyaniwalla & Mistry LLP, Mumbai, as the Statutory Central Auditors and M/s Lodha & Co. LLP, Kolkata, M/s S. Viswanathan LLP, Chennai and M/s Walker Chandiok & Co. LLP, New Delhi as the Statutory Branch Auditors.\n\n197",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0028.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "70780b7c2d6c04316f6cf98b6866b0116b16be5d2239f0660a8667d51318dae7",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 456,
+    "seconds": 42.38
+  }
+}

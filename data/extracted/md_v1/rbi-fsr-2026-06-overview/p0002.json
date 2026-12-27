@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-fsr-2026-06-overview",
+  "page_num": 2,
+  "markdown_text": "Overview\n\nindicate that the sector remains well-positioned to absorb potential shocks, with aggregate capital ratios projected to remain comfortably above regulatory thresholds even under adverse conditions.\n\nThe primary (urban) co-operative banks (UCBs) continued to strengthen their balance sheet position through improved asset quality and adequate capitalisation, even as profitability moderated. Stress test results suggest that the sector remained resilient at the aggregate level, notwithstanding some bank-specific vulnerabilities under severe shocks.\n\nNon-banking financial companies (NBFCs) remained financially sound, supported by strong capitalisation, healthy profitability, and improving asset quality. Stress test results indicate that the sector's aggregate capital position would remain comfortably above regulatory requirements even under adverse scenarios, although a few entities could face pressure under severe stress conditions. Stress tests of mutual funds and clearing corporations also confirmed their resilience, while the insurance sector remained healthy. However, increasing interconnectedness across entities and sectors, while indicative of deeper financial integration, could act as an additional channel for shock transmission and therefore merits close surveillance.\n\n## Regulatory Initiatives in the Financial Sector\n\nGlobal regulatory priorities in 2026 have focused on implementation effectiveness of existing regulations and resilience-building. In the banking sector, policy efforts have concentrated on strengthening Basel III implementation, operational risk management, and resolution readiness, alongside efforts to simplify supervisory requirements. In the NBFI sector, policymakers have increasingly targeted structural vulnerabilities stemming from leverage, interconnectedness, repo market dynamics, and the rapid growth of private credit. Concurrently, international standard-setting bodies have also advanced work on digital assets, climate finance, and artificial intelligence.\n\nDomestic regulatory efforts have focused on measures to promote ease of doing business, enhance customer protection, advance financial inclusion, enhance flow of credit, strengthen UCBs, and deepen financial markets. Alongside, authorities are strengthening their supervisory toolkit through off-site surveillance, vulnerability assessments, early warning indicators, thematic reviews, and micro-data analytics. Collectively, through calibrated and adaptive regulation and risk-based and forward-looking assessment of supervised entities, authorities aim to enhance the resilience of the financial system.\n\n2",
+  "image_path": "data/pages/rbi-fsr-2026-06-overview/p0002.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "378e014d378a33f30b2a036ca66028b3d2d8552e6edd780a0830d968dfb438fa",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 414,
+    "seconds": 38.85
+  }
+}

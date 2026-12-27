@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-03",
+  "page_num": 7,
+  "markdown_text": "March 26\nSEBI BULLETIN\n2025-26\n\n## Chart 2: Movement of Sensex & Nifty 50\n\n| Sensex | Nifty |\n|---|---|\n| 100 | 100 |\n| 104 | 104 |\n| 108 | 108 |\n| 112 | 112 |\n| 116 | 116 |\n| 108 | 108 |\n| 112 | 112 |\n| 116 | 116 |\n| 120 | 120 |\n\nSource: BSE and NSE\n\n## Chart 3: Trends in ADT in Equity Cash Segment (₹crore)\n\n| ADT (NSE & BSE) |\n|---|\n| 80,000 |\n| 96,000 |\n| 1,04,000 |\n| 1,04,000 |\n| 1,20,000 |\n| 1,20,000 |\n| 1,04,000 |\n| 1,04,000 |\n| 1,04,000 |\n| 1,04,000 |\n| 1,12,000 |\n| 1,04,000 |\n| 1,28,000 |\n| 1,20,000 |\n\nSource: BSE and NSE\n\n## Table 2: Trends of BSE and NSE Sectoral Indices during February 2026 (per cent)\n\n| Sectoral Indices | Monthly Return | Annualized Volatility |\n|---|---|---|\n| NIFTY Consumer Durables | 9.3 | 20.1 |\n| BSE Power | 9.0 | 24.8 |\n| NIFTY PSU Bank | 8.9 | 28.2 |\n| BSE Utilities | 7.4 | 25.5 |\n| NIFTY Healthcare | 7.0 | 15.8 |\n| BSE Industrials | 5.9 | 20.5 |\n| NIFTY Pharma | 5.7 | 16.0 |\n| BSE Capital Goods | 5.7 | 22.1 |\n| NIFTY Auto | 5.3 | 21.0 |\n| NIFTY Oil & Gas | 4.0 | 18.7 |\n| NIFTY Metal | 3.5 | 27.4 |\n| BSE Energy | 3.0 | 19.2 |\n| NIFTY Media | 2.2 | 22.4 |\n| NIFTY Financial Services | 2.0 | 17.5 |\n| NIFTY Bank | 1.5 | 14.5 |\n| BSE Commodities | 1.1 | 21.8 |\n| NIFTY FMCG | -0.1 | 17.7 |\n| NIFTY Realty | -0.3 | 28.5 |\n| NIFTY IT | -19.5 | 32.8 |\n\nSource: NSE & BSE\n\n7",
+  "image_path": "data/pages/sebi-bulletin-2026-03/p0007.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "strips",
+    "coverage": 1.0,
+    "image_sha256": "2f4776e884a5b21477508d8b3dc47777da674b4715cb80c6e60ae49048b043ea",
+    "max_new_tokens": 8192,
+    "input_tokens": 6279,
+    "output_tokens": 645,
+    "seconds": 62.31
+  }
+}

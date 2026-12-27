@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 13,
+  "markdown_text": "ANNUAL REPORT 2025-26\n\nii. Impairment of buildings: For assessment of impairment, buildings are classified into two categories, as under:\n\n- Buildings which are in use but have been identified for demolition in future or will be discarded in future: The value in use of such buildings is the aggregate of depreciation for the future period up to the date it is expected to be discarded/ demolished. The difference between the book value and aggregate of depreciation so arrived at, is charged as depreciation.\n- Buildings which have been discarded/vacated: These buildings are shown at realisable value (net selling price if the asset is likely to be sold in future) or scrap value less demolition cost (if it is to be demolished). If the resultant amount is negative, then the carrying value of such buildings is shown at ₹1. The difference between book value and realisable value (net selling price)/ scrap value less demolition cost is charged as depreciation.\n\n## 2.8 Employee Benefits\n\na) The Reserve Bank contributes monthly at a determined rate to Provident Fund for eligible employees and these contributions are charged to income in year to which it relates.\nb) Other liability on account of long-term employee benefits is provided based on an actuarial valuation under 'Projected Unit Credit' method.\n\n## NOTES TO ACCOUNTS\n\n## XII.4 LIABILITIES OF THE RESERVE BANK\n\n### XII.4.1 Capital\n\nThe Reserve Bank was constituted as a private shareholders' bank in 1935 with an initial paid-up capital of ₹5 crore. The Reserve Bank was nationalised with effect from January 1, 1949 and its entire ownership remains vested with the Government of India. The paid-up capital continues to be ₹5 crore.\n\n### XII.4.2 Reserve Fund\n\nThe original Reserve Fund of ₹5 crore was created in terms of Section 46 of the RBI Act, 1934 as contribution from the Central Government for currency liability of the sovereign government taken over by the Reserve Bank. Thereafter, an amount of ₹6,495 crore was credited to this fund out of gains on periodic revaluation of gold up to October 1990, taking it to ₹6,500 crore. The fund has since been static as unrealised gain/ loss on account of valuation of gold and foreign currency is being booked in Currency and Gold Revaluation Account (CGRA) under the head 'Revaluation Accounts'.\n\n### XII.4.3 Other Reserves\n\nThis includes National Industrial Credit (Long Term Operations) Fund and National Housing Credit (Long Term Operations) Fund.\n\na) National Industrial Credit (Long Term Operations) Fund\n\nThis Fund was created in July 1964, in terms of Section 46C of the RBI Act, 1934 with an initial corpus of ₹10 crore. Reserve Bank made annual contributions to the Fund for financial assistance to eligible financial institutions. Since 1992-93, ₹1 crore is being\n\n182",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0013.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "9965ab174d265e5f9720154ffd4d5781ae5e699eb59a2cc86802f5480a316f2f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 599,
+    "seconds": 0.04
+  }
+}

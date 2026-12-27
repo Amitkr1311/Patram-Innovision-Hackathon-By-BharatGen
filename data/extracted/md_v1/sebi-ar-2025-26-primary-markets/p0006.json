@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 6,
+  "markdown_text": "Chapter 3 » Primary Markets\n\nthe market, 504 were from private sector while only two belonged to the public sector. Consequently, private sector accounted for 98.8 percent of the total resources mobilized during the year.\n\nii. **Size-wise resource mobilisation:** During 2025-26, capital raised was concentrated in large-scale offerings. A total of 78 issues, each exceeding ₹500 crore in size, mobilized ₹2,01,619 crore, representing 85.8 percent of the total resources raised during the period (Table 3.2).\n\niii. **Industry-wise Resource Mobilisation:** From an industrial perspective, the 'Financial Services' category led resource mobilization in 2025-26, accounting for 28.6 percent of the total capital raised. This was followed by 'Metals & Mining' at 12.0 percent and 'Consumer Services' at 11.3 percent (Table 3.3).\n\niv. **Resource mobilisation on SME Platform:** The SME platform maintained its upward trajectory during 2025-26, seeing growth in both the number of listings and the total capital raised. A total of 257 companies were listed on the platform, mobilizing ₹11,587 crore - an increase of 18.1 percent\n\nChart 3.3: Resource Mobilisation through SME IPOs\n\n| | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|---|---|\n| Amount (in ₹ crore) | 70 | 125 | 196 | 241 | 257 |\n| No. of issues (RHS) | 70 | 125 | 196 | 241 | 257 |\n\nSource: BSE and NSE\n\nover the amount raised in 2024-25 (Chart 3.3). The average issue size grew to ₹45.1 crore, up from ₹40.7 crore in the previous year.\n\nDuring 2025-26, out of 257 issues listed on the SME platform, three issues were of issue size '₹5 crore or more but less than ₹10 crore', 197 issues were of issue size '₹10 crore or more but less than ₹25 crore' and 57 issues were of issue size '₹25 crore or more' (Chart 3.4).\n\nB. **Resource mobilisation through QIP:** QIP is an alternative mechanism for the listed companies to raise funds from qualified institutional\n\nTable 3.2: Size-wise Resource Mobilisation\n\n| Issue Size | 2024-25 No. | 2024-25 Amount (₹ crore) | 2025-26 No. | 2025-26 Amount (₹ crore) | Percentage Share in Total Amount 2024-25 | Percentage Share in Total Amount 2025-26 |\n|---|---|---|---|---|---|---|\n| < ₹ 5 crore | 9 | 30 | 2 | 8 | 0.0 | 0.0 |\n| ≥ ₹ 5 crore & < ₹ 10 crore | 28 | 207 | 15 | 113 | 0.1 | 0.0 |\n| ≥ ₹ 10 crore & < ₹ 50 crore | 256 | 8,098 | 251 | 7,860 | 3.9 | 3.3 |\n| ≥ ₹ 50 crore & < ₹ 100 crore | 54 | 3,694 | 86 | 6,199 | 1.8 | 2.6 |\n| ≥ ₹ 100 crore & < ₹ 500 crore | 55 | 12,182 | 74 | 19,074 | 5.8 | 8.1 |\n| ≥ ₹ 500 crore | 62 | 1,85,979 | 78 | 2,01,619 | 88.5 | 85.8 |\n| Total | 464 | 2,10,190 | 506 | 2,34,872 | 100 | 100 |\n\nNote: The data includes both public and rights issues.\nSource: BSE and NSE\n\n31",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0006.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "086838c04fc03328445354f443240d4215c9a8cc1275b22308cd44db59640a7a",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 888,
+    "seconds": 79.63
+  }
+}

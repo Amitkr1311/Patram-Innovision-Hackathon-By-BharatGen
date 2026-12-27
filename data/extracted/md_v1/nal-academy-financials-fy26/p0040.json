@@ -1,0 +1,24 @@
+{
+  "doc_id": "nal-academy-financials-fy26",
+  "page_num": 40,
+  "markdown_text": "b) Other equity\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | (Rs. in Lakhs) | (Rs. in Lakhs) |\n| Surplus / (Deficit) in the Statement of Profit and Loss | | |\n| Balance at the beginning of the year | (4,937.20) | (3,300.64) |\n| Profit / (Loss) for the year | 310.25 | (1,631.43) |\n| Other comprehensive income | 9.26 | (5.13) |\n| Total reserves and surplus | (4,617.69) | (4,937.20) |\n| Equity Component of compound Financial instruments | | |\n| Balance at the beginning of the year | 2,639.05 | - |\n| 7% CCPS issued during the year | - | 2,639.05 |\n| Total Closing Balance | 2,639.05 | 2,639.05 |\n| Total Other Equity | (1,978.64) | (2,298.15) |\n\n(i) Retained Earnings\nRetained earnings are the profits that the company has earned till date, less dividends or other distributions paid to shareholders.\n\n17 Borrowings\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | (Rs. in Lakhs) | (Rs. in Lakhs) |\n| A 7% Cumulative Optionally Convertible Redeemable Preference Shares | 19,920.00 | 19,920.00 |\n| 19,92,00,000 (Previous year : 19,92,00,000) Shares of Rs 10 each, fully paid | | |\n| Total | 19,920.00 | 19,920.00 |\n\nTerms and conditions for issue of Preference shares\nRate of Dividend : 7% p.a. (on the face value) which will remain fixed over the tenure of the OCRPS\nCumulative: The OCRPS will carry Cumulative Dividend Right\nPriority with Respect to payment of dividend or repayment of capital : The OCRPS will carry a preferential right vis-a-vis equity shares of the Company with respect to the payment of dividend and repayment of capital.\nTenure & conversion / Redemptions Terms\nConversion: OCRPS shall be optionally convertible into equity shares\nVoting rights : OCRPS shall carry voting rights as per the provisions of Section 47(2) of the Companies Act 2013\nRedemption: OCRPS shall be redeemable at par upon maturity or redeemed early at the option of the Company at 8 years from the date of allotment as mentioned in note no. 16(a) above.\nTenure & conversion / Redemptions Terms\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | (Rs. in Lakhs) | (Rs. in Lakhs) |\n| Borrowings | | |\n| Non-Current | | |\n| B 7% Compulsorily Convertible Preference Shares | 1,218.82 | 1,364.30 |\n| 4,21,20,000 (Previous year: 4,21,20,000) Shares of Rs 10 each, fully paid | | |\n| Total | 1,218.82 | 1,364.30 |\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | (Rs. in Lakhs) | (Rs. in Lakhs) |\n| Current | | |\n| 7% Compulsorily Convertible Preference Shares | 294.84 | 294.84 |\n| 4,21,20,000 (Previous year: 4,21,20,000) Shares of Rs 10 each, fully paid | | |\n| Total | 294.84 | 294.84 |\n\nTerms and conditions for issue of Preference shares\nRate of Dividend : CCPS will Carry a coupon rate of 7% P.A.\nCumulative: Holders of CCPS Shall be paid Dividend on Cumulative Dividend basis.\nPriority with Respect to payment of dividend or repayment of capital : The CCPS will carry a preferential right vis-a-vis equity shares of the Company with respect to the payment of dividend and repayment of capital.\nTenure & conversion Terms\nConversion: CCPS shall be compulsorily convertible into equity shares.\nVoting rights : CCPS shall carry voting rights as per the provisions of Section 47(2) of the Companies Act 2013.\nRedemption: CCPS shall be redeemable at par upon maturity or redeemed early at the option of the Company at 8 years from the date of allotment as mentioned in note no. 16(a) above.\nCCPS shall be non-participating in surplus fund and shall be non-participating in surplus assets and profits which may remains after the entire capital has been repaid on winding of the company.\n\n18 Provisions\n\n| | As at 31.03.2026 | As at 31.03.2025 |\n|---|---|---|\n| | (Rs. in Lakhs) | (Rs. in Lakhs) |\n| Employee benefits obligation | | |\n| Long-term | | |\n| Provision for gratuity | - | 117.18 |\n| Total | - | 117.18 |",
+  "image_path": "data/pages/nal-academy-financials-fy26/p0040.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "3c63b5399832bf094767c42d87ccccb4988d639059c284f122f7814385a2e3f0",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 1175,
+    "seconds": 104.39
+  }
+}

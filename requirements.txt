@@ -1,0 +1,11 @@
+pymupdf==1.28.2  # pinned so page images are identical everywhere
+pillow
+jsonschema
+requests
+numpy
+rank-bm25
+sentence-transformers>=5.1  # 5.x is installed next to the older transformers that Patram needs
+fastapi
+uvicorn
+httpx  # lets the tests call the API
+pytest

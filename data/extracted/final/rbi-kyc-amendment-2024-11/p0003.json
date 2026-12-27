@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-kyc-amendment-2024-11",
+  "page_num": 3,
+  "markdown_text": "*Annex to the circular no. DOR.AML.REC.49/14.01.001/2024-25 dated November 06, 2024 on amendment to the Master Direction on Know Your Customer (KYC)*\n\nan existing customer, the RE shall retrieve the updated KYC records from CKYCR and update the KYC record maintained by the RE.\n\nParagraph 56(j) of the Master Direction is amended to read as follows:\n\nFor the purpose of establishing an account-based relationship, updation/ periodic updation or for verification of identity of a customer, the RE shall seek the KYC Identifier from the customer or retrieve the KYC Identifier, if available, from the CKYCR and proceed to obtain KYC records online by using such KYC Identifier and shall not require a customer to submit the same KYC records or information or any other additional identification documents or details, unless–\n\n(i) there is a change in the information of the customer as existing in the records of CKYCR; or\n(ii) the KYC record or information retrieved is incomplete or is not as per the current applicable KYC norms; or\n(iii) the validity period of downloaded documents has lapsed; or\n(iv) the RE considers it necessary in order to verify the identity or address (including current address) of the customer, or to perform enhanced due diligence or to build an appropriate risk profile of the customer.\n\n## V. Annex II of the MD on KYC\n\nBased on the corrigendum dated April 22, 2024 issued by the Government of India to the Order dated February 2, 2021 regarding the *Procedure for implementation of Section 51A of the Unlawful Activities (Prevention) Act, 1967*, the designation of Central Nodal Officer for the UAPA has been changed from “Additional Secretary” to “Joint Secretary”.\n\n## VI. The provisions of Master Direction may henceforth be read as ‘paragraph’ instead of ‘section’. All internal cross-references to ‘section’ in the Master Direction on KYC have been replaced to be read as ‘paragraph’.\n\n2",
+  "image_path": "data/pages/rbi-kyc-amendment-2024-11/p0003.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "0a2eda299a6314c6c12fbf4a30c266faf14d49cbfb0a282e5d19c215be8e1169",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 434,
+    "seconds": 0.04
+  }
+}

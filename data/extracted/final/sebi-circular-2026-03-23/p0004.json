@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-circular-2026-03-23",
+  "page_num": 4,
+  "markdown_text": "7.2. make necessary amendments to the relevant Bye-laws, Rules and Regulations for the implementation of the above decision;\n\n8. This circular is issued in exercise of powers conferred under Section 11(1) of Chapter IV of the Securities and Exchange Board of India Act, 1992, and Section 19 of Chapter IV of the Depositories Act, 1996 read with Regulation 51 of Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018 to protect the interests of investors in securities and to promote the development of, and to regulate the securities markets.\n\n9. This circular is available on SEBI website at www.sebi.gov.in under the category: 'Legal → Circulars'.\n\nYours faithfully,\n\n**Aradhana Verma**\n**General Manager**\n**Tel. No: 022 26449633**\naradhanad@sebi.gov.in\n\nPage 4 of 4",
+  "image_path": "data/pages/sebi-circular-2026-03-23/p0004.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "cfcc9c34cd3c94cf57d41e691a318511671f15baa98e83d313bef339b79800a0",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 195,
+    "seconds": 0.04
+  }
+}

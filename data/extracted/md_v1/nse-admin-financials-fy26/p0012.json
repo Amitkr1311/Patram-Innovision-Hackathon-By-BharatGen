@@ -1,0 +1,24 @@
+{
+  "doc_id": "nse-admin-financials-fy26",
+  "page_num": 12,
+  "markdown_text": "NSE ADMINISTRATION AND SUPERVISION LIMITED\n(CIN: U66110MH2024PLC416919)\nNotes to financial statements for the year ended March 31, 2026\n\n(Rs. In lakhs)\n\n## Note 2: Property, plant and equipment\n\n| | Vehicles |\n|---|---|\n| **Gross carrying amount** | |\n| Cost as at 01.04.2025 | - |\n| Additions | 33.86 |\n| Disposals | - |\n| Amount pertaining to disposal group classified as held for sale | - |\n| Transfers | - |\n| Currency Fluctuation | - |\n| **Closing gross carrying amount** | **33.86** |\n| **Accumulated depreciation** | |\n| Accumulated depreciation as at 01.04.2025 | - |\n| Depreciation charge for the year | 2.30 |\n| Disposals | - |\n| Accumulated depreciation related to amount pertaining to disposal group classified as held for sale | - |\n| Currency Fluctuation | - |\n| **Closing accumulated depreciation** | **2.30** |\n| **Net carrying amount as at 31.03.2026** | **31.56** |\n\n| | Vehicles |\n|---|---|\n| **Gross carrying amount** | |\n| Cost as at 09.01.2024 | - |\n| Additions | - |\n| Disposals | - |\n| Amount pertaining to disposal group classified as held for sale | - |\n| Transfers | - |\n| Currency Fluctuation | - |\n| **Closing gross carrying amount** | **-** |\n| **Accumulated depreciation** | |\n| Accumulated depreciation as at 09.01.2024 | - |\n| Depreciation charge for the year | - |\n| Disposals | - |\n| Accumulated depreciation related to amount pertaining to disposal group classified as held for sale | - |\n| Currency Fluctuation | - |\n| **Closing accumulated depreciation** | **-** |\n| **Net carrying amount as at 31.03.2025** | **-** |",
+  "image_path": "data/pages/nse-admin-financials-fy26/p0012.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "a8038ba11485dcd24198becb608b3d5a84aff4e410c045a3044a695ca5f110f3",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 441,
+    "seconds": 40.79
+  }
+}

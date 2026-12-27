@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-ar-2025-26-primary-markets",
+  "page_num": 4,
+  "markdown_text": "Chapter 3 » Primary Markets\n\nii. To streamline disclosures, a concise and standardized summary of the offer document in the form of abridged prospectus must now be filed at the DRHP stage and hosted online for easier investor access.\n\niii. Mandatory dematerialization requirements were extended to include the promoter group, selling shareholders, KMPs, senior management, QIBs, directors etc. Consequently, these stakeholders were required to dematerialize their holdings prior to the filing of the DRHP by the issuer.\n\niv. Placement document for QIP by listed entities were simplified and streamlined by leveraging existing public information to reduce data duplication. The disclosures in the following areas were converted into concise summaries:\n\n- Risk factors specified in relation to the issue, the objects of the issue and the material risks;\n- Providing summary of financial position;\n- Providing a summary of issuer's business and the industry in which it operates.\n\n## 3.1.2 Market Activity and Trends Observed\n\n**A. Resource mobilisation through public and rights issues:** During 2025-26, fundraising through equity public issues (IPOs and FPOs) declined by 0.9 percent compared to 2024-25, reaching ₹1.9 lakh crore (Chart 3.2a). Despite this dip in value, the number of newly listed companies rose to 366, up from 320 in the previous year (Chart 3.2b). Notably, SME listings reached a historic peak of 257, compared to 241 in 2024-25. On the main board, IPOs totalled 109 during the year, with the median issue size increasing to ₹760 crore from ₹740 crore in 2024-25. These main board IPOs successfully raised ₹1.8 lakh crore, marking an 8.9 percent increase over the previous year.\n\nDuring 2025-26, the number of rights issues declined slightly to 139, compared to 142 in 2024-25; however, the total amount mobilized surged by 134.2 percent (Table 3.1). The largest rights issue was particularly dominant, accounting for approximately 54 percent of the total amount raised through rights issues during 2025-26.\n\nAn analysis was conducted on 543 mainboard IPOs and 1,391 SME IPOs listed between April\n\n### Chart 3.2a: Fund Mobilisation through Equity Issues (₹crore)\n\n| Funds raised (₹ crore) | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|---|---|\n| IPO+FPO | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 |\n| Rights Issue | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 |\n| Preferential Allotment | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 |\n| QIP | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 | 1,00,000 |\n\nSource: BSE and NSE\n\n### Chart 3.2b: Trend in IPO Volumes\n\n| Amount (in ₹ crore) | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|---|---|\n| 120 | 164 | 272 | 320 | 366 |\n\n| No. of Issue (RHS) | 120 | 164 | 272 | 320 | 366 |\n\nNote: The data includes issuances in both Mainboard and SME Platform.\nSource: BSE and NSE\n\n29",
+  "image_path": "data/pages/sebi-ar-2025-26-primary-markets/p0004.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "e2f5b13a9654871cfc39f2bd6f47e981558e00159b7c3844f7a94994c813695f",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 852,
+    "seconds": 0.04
+  }
+}

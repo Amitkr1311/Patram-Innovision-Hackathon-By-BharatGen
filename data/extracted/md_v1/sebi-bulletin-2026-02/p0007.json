@@ -1,0 +1,24 @@
+{
+  "doc_id": "sebi-bulletin-2026-02",
+  "page_num": 7,
+  "markdown_text": "February 26 SEBI BULLETIN 2025-26\n\n- **Market Turnover:** The total turnover in the equity cash segment rose by 15 per cent during the month to ₹25.7 lakh crore. The combined Average Daily Turnover (ADT) at BSE and NSE for the month was ₹1.29 lakh crore, 26.2 per cent more than the ADT during January 2025.\n\n## Chart 3: Movement of Sensex & Nifty 50\n\n| Sensex | Nifty |\n|---|---|\n| 114 | 110 |\n| 106 | 102 |\n| 98 | 94 |\n\nSource: BSE and NSE\n\n## Chart 4: Trends in ADT in Equity Cash Segment (₹crore)\n\n| ADT (NSE & BSE) |\n|---|\n| 1,36,000 |\n| 1,28,000 |\n| 1,20,000 |\n| 1,12,000 |\n| 1,04,000 |\n| 96,000 |\n| 80,000 |\n\nSource: BSE and NSE\n\n## Table 2: Trends of BSE and NSE Sectoral Indices during January 2026 (per cent)\n\n| Sectoral Indices | Monthly Return | Annualized Volatility |\n|---|---|---|\n| NIFTY Metal | 5.9 | 32.4 |\n| NIFTY PSU Bank | 5.7 | 20.3 |\n| BSE Commodities | 1.4 | 20.8 |\n| NIFTY IT | 0.4 | 19.7 |\n| NIFTY Bank | 0.0 | 10.6 |\n| BSE Capital Goods | -0.7 | 26.8 |\n| NIFTY Financial Services | -1.0 | 11.0 |\n| BSE Power | -1.7 | 25.1 |\n| BSE Industrials | -2.3 | 21.7 |\n| BSE Utilities | -2.4 | 23.9 |\n| BSE Energy | -2.5 | 21.3 |\n| NIFTY Oil & Gas | -3.6 | 20.5 |\n| NIFTY Media | -4.1 | 21.4 |\n| NIFTY Pharma | -4.4 | 14.5 |\n| NIFTY Healthcare | -5.1 | 14.3 |\n| NIFTY Auto | -5.1 | 14.1 |\n| NIFTY Consumer Durables | -6.4 | 16.8 |\n| NIFTY FMCG | -7.7 | 15.9 |\n| NIFTY Realty | -10.8 | 27.3 |\n\nSource: NSE & BSE\n\n7",
+  "image_path": "data/pages/sebi-bulletin-2026-02/p0007.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "f0b63db15d4c29de66e1d3572c8b2208244a007e4a6720a07e1a2e495c4159af",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 600,
+    "seconds": 54.13
+  }
+}

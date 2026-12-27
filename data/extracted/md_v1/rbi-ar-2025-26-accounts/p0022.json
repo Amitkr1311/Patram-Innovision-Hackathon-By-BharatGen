@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 22,
+  "markdown_text": "THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\nTable XII.6: Holdings in Subsidiaries/ Associates\n\n(₹ crore)\n\n| | 2024-25 | 2025-26 | Per cent holding as on March 31, 2026 |\n|---|---|---|---|\n| 1 | 2 | 3 | 4 |\n| a) Deposit Insurance and Credit Guarantee Corporation (DICGC) | 50.00 | 50.00 | 100 |\n| b) Bharatiya Reserve Bank Note Mudran (P) Ltd. (BRBNMPL) | 1,800.00 | 1,800.00 | 100 |\n| c) Reserve Bank Information Technology (P) Ltd. (ReBIT) | 50.00 | 50.00 | 100 |\n| d) National Centre for Financial Education (NCFE) | 30.00 | 30.00 | 30 |\n| e) Indian Financial Technology & Allied Services (IFTAS) | 33.60 | 33.60 | 100 |\n| f) Reserve Bank Innovation Hub (RBIH) | 100.00 | 100.00 | 100 |\n| Total | 2,063.60 | 2,063.60 | |\n\na. *Swap Amortisation Account (SAA)*\n\nAs on March 31, 2026, as well as on March 31, 2025, the balance in SAA was Nil as there were no outstanding contracts of swaps which were in nature of repo at off-market rate.\n\nb. *Revaluation of Forward Contracts Account (RFCa)*\n\nRFCa had 'Nil' balance as on March 31, 2026 as against ₹6,985.19 crore on March 31, 2025.\n\n## XII.5.2 Assets of Issue Department\n\nThe eligible assets of the Issue Department held as backing for Notes Issued consist of gold coins, gold bullion, foreign securities, rupee coins, rupee securities and domestic bills of exchange and other commercial papers. The Reserve Bank holds 880.52 metric tonnes of gold as on March 31, 2026 (Table XII.4), of which 312.32 metric tonnes are held as backing for Notes Issued. The value of gold held as an asset of Issue Department increased by 64.1 per cent from ₹2,36,537.54 crore as on March 31, 2025 to ₹3,88,147.13 crore as on March 31, 2026. This increase in the value of gold during the year is on account of, increase in price of gold and depreciation of INR vis-à-vis USD.\n\nInvestments-Foreign-ID increased by 8.3 per cent from ₹34,50,960.74 crore as on March 31, 2025 to ₹37,36,151.53 crore as on March 31, 2026, consequent upon increase in notes issued.\n\nThe balance of Rupee Coins held by the Issue Department increased by 42.4 per cent from ₹328.76 crore as on March 31, 2025 to ₹468.22 crore as on March 31, 2026.\n\n## FOREIGN EXCHANGE RESERVES\n\nXII.6 Foreign Exchange Reserves (FER) comprise Foreign Currency Assets (FCA), Gold (including Gold Deposit), Special Drawing Rights (SDR) holdings and Reserve Tranche Position (RTP). SDR holdings acquired from Gol form part of the Reserve Bank's balance sheet and are included under 'Investments-Foreign-BD'. SDR holdings remaining with Gol and RTP, which represents India's quota contribution to IMF in foreign currency, is not a part of the Reserve Bank's balance sheet. The position of FER as on March 31, 2025 and March 31, 2026 in Indian Rupees and US dollar, which is the numéraire currency for the Reserve Bank's FER, has been given in Tables XII.7 (a) and (b).\n\n191",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0022.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 1,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "d4378a9ab81e282039bb89427fb792101085edc41e834f5b2f49e74541db0dde",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 857,
+    "seconds": 76.86
+  }
+}

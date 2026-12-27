@@ -1,0 +1,24 @@
+{
+  "doc_id": "rbi-ar-2025-26-accounts",
+  "page_num": 1,
+  "markdown_text": "# XII THE RESERVE BANK'S ACCOUNTS FOR 2025-26\n\n*The Reserve Bank's balance sheet size as on March 31, 2026, increased by 20.6 per cent year on year. Income for the year increased by 26.4 per cent and expenditure increased by 102.4 per cent. The year ended with an overall surplus of ₹2,86,588.46 crore as against ₹2,68,590.07 crore in the previous year, showing an increase of 6.7 per cent.*\n\nXII.1 The balance sheet size increased by ₹15,71,699.15 crore, *i.e.*, 20.6 per cent from ₹76,25,421.93 crore as on March 31, 2025, to ₹91,97,121.08 crore as on March 31, 2026. Increase on assets side was due to rise in domestic investments, gold and foreign investments by 44.9 per cent, 63.8 per cent and 7.9 per cent, respectively. On liabilities side, revaluation accounts, notes issued, deposits and other liabilities increased by 63.4 per cent, 11.8 per cent, 11.6 per cent and 21.1 per cent, respectively. Domestic assets constituted 29.1 per cent and foreign currency assets, gold (including Gold Deposit and gold held in India), loans and advances to financial institutions outside India, constituted 70.9 per cent of total assets as on March 31, 2026, as against 25.7 per cent and 74.3 per cent, respectively, as on March 31, 2025.\n\nXII.2 A provision of ₹1,09,379.64 crore was made and transferred to Contingency Fund (CF). No provision was made towards Asset Development Fund (ADF). Trends in income, expenditure, net income and surplus transferred to the Central Government are given in Table XII.1.\n\nXII.3 Independent Auditors' Report, Balance Sheet and Income Statement for the year ended March 31, 2026 along with Schedules, Statement of Significant Accounting Policies and supporting Notes to Accounts are given in ensuing paragraphs.\n\n## Table XII.1: Trends in Income, Expenditure, Net Income and Surplus Transferred to the Central Government\n\n(Amount in ₹ crore)\n\n| Item | 2021-22 | 2022-23 | 2023-24 | 2024-25 | 2025-26 |\n|---|---|---|---|---|---|\n| 1 | 2 | 3 | 4 | 5 | 6 |\n| a) Income | 1,60,112.13 | 2,35,457.26 | 2,75,572.32 | 3,38,308.09 | 4,27,684.15 |\n| b) Total Expenditure¹ | 1,29,800.68² | 1,48,037.04³ | 64,694.33⁴ | 69,714.02⁵ | 1,41,091.69⁶ |\n| c) Net Income (a-b) | 30,311.45 | 87,420.22 | 2,10,877.99 | 2,68,594.07 | 2,86,592.46 |\n| d) Transfer to funds⁷ | 4.00 | 4.00 | 4.00 | 4.00 | 4.00 |\n| e) Surplus transferred to the Central Government (c-d) | 30,307.45 | 87,416.22 | 2,10,873.99 | 2,68,590.07 | 2,86,588.46 |\n\nNotes:1. Include provisions towards CF and ADF.\n2. Includes a provision of ₹1,14,567.01 crore and ₹100 crore towards transfer to CF and ADF, respectively.\n3. Includes provision of ₹1,30,875.75 crore towards transfer to CF.\n4. Includes provision of ₹42,819.91 crore towards transfer to CF.\n5. Includes a provision of ₹44,861.70 crore towards transfer to CF.\n6. Includes a provision of ₹1,09,379.64 crore towards transfer to CF.\n7. Each year an amount of ₹1 crore each has been transferred to the National Industrial Credit (Long Term Operations) Fund, the National Housing Credit (Long Term Operations) Fund, the National Rural Credit (Long Term Operations) Fund and the National Rural Credit (Stabilisation) Fund.\n\n170",
+  "image_path": "data/pages/rbi-ar-2025-26-accounts/p0001.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "97225dda4e1f390462aa166006edf178e71ebfc30d703d6701d9c4fc049113af",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 983,
+    "seconds": 0.04
+  }
+}

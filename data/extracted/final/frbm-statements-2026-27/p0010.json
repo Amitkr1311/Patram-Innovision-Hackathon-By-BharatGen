@@ -1,0 +1,24 @@
+{
+  "doc_id": "frbm-statements-2026-27",
+  "page_num": 10,
+  "markdown_text": "4\n\n## 2. MEDIUM TERM FISCAL POLICY CUM FISCAL POLICY STRATEGY STATEMENT\n\n1. Union Budget 2026-27 has as its fiscal anchor the debt glide path indicated in Budget 2025-26 and Budget 2024-25 (regular) and is being presented against the backdrop of ongoing fiscal consolidation announced in FY 2021-22, which has provided a good foundation for making available the resources required to balance the development priorities without compromising on fiscal prudence. As announced in Budget 2021-22, the Government made true its intention of reaching a fiscal deficit below 4.5 per cent of GDP in FY 2025-26. Going ahead, it would be the endeavour of the Government to adopt a fiscal stance that would put the Central Government debt on a declining path.\n\n2. Major fiscal indicators of the Union Government in the Revised Estimates (RE) of FY 2025-26 and the Budget Estimates (BE) of FY 2026-27 as a per cent of GDP, are summarized in the table below.\n\n### Fiscal Indicators - Rolling Targets as a Percentage of GDP\n\n| | Revised Estimates | Budget Estimates |\n|---|---|---|\n| | 2025-26 | 2026-27 |\n| 1. Fiscal Deficit | 4.4 | 4.3 |\n| 2. Revenue Deficit | 1.5 | 1.5 |\n| 3. Primary Deficit | 0.8 | 0.7 |\n| 4. Tax Revenue (Gross) | 11.4 | 11.2 |\n| 5. Non-tax Revenue | 1.9 | 1.7 |\n| 6. Central Government Debt | 56.1 | 55.6 |\n\nNotes:\n\n1. \"GDP\" is the Gross Domestic Product at Current Market Price.\n2. Central Government Debt includes external public debt valued at current exchange rates, total outstanding liabilities on Public Account including investment in Special Securities of States under NSSF and EBR liabilities, etc.\n3. Liabilities on account of investment in Special Securities of States, under NSSF are 0.7 per cent and 0.5 per cent of GDP in RE 2025-26 and BE 2026-27, respectively. The Central Government Debt net of these liabilities stands at 55.5 per cent and 55.1 per cent of GDP in RE 2025-26 and BE 2026-27, respectively.\n\n3. The process of fiscal consolidation since 2021-22 has resulted in improvement in fiscal deficit from 6.7 per cent of GDP in 2021-22 to 4.4 per cent of GDP in 2025-26 RE. This improvement is due to sustained efforts to maintain revenue receipts on the budgeted path and the rationalization of expenditure, without losing focus on economic growth. Continuation of the policy measures already implemented in the domain of taxation and expenditure management as presented under the fiscal policy strategy of this statement form the basis of projections.\n\n4. However, uncertainty associated with significant changes in global macroeconomic and geopolitical environment continue to be concerns in fiscal policy management. While India's growth outlook remains positive, as mentioned in the Macroeconomic Framework Statement, it is not insulated from the risks emanating from outside the country. In this context, rolling targets for next two years have not been provided. A Statement explaining the reasons for deviation from the fiscal commitments / obligations mentioned in Section 4 and compliance obligations under Section 7(3)(b) of the FRBM Act, 2003, is provided at the end of this Statement.\n\n### Fiscal Policy Strategy for FY 2025-26\n\n5. The Central Government's total expenditure during April – December 2025 was ₹33.81 lakh crore.",
+  "image_path": "data/pages/frbm-statements-2026-27/p0010.png",
+  "status": "ok",
+  "error": null,
+  "provenance": {
+    "model_id": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "backend": "hf",
+    "precision": "fp16",
+    "prompt_id": "md_v1",
+    "prompt_sha256": "39858f27212b14176002912d5328ecf54d22ad9bd73a41c757d290cb31333b0e",
+    "strips": 2,
+    "reading": "whole",
+    "coverage": null,
+    "image_sha256": "ec4743f683c1bb9a54c7ed3b365870a635581337afea80c7c4243ed7f068c015",
+    "max_new_tokens": 8192,
+    "input_tokens": 3106,
+    "output_tokens": 795,
+    "seconds": 0.04
+  }
+}
