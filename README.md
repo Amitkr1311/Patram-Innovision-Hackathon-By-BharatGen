@@ -4,7 +4,7 @@ Patram 1.5 reads each PDF page as an image. The system then answers questions
 across documents and cites the exact pages. Built for Track 2 of the Patram
 Innovision Hackathon.
 
-Status: complete for all seven systems on our own questions. FinanceBench has answers for systems 1 to 6, and the run for system 7 is next.
+Status: complete. All seven systems have answers for our own questions and for FinanceBench.
 
 ## Layout
 
@@ -129,3 +129,9 @@ shows the closest pages. For live answers set `PATRAM_URL` to a vLLM server, or
 ```bash
 python -m pytest tests
 ```
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). It does not cover material from others: the text of
+the source documents belongs to their publishers, the FinanceBench questions are under
+[CC BY-NC 4.0](benchmarks/financebench/README.md), and Patram 1.5 has its own terms.

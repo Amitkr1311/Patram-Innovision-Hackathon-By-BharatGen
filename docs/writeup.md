@@ -8,7 +8,7 @@ Indian banks and companies often publish their results as scans. A scan can look
 
 Page Proof takes questions in English or Hindi, shows the page behind every answer, and says "Not found in the documents" when the answer is not there.
 
-**Main finding:** reading pages with Patram and keeping tables whole raised correct, cited answers from 7 to 13 of 26. Three fixes aimed at the mistakes that were left raised this to 18. Every system still refused all 6 questions that have no answer in the documents. On the public benchmark, keeping tables whole helped search just as clearly (every needed value found for 27 of 27 questions, up from 19), but Patram then answered very few of them.
+**Main finding:** reading pages with Patram and keeping tables whole raised correct, cited answers from 7 to 13 of 26. Three fixes aimed at the mistakes that were left raised this to 18. Every system still refused all 6 questions that have no answer in the documents. On the public benchmark, keeping tables whole helped search just as clearly (every needed value found for 27 of 27 questions, up from 19), but no system answered more than 4 of the 27 correctly.
 
 ## Approach
 
@@ -56,9 +56,9 @@ Without Patram, better search did not help on scans. Patram's text holds the nee
 | 2. PDF text, combined search | 20/27 | 3/27 |
 | 4. Patram, halves | 19/27 | 2/27 |
 | 5. System 4 with table groups | **27/27** | 1/27 |
-| 7. Improved system | 17/27 | **[GAP]** |
+| 7. Improved system | 17/27 | **4/27** |
 
-Answering was the weak step. System 5 put every needed value in front of Patram for all 27 questions, and Patram still replied "not found" to 17. Of the 13 questions that need a calculation, no system from 1 to 6 got more than one right.
+Answering was the weak step. System 5 put every needed value in front of Patram for all 27 questions, and Patram still replied "not found" to 17. Of the 13 questions that need a calculation, no system got more than one right. System 7 scored highest, but 4 against 3 is one question, so it is not a real lead. Three of its 4 right answers came from the second look, which partly made up for its weaker search.
 
 ## What failed
 

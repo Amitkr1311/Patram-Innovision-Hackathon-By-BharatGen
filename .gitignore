@@ -10,6 +10,7 @@ node_modules/
 # data/extracted, data/text_layer.jsonl and data/index are committed on purpose:
 # they let anyone re-run the evaluation without a GPU or the PDFs.
 /*.zip
+/financebench-7-improved.json
 **/eval/results.json
 # Downloaded Kaggle runs
 /*.ipynb
