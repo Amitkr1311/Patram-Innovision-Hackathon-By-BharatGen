@@ -1,6 +1,6 @@
 # PramaanPage: answers from scanned Indian financial documents, with the page as proof
 
-Patram Innovision Hackathon, Track 2: Read, then retrieve. Code: [GitHub](https://github.com/Amitkr1311/Patram-Innovision-Hackathon-By-BharatGen) · Video: **[GAP: video link]**
+Patram Innovision Hackathon, Track 2: Read, then retrieve. Code: [GitHub](https://github.com/Amitkr1311/Patram-Innovision-Hackathon-By-BharatGen) · Video: [YouTube, 3 minutes](https://youtu.be/3066-KBc4kI) · Slides: [PDF](https://drive.google.com/file/d/1lt4H6yWjKpGGoQeHMp6E1BD0t18GlHEq/view?usp=sharing)
 
 ## Problem
 
